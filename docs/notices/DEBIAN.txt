@@ -1,0 +1,5 @@
+Debian Security Tracker contributors. Only factual identifiers, selected release/status and fixed-version metadata are retained; advisory prose is excluded.
+
+Publisher reference: https://www.debian.org/license
+Source page SHA-256: 3839832e70f3f8e350c084ba9590a00b4c7b2131ab893861d4b50f42f0f06b18
+The referenced FAQ/policy page is not reproduced in this notice.

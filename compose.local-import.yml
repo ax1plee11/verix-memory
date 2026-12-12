@@ -1,0 +1,6 @@
+# Temporary host-only Bolt mapping for local import/test commands.
+# Normal docker-compose.yml exposes neither Bolt nor Browser.
+services:
+  neo4j:
+    ports:
+      - '127.0.0.1:18687:7687'

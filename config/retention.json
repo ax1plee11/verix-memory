@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "policy": "Preserve all vulnerability status changes and changed knowledge revisions; deduplicate unchanged revisions.",
+  "epss_hot_days": 7,
+  "epss_archive": "Preserve every acquired score snapshot. Older snapshots also receive checksum-verified compressed archival copies; no graph history is deleted automatically.",
+  "successful_staging_days": 1,
+  "minimum_free_gib": 12,
+  "maximum_raw_gib": 12,
+  "maximum_graph_gib": 24,
+  "maximum_prepared_gib": 6,
+  "on_budget_exceeded": "Defer writes, retain the last published snapshot, report the storage condition.",
+  "delete_vulnerability_history": false
+}

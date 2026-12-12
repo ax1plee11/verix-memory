@@ -1,0 +1,1 @@
+{"at": "2026-12-10T20:08:31.957177+00:00", "status": "PASSED", "checks": [{"path": "/health/ready", "status": 200}, {"path": "/api/v1/sources", "status": 200}, {"path": "/api/v1/documents?limit=2", "status": 200}, {"path": "/api/v1/documents/CVSS:4.0", "status": 200}, {"path": "/api/v1/vulnerabilities/CVE-2026-54008/advisories", "status": 200}], "pagination": "PASSED"}

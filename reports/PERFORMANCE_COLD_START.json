@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-11T15:22:27.652475+00:00",
+  "requests": 1000,
+  "concurrency": 5,
+  "seed": 20261210,
+  "selection": "uniform reservoir across all canonical CVE IDs",
+  "warmup_requests": 1000,
+  "cold_ms": 2197.8465820002384,
+  "p50_ms": 46.939796000060596,
+  "p95_ms": 66.54236100030175,
+  "p99_ms": 82.0673070002158,
+  "throughput_per_second": 102.87144690140414,
+  "errors": 0,
+  "batch_50_p95_ms": 273.65639500021643,
+  "batch_errors": 0,
+  "full_required_graph": true,
+  "provenance": "Preserved from the previously verified delivery archive; first request on the full graph before the later steady-state rerun. Timestamp and original measurements retained."
+}

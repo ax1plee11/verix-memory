@@ -1,0 +1,47 @@
+UNCHANGED asvs
+UNCHANGED cvss
+cvelist 20000
+cvelist 40000
+cvelist 60000
+cvelist 80000
+cvelist 100000
+cvelist 120000
+cvelist 140000
+cvelist 160000
+cvelist 180000
+cvelist 200000
+cvelist 220000
+cvelist 240000
+cvelist 260000
+cvelist 280000
+cvelist 300000
+cvelist 320000
+cvelist 340000
+cvelist 360000
+cvelist 380000
+cvelist 400000
+cvelist 420000
+cvelist 440000
+{"Vulnerability":444886,"checkpoint_path":"prepared/66a44a6f7a8365a4772b060ff8fb238ff4c185831553f12d7692a4d5ba84cc0e/checkpoint.json","coverage_percent":100,"declared_links":0,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:48:08.309596+00:00","imported":444886,"quarantine_path":"prepared/66a44a6f7a8365a4772b060ff8fb238ff4c185831553f12d7692a4d5ba84cc0e/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":444886,"resumed_records":0,"snapshot_id":"cvelist-ea9470ed6844b9d99a1c66c34ab636fe131890582493ac397a2564275b380881-parser2","source_id":"cvelist","valid_unique":444886}
+osv-pypi 20000
+{"Advisory":27244,"checkpoint_path":"prepared/9e92c7422cba28a6d85588b07c1a635077f8344e36159c7f46482bb472ba703d/checkpoint.json","coverage_percent":100,"declared_links":14361,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:48:25.344272+00:00","imported":27244,"quarantine_path":"prepared/9e92c7422cba28a6d85588b07c1a635077f8344e36159c7f46482bb472ba703d/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":27244,"resumed_records":0,"snapshot_id":"osv-pypi-20e88afd12e0eb8e8432600303a9423277a19020916c17a201b61fedcac5bb5b-parser3","source_id":"osv-pypi","valid_unique":27244}
+osv-npm 20000
+osv-npm 40000
+osv-npm 60000
+osv-npm 80000
+osv-npm 100000
+osv-npm 120000
+osv-npm 140000
+osv-npm 160000
+osv-npm 180000
+osv-npm 200000
+osv-npm 220000
+{"Advisory":234297,"checkpoint_path":"prepared/d2ee2470c917a1d75b0686a8c819f1ccb1f35f6bf8c83046e17168c8243bdbfb/checkpoint.json","coverage_percent":100,"declared_links":6941,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:51:08.176486+00:00","imported":234297,"quarantine_path":"prepared/d2ee2470c917a1d75b0686a8c819f1ccb1f35f6bf8c83046e17168c8243bdbfb/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":234297,"resumed_records":0,"snapshot_id":"osv-npm-5a26ac5037a947ba65c61e92307a7b56729939f622b1380c4adfaddc20969c26-parser3","source_id":"osv-npm","valid_unique":234297}
+{"Advisory":10144,"checkpoint_path":"prepared/cdb5c0c252a10e966cc699e7cef2e698b28ad5f12e586401a4635b84bc06a6be/checkpoint.json","coverage_percent":100,"declared_links":9424,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:51:21.016612+00:00","imported":10144,"quarantine_path":"prepared/cdb5c0c252a10e966cc699e7cef2e698b28ad5f12e586401a4635b84bc06a6be/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":10144,"resumed_records":0,"snapshot_id":"osv-go-301b2289781658e019eaf7025ca85e219fcd77a662fc2d6eaf076fafda0cbb65-parser3","source_id":"osv-go","valid_unique":10144}
+{"Advisory":7318,"checkpoint_path":"prepared/3f3145634e765df00d90a62bd00f3502ffa561152eafb148093662cae41b9fbe/checkpoint.json","coverage_percent":100,"declared_links":7151,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:51:27.462848+00:00","imported":7318,"quarantine_path":"prepared/3f3145634e765df00d90a62bd00f3502ffa561152eafb148093662cae41b9fbe/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":7318,"resumed_records":0,"snapshot_id":"osv-maven-2bdcd7757b5b50aedf99a023f92391f60a4fe0c886b45c2af26c1659943aa5df-parser3","source_id":"osv-maven","valid_unique":7318}
+{"Advisory":3304,"checkpoint_path":"prepared/66a987048bf41eafaed5fd32016bcc211189e3a2342247fda922ea107859045a/checkpoint.json","coverage_percent":100,"declared_links":2227,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:51:31.740779+00:00","imported":3304,"quarantine_path":"prepared/66a987048bf41eafaed5fd32016bcc211189e3a2342247fda922ea107859045a/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":3304,"resumed_records":0,"snapshot_id":"osv-crates.io-5c79dd5f41a8f8b95a47db477998112bdbca964404428a82ac6f7e221cf6f4d9-parser3","source_id":"osv-crates.io","valid_unique":3304}
+{"Advisory":2056,"checkpoint_path":"prepared/b84a4dfed5071816b399a7ac61686871ea427e0c84baf373563feb72f2ef150a/checkpoint.json","coverage_percent":100,"declared_links":1153,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:51:34.307245+00:00","imported":2056,"quarantine_path":"prepared/b84a4dfed5071816b399a7ac61686871ea427e0c84baf373563feb72f2ef150a/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":2056,"resumed_records":0,"snapshot_id":"osv-nuget-e677545adab961b2c3fda4a79f262611ff906b9988b7fdf47c3244a3a942e1f3-parser3","source_id":"osv-nuget","valid_unique":2056}
+{"Advisory":7633,"checkpoint_path":"prepared/5007880453e173f3119c06dd4c9cd32a8aa63309f6c82c52f4eb46ddc66c47db/checkpoint.json","coverage_percent":100,"declared_links":6683,"duplicate_input":0,"excluded":0,"finished_at":"2026-12-10T20:51:43.107088+00:00","imported":7633,"quarantine_path":"prepared/5007880453e173f3119c06dd4c9cd32a8aa63309f6c82c52f4eb46ddc66c47db/quarantine.jsonl","quarantine_sha256":"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855","received":7633,"resumed_records":0,"snapshot_id":"osv-packagist-e108e1d4cc7aa26ca3551dbe4b97311fe80dd333014c32d1f873d7c3488e2c06-parser3","source_id":"osv-packagist","valid_unique":7633}
+UNCHANGED debian
+UNCHANGED defense-cards
+UNCHANGED nist-csf

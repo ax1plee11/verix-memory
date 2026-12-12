@@ -1,0 +1,1 @@
+{"at":"2026-12-11T15:39:28.602695+00:00","checks":{"identity_mismatch":0,"membership_missing_snapshot_provenance":0,"membership_source_mismatch":0,"missing_risk_edge_to_existing_subject":0,"risk_target_mismatch":0,"source_pointer_not_published":0},"status":"PASSED"}

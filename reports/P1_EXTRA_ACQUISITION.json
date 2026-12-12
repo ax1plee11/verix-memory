@@ -1,0 +1,24 @@
+[
+  {
+    "source_id": "nist-csf",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nist-csf-924e30e0249cc2e1e8dd1206f1e79a6469a57d9459a823788519af5fbe6de2d9"
+  },
+  {
+    "source_id": "debian",
+    "status": "DOWNLOADED",
+    "snapshot_id": "debian-f617038be6c5a26721d2d967c0f0b9f645b753552234c2a28d8cd598163c8a86"
+  },
+  {
+    "source_id": "alpine",
+    "status": "DOWNLOADED",
+    "snapshot_id": "alpine-60e4af19df3712998a6beaf910cccd8722d8553015df0179f97fe8951e97676b"
+  },
+  {
+    "source_id": "defense-cards",
+    "status": "FAILED",
+    "error_type": "ValueError",
+    "error": "Insufficient cards/topics: 182/81",
+    "at": "2026-12-10T18:35:23.570611+00:00"
+  }
+]

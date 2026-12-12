@@ -1,0 +1,569 @@
+openapi: 3.1.0
+info:
+  title: VERIX MEMORY
+  version: 1.0.0
+paths:
+  /health/live:
+    get:
+      summary: Live
+      operationId: live_health_live_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /health/ready:
+    get:
+      summary: Ready
+      operationId: ready_health_ready_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/v1/vulnerabilities/{cve_id}:
+    get:
+      summary: Vulnerability
+      operationId: vulnerability_api_v1_vulnerabilities__cve_id__get
+      parameters:
+      - name: cve_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Cve Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/weaknesses/{cwe_id}:
+    get:
+      summary: Weakness
+      operationId: weakness_api_v1_weaknesses__cwe_id__get
+      parameters:
+      - name: cwe_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Cwe Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/vulnerabilities/{cve_id}/advisories:
+    get:
+      summary: Advisories
+      operationId: advisories_api_v1_vulnerabilities__cve_id__advisories_get
+      parameters:
+      - name: cve_id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Cve Id
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          maximum: 50
+          minimum: 1
+          default: 50
+          title: Limit
+      - name: cursor
+        in: query
+        required: false
+        schema:
+          type: string
+          pattern: ^(?:[a-f0-9]{64})?$
+          default: ''
+          title: Cursor
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/documents:
+    get:
+      summary: Documents
+      operationId: documents_api_v1_documents_get
+      parameters:
+      - name: source_id
+        in: query
+        required: false
+        schema:
+          type: string
+          default: defense-cards
+          title: Source Id
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          maximum: 50
+          minimum: 1
+          default: 50
+          title: Limit
+      - name: cursor
+        in: query
+        required: false
+        schema:
+          type: string
+          pattern: ^(?:[a-f0-9]{64})?$
+          default: ''
+          title: Cursor
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/documents/{identifier}:
+    get:
+      summary: Document
+      operationId: document_api_v1_documents__identifier__get
+      parameters:
+      - name: identifier
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Identifier
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/controls/{framework}/{version}/{identifier}:
+    get:
+      summary: Control
+      operationId: control_api_v1_controls__framework___version___identifier__get
+      parameters:
+      - name: framework
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Framework
+      - name: version
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Version
+      - name: identifier
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Identifier
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/knowledge/lookup:
+    post:
+      summary: Lookup
+      operationId: lookup_api_v1_knowledge_lookup_post
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Lookup'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/sources:
+    get:
+      summary: Sources
+      operationId: sources_api_v1_sources_get
+      parameters: []
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/snapshots/{identifier}:
+    get:
+      summary: Snapshot
+      operationId: snapshot_api_v1_snapshots__identifier__get
+      parameters:
+      - name: identifier
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Identifier
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: read
+  /api/v1/proposals:
+    post:
+      summary: Propose
+      operationId: propose_api_v1_proposals_post
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Proposal'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: evidence
+  /api/v1/proposals/{identifier}:
+    get:
+      summary: Proposal
+      operationId: proposal_api_v1_proposals__identifier__get
+      parameters:
+      - name: identifier
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Identifier
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: evidence
+  /api/v1/admin/proposals/{identifier}/review:
+    post:
+      summary: Review
+      operationId: review_api_v1_admin_proposals__identifier__review_post
+      parameters:
+      - name: identifier
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Identifier
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Review'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: admin
+  /api/v1/admin/sync:
+    post:
+      summary: Sync
+      operationId: sync_api_v1_admin_sync_post
+      parameters: []
+      responses:
+        '202':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: admin
+  /api/v1/admin/jobs/{identifier}:
+    get:
+      summary: Job
+      operationId: job_api_v1_admin_jobs__identifier__get
+      parameters:
+      - name: identifier
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Identifier
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: admin
+  /api/v1/admin/stats:
+    get:
+      summary: Stats
+      operationId: stats_api_v1_admin_stats_get
+      parameters: []
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+      security:
+      - BearerAuth: []
+      x-required-role: admin
+components:
+  schemas:
+    HTTPValidationError:
+      properties:
+        detail:
+          items:
+            $ref: '#/components/schemas/ValidationError'
+          type: array
+          title: Detail
+      type: object
+      title: HTTPValidationError
+    Lookup:
+      properties:
+        ids:
+          items:
+            type: string
+          type: array
+          maxItems: 50
+          minItems: 1
+          title: Ids
+      additionalProperties: false
+      type: object
+      required:
+      - ids
+      title: Lookup
+    Proposal:
+      properties:
+        source_url:
+          type: string
+          maxLength: 2048
+          title: Source Url
+        observation:
+          type: string
+          maxLength: 4000
+          minLength: 1
+          title: Observation
+        observed_at:
+          type: string
+          format: date-time
+          title: Observed At
+        basis:
+          type: string
+          maxLength: 2000
+          minLength: 1
+          title: Basis
+        applicability:
+          type: string
+          maxLength: 1000
+          minLength: 1
+          title: Applicability
+        task_id:
+          type: string
+          maxLength: 128
+          minLength: 1
+          title: Task Id
+      type: object
+      required:
+      - source_url
+      - observation
+      - observed_at
+      - basis
+      - applicability
+      - task_id
+      title: Proposal
+    Review:
+      properties:
+        decision:
+          type: string
+          pattern: ^(ACCEPT|REJECT)$
+          title: Decision
+        reason:
+          type: string
+          maxLength: 2000
+          minLength: 10
+          title: Reason
+        reviewer_id:
+          type: string
+          maxLength: 128
+          minLength: 1
+          title: Reviewer Id
+      type: object
+      required:
+      - decision
+      - reason
+      - reviewer_id
+      title: Review
+    ValidationError:
+      properties:
+        loc:
+          items:
+            anyOf:
+            - type: string
+            - type: integer
+          type: array
+          title: Location
+        msg:
+          type: string
+          title: Message
+        type:
+          type: string
+          title: Error Type
+        input:
+          title: Input
+        ctx:
+          type: object
+          title: Context
+      type: object
+      required:
+      - loc
+      - msg
+      - type
+      title: ValidationError
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: opaque
+      description: Distinct read, evidence and admin tokens; secrets are never included
+        in this contract.

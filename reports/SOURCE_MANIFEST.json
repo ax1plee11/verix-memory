@@ -1,0 +1,2016 @@
+[
+  {
+    "content_sha256": "8201b20eec2908c3380ac600c91c8ba746346fbb808859366abb232027532311",
+    "copied_at": "2026-12-10T18:19:08.000091+00:00",
+    "derived": false,
+    "kind": "asvs",
+    "legacy_claimed_count": 0,
+    "legacy_manifest": "C:\\Users\\User\\Desktop\\VERIX KB\\content\\sources\\manifests\\OWASP_ASVS_ASVS_5.0_flat_5.0_20261113T115231Z_8201b20eec29.json",
+    "legacy_path": "C:\\Users\\User\\Desktop\\VERIX KB\\content\\sources\\snapshots\\OWASP_ASVS_ASVS_5.0_flat_5.0_20261113T115231Z_8201b20eec29.json",
+    "license_ref": "CC-BY-SA-4.0_attribution_and_sharealike",
+    "parser_version": "1",
+    "path": "raw/OWASP_ASVS_ASVS_5.0_flat_5.0_20261113T115231Z_8201b20eec29.json",
+    "retrieved_at": "2026-11-13T11:52:31Z",
+    "snapshot_id": "asvs-8201b20eec2908c3380ac600c91c8ba746346fbb808859366abb232027532311",
+    "source_id": "asvs",
+    "source_url": "https://raw.githubusercontent.com/OWASP/ASVS/master/5.0/docs_en/OWASP_Application_Security_Verification_Standard_5.0.0_en.flat.json",
+    "source_version": "5.0",
+    "actual_import": {
+      "Control": 345,
+      "coverage_percent": 100,
+      "declared_links": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:20:36.855629+00:00",
+      "imported": 345,
+      "received": 345,
+      "snapshot_id": "asvs-8201b20eec2908c3380ac600c91c8ba746346fbb808859366abb232027532311",
+      "source_id": "asvs",
+      "valid_unique": 345
+    }
+  },
+  {
+    "components": {
+      "3.0": {
+        "sha256": "7983329568d413676e8e1cabcd851dd6496dd003713a808fd0947501df9f7482",
+        "url": "https://www.first.org/cvss/v3.0/specification-document"
+      },
+      "3.1": {
+        "sha256": "230813e6afe30add62922f95f17d0666efff3362f9ddc9938d7b6a56ed7c3ed3",
+        "url": "https://www.first.org/cvss/v3.1/specification-document"
+      },
+      "4.0": {
+        "sha256": "895992c17b1ca7e4136ab73c0b594dbddf5718f5cf04ea40ea858819a7f24b35",
+        "url": "https://www.first.org/cvss/v4.0/specification-document"
+      }
+    },
+    "content_sha256": "7ae14b33774836f2214de4fa0289c14422f71fee4aa22e43305773a5f882ca79",
+    "kind": "documents",
+    "license_ref": "https://www.first.org/cvss/faq",
+    "parser_version": "1",
+    "path": "raw/cvss-documents.json",
+    "retrieved_at": "2026-12-10T18:26:54.689602+00:00",
+    "snapshot_id": "cvss-7ae14b33774836f2214de4fa0289c14422f71fee4aa22e43305773a5f882ca79",
+    "source_id": "cvss",
+    "source_url": "https://www.first.org/cvss/",
+    "source_version": "3.0/3.1/4.0",
+    "actual_import": {
+      "ReferenceDocument": 3,
+      "coverage_percent": 100,
+      "declared_links": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:30:22.576690+00:00",
+      "imported": 3,
+      "received": 3,
+      "snapshot_id": "cvss-7ae14b33774836f2214de4fa0289c14422f71fee4aa22e43305773a5f882ca79",
+      "source_id": "cvss",
+      "valid_unique": 3
+    }
+  },
+  {
+    "content_sha256": "ea9470ed6844b9d99a1c66c34ab636fe131890582493ac397a2564275b380881",
+    "kind": "cvelist",
+    "license_ref": "https://www.cve.org/Legal/TermsOfUse",
+    "parser_version": "2",
+    "path": "raw/cvelist-ea9470ed6844b9d99a1c66c34ab636fe131890582493ac397a2564275b380881.zip",
+    "resolved_url": "https://codeload.github.com/CVEProject/cvelistV5/zip/refs/heads/main",
+    "retrieved_at": "2026-12-10T18:27:58.106638+00:00",
+    "snapshot_id": "cvelist-ea9470ed6844b9d99a1c66c34ab636fe131890582493ac397a2564275b380881-parser2",
+    "source_id": "cvelist",
+    "source_url": "https://codeload.github.com/CVEProject/cvelistV5/zip/refs/heads/main",
+    "source_version": "main snapshot",
+    "actual_import": {
+      "Vulnerability": 444886,
+      "checkpoint_path": "prepared/66a44a6f7a8365a4772b060ff8fb238ff4c185831553f12d7692a4d5ba84cc0e/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 0,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:48:08.309596+00:00",
+      "imported": 444886,
+      "quarantine_path": "prepared/66a44a6f7a8365a4772b060ff8fb238ff4c185831553f12d7692a4d5ba84cc0e/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 444886,
+      "resumed_records": 0,
+      "snapshot_id": "cvelist-ea9470ed6844b9d99a1c66c34ab636fe131890582493ac397a2564275b380881-parser2",
+      "source_id": "cvelist",
+      "valid_unique": 444886
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "20e88afd12e0eb8e8432600303a9423277a19020916c17a201b61fedcac5bb5b",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-pypi.zip",
+    "retrieved_at": "2026-12-10T18:31:47.234957+00:00",
+    "snapshot_id": "osv-pypi-20e88afd12e0eb8e8432600303a9423277a19020916c17a201b61fedcac5bb5b-parser3",
+    "source_id": "osv-pypi",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/PyPI/all.zip",
+    "source_version": "download-2026-12-10T18:31:47.178216+00:00",
+    "actual_import": {
+      "Advisory": 27244,
+      "checkpoint_path": "prepared/9e92c7422cba28a6d85588b07c1a635077f8344e36159c7f46482bb472ba703d/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 14361,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:48:25.344272+00:00",
+      "imported": 27244,
+      "quarantine_path": "prepared/9e92c7422cba28a6d85588b07c1a635077f8344e36159c7f46482bb472ba703d/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 27244,
+      "resumed_records": 0,
+      "snapshot_id": "osv-pypi-20e88afd12e0eb8e8432600303a9423277a19020916c17a201b61fedcac5bb5b-parser3",
+      "source_id": "osv-pypi",
+      "valid_unique": 27244
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "5a26ac5037a947ba65c61e92307a7b56729939f622b1380c4adfaddc20969c26",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-npm.zip",
+    "retrieved_at": "2026-12-10T18:32:32.959057+00:00",
+    "snapshot_id": "osv-npm-5a26ac5037a947ba65c61e92307a7b56729939f622b1380c4adfaddc20969c26-parser3",
+    "source_id": "osv-npm",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/npm/all.zip",
+    "source_version": "download-2026-12-10T18:32:32.703286+00:00",
+    "actual_import": {
+      "Advisory": 234297,
+      "checkpoint_path": "prepared/d2ee2470c917a1d75b0686a8c819f1ccb1f35f6bf8c83046e17168c8243bdbfb/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 6941,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:51:08.176486+00:00",
+      "imported": 234297,
+      "quarantine_path": "prepared/d2ee2470c917a1d75b0686a8c819f1ccb1f35f6bf8c83046e17168c8243bdbfb/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 234297,
+      "resumed_records": 0,
+      "snapshot_id": "osv-npm-5a26ac5037a947ba65c61e92307a7b56729939f622b1380c4adfaddc20969c26-parser3",
+      "source_id": "osv-npm",
+      "valid_unique": 234297
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "301b2289781658e019eaf7025ca85e219fcd77a662fc2d6eaf076fafda0cbb65",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-go.zip",
+    "retrieved_at": "2026-12-10T18:32:36.170766+00:00",
+    "snapshot_id": "osv-go-301b2289781658e019eaf7025ca85e219fcd77a662fc2d6eaf076fafda0cbb65-parser3",
+    "source_id": "osv-go",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/Go/all.zip",
+    "source_version": "download-2026-12-10T18:32:36.151842+00:00",
+    "actual_import": {
+      "Advisory": 10144,
+      "checkpoint_path": "prepared/cdb5c0c252a10e966cc699e7cef2e698b28ad5f12e586401a4635b84bc06a6be/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 9424,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:51:21.016612+00:00",
+      "imported": 10144,
+      "quarantine_path": "prepared/cdb5c0c252a10e966cc699e7cef2e698b28ad5f12e586401a4635b84bc06a6be/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 10144,
+      "resumed_records": 0,
+      "snapshot_id": "osv-go-301b2289781658e019eaf7025ca85e219fcd77a662fc2d6eaf076fafda0cbb65-parser3",
+      "source_id": "osv-go",
+      "valid_unique": 10144
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "2bdcd7757b5b50aedf99a023f92391f60a4fe0c886b45c2af26c1659943aa5df",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-maven.zip",
+    "retrieved_at": "2026-12-10T18:32:38.539598+00:00",
+    "snapshot_id": "osv-maven-2bdcd7757b5b50aedf99a023f92391f60a4fe0c886b45c2af26c1659943aa5df-parser3",
+    "source_id": "osv-maven",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/Maven/all.zip",
+    "source_version": "download-2026-12-10T18:32:38.523706+00:00",
+    "actual_import": {
+      "Advisory": 7318,
+      "checkpoint_path": "prepared/3f3145634e765df00d90a62bd00f3502ffa561152eafb148093662cae41b9fbe/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 7151,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:51:27.462848+00:00",
+      "imported": 7318,
+      "quarantine_path": "prepared/3f3145634e765df00d90a62bd00f3502ffa561152eafb148093662cae41b9fbe/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 7318,
+      "resumed_records": 0,
+      "snapshot_id": "osv-maven-2bdcd7757b5b50aedf99a023f92391f60a4fe0c886b45c2af26c1659943aa5df-parser3",
+      "source_id": "osv-maven",
+      "valid_unique": 7318
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "5c79dd5f41a8f8b95a47db477998112bdbca964404428a82ac6f7e221cf6f4d9",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-crates.io.zip",
+    "retrieved_at": "2026-12-10T18:32:39.854146+00:00",
+    "snapshot_id": "osv-crates.io-5c79dd5f41a8f8b95a47db477998112bdbca964404428a82ac6f7e221cf6f4d9-parser3",
+    "source_id": "osv-crates.io",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/crates.io/all.zip",
+    "source_version": "download-2026-12-10T18:32:39.847185+00:00",
+    "actual_import": {
+      "Advisory": 3304,
+      "checkpoint_path": "prepared/66a987048bf41eafaed5fd32016bcc211189e3a2342247fda922ea107859045a/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 2227,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:51:31.740779+00:00",
+      "imported": 3304,
+      "quarantine_path": "prepared/66a987048bf41eafaed5fd32016bcc211189e3a2342247fda922ea107859045a/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 3304,
+      "resumed_records": 0,
+      "snapshot_id": "osv-crates.io-5c79dd5f41a8f8b95a47db477998112bdbca964404428a82ac6f7e221cf6f4d9-parser3",
+      "source_id": "osv-crates.io",
+      "valid_unique": 3304
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "e677545adab961b2c3fda4a79f262611ff906b9988b7fdf47c3244a3a942e1f3",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-nuget.zip",
+    "retrieved_at": "2026-12-10T18:32:40.986830+00:00",
+    "snapshot_id": "osv-nuget-e677545adab961b2c3fda4a79f262611ff906b9988b7fdf47c3244a3a942e1f3-parser3",
+    "source_id": "osv-nuget",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/NuGet/all.zip",
+    "source_version": "download-2026-12-10T18:32:40.981533+00:00",
+    "actual_import": {
+      "Advisory": 2056,
+      "checkpoint_path": "prepared/b84a4dfed5071816b399a7ac61686871ea427e0c84baf373563feb72f2ef150a/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 1153,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:51:34.307245+00:00",
+      "imported": 2056,
+      "quarantine_path": "prepared/b84a4dfed5071816b399a7ac61686871ea427e0c84baf373563feb72f2ef150a/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 2056,
+      "resumed_records": 0,
+      "snapshot_id": "osv-nuget-e677545adab961b2c3fda4a79f262611ff906b9988b7fdf47c3244a3a942e1f3-parser3",
+      "source_id": "osv-nuget",
+      "valid_unique": 2056
+    }
+  },
+  {
+    "components": {},
+    "content_sha256": "e108e1d4cc7aa26ca3551dbe4b97311fe80dd333014c32d1f873d7c3488e2c06",
+    "kind": "osv",
+    "license_ref": "https://google.github.io/osv.dev/data/",
+    "parser_version": "3",
+    "path": "raw/osv-packagist.zip",
+    "retrieved_at": "2026-12-10T18:32:43.563702+00:00",
+    "snapshot_id": "osv-packagist-e108e1d4cc7aa26ca3551dbe4b97311fe80dd333014c32d1f873d7c3488e2c06-parser3",
+    "source_id": "osv-packagist",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/Packagist/all.zip",
+    "source_version": "download-2026-12-10T18:32:43.544994+00:00",
+    "actual_import": {
+      "Advisory": 7633,
+      "checkpoint_path": "prepared/5007880453e173f3119c06dd4c9cd32a8aa63309f6c82c52f4eb46ddc66c47db/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 6683,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T20:51:43.107088+00:00",
+      "imported": 7633,
+      "quarantine_path": "prepared/5007880453e173f3119c06dd4c9cd32a8aa63309f6c82c52f4eb46ddc66c47db/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 7633,
+      "resumed_records": 0,
+      "snapshot_id": "osv-packagist-e108e1d4cc7aa26ca3551dbe4b97311fe80dd333014c32d1f873d7c3488e2c06-parser3",
+      "source_id": "osv-packagist",
+      "valid_unique": 7633
+    }
+  },
+  {
+    "components": {
+      "original_sha256": "ee47828ec2ca65d165ebe518609ee2a8bf7eacb1bfa6cc9ab51137a05b915858"
+    },
+    "content_sha256": "f617038be6c5a26721d2d967c0f0b9f645b753552234c2a28d8cd598163c8a86",
+    "kind": "documents",
+    "license_ref": "https://www.debian.org/license",
+    "parser_version": "1",
+    "path": "raw/debian.json",
+    "retrieved_at": "2026-12-10T18:35:10.741124+00:00",
+    "snapshot_id": "debian-f617038be6c5a26721d2d967c0f0b9f645b753552234c2a28d8cd598163c8a86",
+    "source_id": "debian",
+    "source_url": "https://security-tracker.debian.org/tracker/data/json",
+    "source_version": "branches-bookworm-trixie",
+    "actual_import": {
+      "Advisory": 79797,
+      "coverage_percent": 100,
+      "declared_links": 79797,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:41:26.638263+00:00",
+      "imported": 79797,
+      "received": 79797,
+      "snapshot_id": "debian-f617038be6c5a26721d2d967c0f0b9f645b753552234c2a28d8cd598163c8a86",
+      "source_id": "debian",
+      "valid_unique": 79797
+    }
+  },
+  {
+    "components": {
+      "archive_sha256": "4269434a2e739667a54e086ccc77aff696848e1b1b336ded9f409df996f89006",
+      "documents": {
+        "AI-Powered_Advertising_Systems_Security_Cheat_Sheet": {
+          "sha256": "400e988bf5c7342120b94e6e9820e4847507a638b4a89135a7138889e946e764",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/AI-Powered_Advertising_Systems_Security_Cheat_Sheet.md"
+        },
+        "AI_Agent_Security_Cheat_Sheet": {
+          "sha256": "e641e0a147e9926bc6491cafa98175a22a1af739d44d805856b6691aa591f015",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/AI_Agent_Security_Cheat_Sheet.md"
+        },
+        "AML_Sanctions_AI_Agent_Payments_Cheat_Sheet": {
+          "sha256": "b8a07c1a535a4bc7ce8c4473f2ab018db16366411a80c6a2c58cb1a5cca79229",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/AML_Sanctions_AI_Agent_Payments_Cheat_Sheet.md"
+        },
+        "Access_Control_Cheat_Sheet": {
+          "sha256": "4c3f631b959cb88c4aa5b040ec7a6da259fa5a0d01c03c9ce12f5df6face0de7",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Access_Control_Cheat_Sheet.md"
+        },
+        "Authentication_Cheat_Sheet": {
+          "sha256": "5a77b43879e1b14dde056298e2c55405fd566f4fd619a14894d3fdc1ac421d72",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Authentication_Cheat_Sheet.md"
+        },
+        "Authentication_Patterns_Cheat_Sheet": {
+          "sha256": "c7a8d3f0d3b29de394e50ad6b51c292295260542b58f7aa13c6bd99d92c2d4ff",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Authentication_Patterns_Cheat_Sheet.md"
+        },
+        "Authorization_Cheat_Sheet": {
+          "sha256": "fb8b6e5c60ed783025beefb5049142fd9da02d01f5c95de18a19d26479737975",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Authorization_Cheat_Sheet.md"
+        },
+        "Authorization_Decisions_And_Output_Handling_Cheat_Sheet": {
+          "sha256": "f24f68ec8d30ccad79b2e7953a652a07ecab39a64865e3323e1eec7c81c6ee53",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Authorization_Decisions_And_Output_Handling_Cheat_Sheet.md"
+        },
+        "Authorization_Patterns_Cheat_Sheet": {
+          "sha256": "21c44f4373bedc1ae87790f1442996e755a772d57ff38b11b42156fac95dbbd5",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Authorization_Patterns_Cheat_Sheet.md"
+        },
+        "Authorization_Policy_And_Data_Distribution_Cheat_Sheet": {
+          "sha256": "3bef7efe2175e3fffd4a59c015621e4bdba8998829c6682fbe7114be85179331",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Authorization_Policy_And_Data_Distribution_Cheat_Sheet.md"
+        },
+        "Automotive_Security_Cheat_Sheet": {
+          "sha256": "fdd1f04ce615764b3b19079927e297e65b8fa21efd6cfac989cfb0a9d8871bb9",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Automotive_Security_Cheat_Sheet.md"
+        },
+        "Bean_Validation_Cheat_Sheet": {
+          "sha256": "8e2feed29bcd0d14e8aa883eb06463296a3e647de272d8d192ed988aa7ebed7c",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Bean_Validation_Cheat_Sheet.md"
+        },
+        "Bot_Management_and_Anti-Automation_Cheat_Sheet": {
+          "sha256": "fd88fb51c1375b95390a31b1dfc18dcca4feaa0aeaa343f7c3d2bf9a37f9a99b",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet.md"
+        },
+        "Browser_Extension_Vulnerabilities_Cheat_Sheet": {
+          "sha256": "96e6dd421d78c996ba08337dac56f3ba54e65178031751e7e945ff682dbaf6ae",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Browser_Extension_Vulnerabilities_Cheat_Sheet.md"
+        },
+        "Business_Logic_Security_Cheat_Sheet": {
+          "sha256": "5285494a6408050e9d1e4f50902c20386ba8cb450951a851eb4c6290d302012e",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Business_Logic_Security_Cheat_Sheet.md"
+        },
+        "C-Based_Toolchain_Hardening_Cheat_Sheet": {
+          "sha256": "f26ae8be5b1d7649f8cdcf363d1d49b76ba2dfebeaed1d4c16bff2466b7f4bde",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.md"
+        },
+        "CI_CD_Security_Cheat_Sheet": {
+          "sha256": "8656b97cd27f4f9a6a14b044d06dbcbdb15c61fc0b90a07a949e02b87be52f89",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/CI_CD_Security_Cheat_Sheet.md"
+        },
+        "CORS_Security_Cheat_Sheet": {
+          "sha256": "be0aa52d21fddcb446ddb073c982c5542bf57f1888fabd617bfd4b27869092f2",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/CORS_Security_Cheat_Sheet.md"
+        },
+        "Choosing_and_Using_Security_Questions_Cheat_Sheet": {
+          "sha256": "9b009a2e176edadbe84953f5f003133281f2053e5d891f703abd383473106c29",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.md"
+        },
+        "Clickjacking_Defense_Cheat_Sheet": {
+          "sha256": "01d29bea979845416ea4ba7b68a4ecfa03da555ede0b6b0084d4c6b9cf2e8518",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Clickjacking_Defense_Cheat_Sheet.md"
+        },
+        "Cloud_Secrets_Management_Cheat_Sheet": {
+          "sha256": "1b0bb2ff27d7155ad956999b711e9de4de680a711b441a21d9a9e2b1eb52e382",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Cloud_Secrets_Management_Cheat_Sheet.md"
+        },
+        "Content_Security_Policy_Cheat_Sheet": {
+          "sha256": "4d5e2f4d1c42ae58672fabb8088b2254ce5e6990432b58e110604942f14b34d0",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Content_Security_Policy_Cheat_Sheet.md"
+        },
+        "Cookie_Theft_Mitigation_Cheat_Sheet": {
+          "sha256": "159b9845f76df328d3ce2b524003fec70bda3b6268fa53ad81c100e36b855782",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.md"
+        },
+        "Credential_Stuffing_Prevention_Cheat_Sheet": {
+          "sha256": "d3ad6e7fce8b568ef9dd2242dde9c2fe26ba88aa80c274407faec503625acc04",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.md"
+        },
+        "Cross-Site_Request_Forgery_Prevention_Cheat_Sheet": {
+          "sha256": "dfa755756257d3b9f2a0b81679b7c493136cab13254b08dd0f98267807e36bfe",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md"
+        },
+        "Cross_Site_Scripting_Prevention_Cheat_Sheet": {
+          "sha256": "674f064ba5d56c28f7cad85c92db56c0fc6902a395c2aa2a790ecf18b9efa6fa",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md"
+        },
+        "Cryptographic_Storage_Cheat_Sheet": {
+          "sha256": "9bdcb00e6ea9318f6a0cb33b388dab4e5d08ae92b82d16083ddb971546866594",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Cryptographic_Storage_Cheat_Sheet.md"
+        },
+        "DOM_Clobbering_Prevention_Cheat_Sheet": {
+          "sha256": "118a4e2b9b9301b3c8d0e0832bf1450898d4d130c225358d5749fcb8c6c38af3",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/DOM_Clobbering_Prevention_Cheat_Sheet.md"
+        },
+        "DOM_based_XSS_Prevention_Cheat_Sheet": {
+          "sha256": "421639d8a75fb326981a6823b1a1876da00c7ad6ce8f4f32d7ad6cb631313972",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.md"
+        },
+        "Database_Security_Cheat_Sheet": {
+          "sha256": "973ca090a9f4d4547b56e41dae2b1fc9cf62c2088f34bbd8a9e42928205f1cc2",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Database_Security_Cheat_Sheet.md"
+        },
+        "Denial_of_Service_Cheat_Sheet": {
+          "sha256": "667446e7c75a9bd1ef971162bc22a478075478234eb157c5ad080caf6a52ddee",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Denial_of_Service_Cheat_Sheet.md"
+        },
+        "Dependency_Graph_SBOM_Cheat_Sheet": {
+          "sha256": "6a05f465580effc5cb27b8867bc0c89ab7386ff101985f601927409901210f53",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Dependency_Graph_SBOM_Cheat_Sheet.md"
+        },
+        "Deserialization_Cheat_Sheet": {
+          "sha256": "a822b4248810a77d6a6de53f41a8c5723ceba8e6d097c7990567b64dd8809fed",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Deserialization_Cheat_Sheet.md"
+        },
+        "Django_REST_Framework_Cheat_Sheet": {
+          "sha256": "1da387ad52494c06b7f0e431c958d187bbc57800949d76e966d85f61e4f3d29e",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Django_REST_Framework_Cheat_Sheet.md"
+        },
+        "Django_Security_Cheat_Sheet": {
+          "sha256": "d8ae8d14c35c0231adbf75a6de5e4723c3df7100fb5c6bab6dc6554914a5a564",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Django_Security_Cheat_Sheet.md"
+        },
+        "Docker_Security_Cheat_Sheet": {
+          "sha256": "594d29425d182e459d4037d8427d3fa6bc355e860bb1453649972591f67eb492",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Docker_Security_Cheat_Sheet.md"
+        },
+        "DotNet_Security_Cheat_Sheet": {
+          "sha256": "7af692ab5e0bf1d5f3f330fc8791a2593a3640f3d071d44581df6008633bf340",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/DotNet_Security_Cheat_Sheet.md"
+        },
+        "Drone_Security_Cheat_Sheet": {
+          "sha256": "7529008536f7be90b9cf455119fc1a6e29d7fdb99dd06d7bf9660f8fe1c63907",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Drone_Security_Cheat_Sheet.md"
+        },
+        "Email_Validation_and_Verification_Cheat_Sheet": {
+          "sha256": "81c526550616a448a50f481013b95aeb3002710cf1f33b84eb7c3ca85f6828dc",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Email_Validation_and_Verification_Cheat_Sheet.md"
+        },
+        "Error_Handling_Cheat_Sheet": {
+          "sha256": "14314923abd95f117192bd7fcae2d9c313b476229fd55f4db6caa5c82d2d9dd1",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Error_Handling_Cheat_Sheet.md"
+        },
+        "FastAPI_Security_Cheat_Sheet": {
+          "sha256": "b91e03747d2577d4a8a110775dca0ae2a5147069d21c1d6ffc826fba3ac41de3",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/FastAPI_Security_Cheat_Sheet.md"
+        },
+        "File_Upload_Cheat_Sheet": {
+          "sha256": "04a60259450e210c7a207f3619fcf268d0a8039885481199930a7008d70be1b3",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/File_Upload_Cheat_Sheet.md"
+        },
+        "Forgot_Password_Cheat_Sheet": {
+          "sha256": "a495a93b638fda9d062bde58da26a0c79e4251915999fcbc94ca98491a7c0c05",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Forgot_Password_Cheat_Sheet.md"
+        },
+        "GitHub_Actions_Security_Cheat_Sheet": {
+          "sha256": "c6480cd3406292dd1873680142a559447e32421e2851ef45af6620cbcfe0cdec",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/GitHub_Actions_Security_Cheat_Sheet.md"
+        },
+        "GraphQL_Cheat_Sheet": {
+          "sha256": "ac7ee0db1e44f620b0adb9c2d7eeb465968e423c843a5d6872a00c4dbac96104",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/GraphQL_Cheat_Sheet.md"
+        },
+        "HTML5_Security_Cheat_Sheet": {
+          "sha256": "e6cf28dfde3e5e94dbed3c279572182d432d09369be0d11a5789065b5466ef93",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/HTML5_Security_Cheat_Sheet.md"
+        },
+        "HTTP_Headers_Cheat_Sheet": {
+          "sha256": "5f0772d3c1a7cde8f94817e42369f82f9f34c767b4794f3994dd05eb3e922417",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/HTTP_Headers_Cheat_Sheet.md"
+        },
+        "HTTP_Request_Smuggling_Prevention_Cheat_Sheet": {
+          "sha256": "d445e0dbb43621a602c88fe34fb2f7e0b15110b453d6ecc2978bac653e90b723",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/HTTP_Request_Smuggling_Prevention_Cheat_Sheet.md"
+        },
+        "HTTP_Strict_Transport_Security_Cheat_Sheet": {
+          "sha256": "5475d02d74e8715c1aec0a641bf1bb0ec05b9cdd4f5754d33d147047f2d00bd5",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.md"
+        },
+        "Identity_Propagation_Patterns_Cheat_Sheet": {
+          "sha256": "8e1f1aeac4b23bd33cf18a6fe4a106d0cbafc4f151c7666b27794f38b5ad4d4f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Identity_Propagation_Patterns_Cheat_Sheet.md"
+        },
+        "Infrastructure_as_Code_Security_Cheat_Sheet": {
+          "sha256": "2eb14da93fb19cdbcc717d637d6811e1c32c8f05ee07d0e3bb183ead07cc721f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.md"
+        },
+        "Injection_Prevention_Cheat_Sheet": {
+          "sha256": "c1e78715596c89402f1646ce155914f0b127f9d124c3f10f0e77c890b42efe0d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Injection_Prevention_Cheat_Sheet.md"
+        },
+        "Injection_Prevention_in_Java_Cheat_Sheet": {
+          "sha256": "9210fc6a001e685ff10892cd90140cd6cab7f4eead641f7b15eab7931894352a",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Injection_Prevention_in_Java_Cheat_Sheet.md"
+        },
+        "Input_Validation_Cheat_Sheet": {
+          "sha256": "44d7f1ee743afe4403cde74af4d8ca0c3440eeae624425423e96c1ebe57cd146",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Input_Validation_Cheat_Sheet.md"
+        },
+        "Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet": {
+          "sha256": "3b0cef632300124beb38ba4169cc163cfce44dd768885e58fb56b4285c42da7f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.md"
+        },
+        "JAAS_Cheat_Sheet": {
+          "sha256": "4389175cd8dff0034b2352efa88325dde9eb0e2e687215d8774b69fb57e99c6e",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/JAAS_Cheat_Sheet.md"
+        },
+        "JSON_Web_Token_Cheat_Sheet": {
+          "sha256": "82d03bd433b3afee6eddbf8eff2d57f7d52606a2876d9194c3c098c307c811a4",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/JSON_Web_Token_Cheat_Sheet.md"
+        },
+        "JavaScript_and_TypeScript_Security_Cheat_Sheet": {
+          "sha256": "90fd109b5b162f402b867769e2111652d5c59efa74d45d02578dc8f4257992fa",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/JavaScript_and_TypeScript_Security_Cheat_Sheet.md"
+        },
+        "Java_Security_Cheat_Sheet": {
+          "sha256": "08f3d15b76042ad16eaa381540f58c3d1e585535e6e48674d0e6729f3d3c9bd0",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Java_Security_Cheat_Sheet.md"
+        },
+        "Key_Management_Cheat_Sheet": {
+          "sha256": "c2d08b03e16812944acdfc7be237a4f3414a9a5c43cd24a5f6620fa0904a5639",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Key_Management_Cheat_Sheet.md"
+        },
+        "Kubernetes_Security_Cheat_Sheet": {
+          "sha256": "b8cbda687fddbc272bc99c9e7d132db9b1fa88beef5e82c8c9be414df21279a8",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Kubernetes_Security_Cheat_Sheet.md"
+        },
+        "LDAP_Injection_Prevention_Cheat_Sheet": {
+          "sha256": "bd7fce6f73cee17ae1c953174e25cb294b0295a6bca24828616c8e4c13974f46",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.md"
+        },
+        "LLM_Prompt_Injection_Prevention_Cheat_Sheet": {
+          "sha256": "62b05b77e83daf4ba78718732f02025adf1d0d54edbdfe715670a9ea60a8376c",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.md"
+        },
+        "Laravel_Cheat_Sheet": {
+          "sha256": "b2c7c2f38b6ab77394595010e2d99713280f6ccd9087163d3bdfe43c4ddd16b0",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Laravel_Cheat_Sheet.md"
+        },
+        "Legacy_Application_Management_Cheat_Sheet": {
+          "sha256": "f69bd38c624efdc5cd6db973b5a7d5c2c53d71cd660184b605dfcf589495d991",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Legacy_Application_Management_Cheat_Sheet.md"
+        },
+        "Logging_Cheat_Sheet": {
+          "sha256": "7d7624e56d5d53e92360916e0791291e7c74c7da19d03942c7b177fd164d72f7",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Logging_Cheat_Sheet.md"
+        },
+        "Logging_Vocabulary_Cheat_Sheet": {
+          "sha256": "f1d3f01ecb410576637b00ffddb1a6c76b10611796d010cf88e34b54394dfcf9",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Logging_Vocabulary_Cheat_Sheet.md"
+        },
+        "MCP_Security_Cheat_Sheet": {
+          "sha256": "b9d13de20dcdb5aa94e447ea88c1cd3ae68026d7871a6017500cd6c036037a4d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/MCP_Security_Cheat_Sheet.md"
+        },
+        "Mass_Assignment_Cheat_Sheet": {
+          "sha256": "f325d48b32fd86e2b5450f51ccf773b639263f3c16b6daf6634587c262e5d4ea",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Mass_Assignment_Cheat_Sheet.md"
+        },
+        "Micro_Frontend_Security_Cheat_Sheet": {
+          "sha256": "73bba36a2f0361448ae1bc9e865ada98692f3bc5259343b53ac780e2f767077a",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Micro_Frontend_Security_Cheat_Sheet.md"
+        },
+        "Microservices_Security_Cheat_Sheet": {
+          "sha256": "8536aca65d330baad4aae41498b0ee1e8dec4732c71905db73c0786b37cac455",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Microservices_Security_Cheat_Sheet.md"
+        },
+        "Microservices_based_Security_Arch_Doc_Cheat_Sheet": {
+          "sha256": "b21fe12a626314a57b8774eab51b677b6b7b414f6f155c73ad091f90d90580d4",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Microservices_based_Security_Arch_Doc_Cheat_Sheet.md"
+        },
+        "Mobile_Application_Security_Cheat_Sheet": {
+          "sha256": "9a7897fb9589a317f0b3563b9f5ad10c221c5e33e87d136364125130981bd10c",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Mobile_Application_Security_Cheat_Sheet.md"
+        },
+        "Multi_Tenant_Security_Cheat_Sheet": {
+          "sha256": "ed7322778a3ff954e4667f05f9c1c4ba24657b326a3df6b591e04456e3bd458d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.md"
+        },
+        "Multifactor_Authentication_Cheat_Sheet": {
+          "sha256": "7b3e8393cf7ab18f4ff16d6c429bd83a3748d2f0caa79a3a81b0e2df98a2731c",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Multifactor_Authentication_Cheat_Sheet.md"
+        },
+        "NPM_Security_Cheat_Sheet": {
+          "sha256": "2b85d5f8f43358e63827054331d25215a56730d96f6cf79429601df2c7517e10",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/NPM_Security_Cheat_Sheet.md"
+        },
+        "Network_Segmentation_Cheat_Sheet": {
+          "sha256": "dcac7ea438e58fc2959e774e1072f4f3f8995ffd7629238896e4b85653a6e348",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Network_Segmentation_Cheat_Sheet.md"
+        },
+        "Nextjs_Security_Cheat_Sheet": {
+          "sha256": "f69020ede46658477769b75a3c184b565ec80fd55ae4b3b9c0f8a50d91f63150",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Nextjs_Security_Cheat_Sheet.md"
+        },
+        "NoSQL_Security_Cheat_Sheet": {
+          "sha256": "e76cd07fd80b15044cde24138a6377353927552e2adf6476088a6d7723e990f0",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/NoSQL_Security_Cheat_Sheet.md"
+        },
+        "NodeJS_Docker_Cheat_Sheet": {
+          "sha256": "0f6e11609574d6d45c404aa1ce6860ef5f089fff3c7c6e431e847cbd4acd1d6e",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/NodeJS_Docker_Cheat_Sheet.md"
+        },
+        "Nodejs_Security_Cheat_Sheet": {
+          "sha256": "4f94c895d72c668b6d0f4c277da3af2b4044e8b96d4b36f26385a54f126107e9",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Nodejs_Security_Cheat_Sheet.md"
+        },
+        "OAuth2_Cheat_Sheet": {
+          "sha256": "89bbd0528de480a7d17f210f651fce84efd7eed9450df984aefb2c306ebb684a",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/OAuth2_Cheat_Sheet.md"
+        },
+        "OS_Command_Injection_Defense_Cheat_Sheet": {
+          "sha256": "b497005071ae30fce01d1e911a4a7ee5375157496b92b8f1a497b3224fb32d6d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.md"
+        },
+        "PHP_Configuration_Cheat_Sheet": {
+          "sha256": "ee750006612a9b4ff85a1795a86f354194ad1a5598c22f6efd7919916e78be26",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/PHP_Configuration_Cheat_Sheet.md"
+        },
+        "Passkey_Security_Cheat_Sheet": {
+          "sha256": "f2b4baf177eefbc0993c6dbec59cc574ad0f4f3545ffb84cf06cce058e82fa8c",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Passkey_Security_Cheat_Sheet.md"
+        },
+        "Password_Storage_Cheat_Sheet": {
+          "sha256": "5004d1ead2dfa8270df8be7789c9decb39746261639ddf271e24ba1ac68b32a1",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Password_Storage_Cheat_Sheet.md"
+        },
+        "Path_Traversal_Prevention_Cheat_Sheet": {
+          "sha256": "a21ddb414f19267b714a3191083ae2de68c5a4a01390bacf22184953a37a115f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.md"
+        },
+        "Pinning_Cheat_Sheet": {
+          "sha256": "f13b429574722530fca79921e1572807717e6be92d5de533e6a95866326a8e19",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Pinning_Cheat_Sheet.md"
+        },
+        "Post_Quantum_Cryptography_Cheat_Sheet": {
+          "sha256": "0ea6f9230cb148d7cf364572a4122b4ceee839939ca67eb8996a448837f2ccde",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Post_Quantum_Cryptography_Cheat_Sheet.md"
+        },
+        "Prototype_Pollution_Prevention_Cheat_Sheet": {
+          "sha256": "468f9279555b7bf3205e7dfa79edf6e2186da27f7f2f24879fe6065fe6e42beb",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.md"
+        },
+        "Query_Parameterization_Cheat_Sheet": {
+          "sha256": "273a906037e6389dc1683e44272bba9392807c477060f7736f403d6e20ff57ec",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Query_Parameterization_Cheat_Sheet.md"
+        },
+        "RAG_Security_Cheat_Sheet": {
+          "sha256": "254b97ab31a706338b3b25d030fc68842edcfe901c52677acae51772d45d546f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/RAG_Security_Cheat_Sheet.md"
+        },
+        "REST_Assessment_Cheat_Sheet": {
+          "sha256": "99e5991b67f4a13ffaf642fd0130abca8df7de292f275abd5a365f6e0d9035f6",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/REST_Assessment_Cheat_Sheet.md"
+        },
+        "REST_Security_Cheat_Sheet": {
+          "sha256": "07291ea45b1f05936f3a8e2f959e9f4cfc14545f3d912c8158a2c0c93749baf1",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/REST_Security_Cheat_Sheet.md"
+        },
+        "React_Security_Cheat_Sheet": {
+          "sha256": "5299a21583ad192b24a549e34f43b0525b6ad70ffe98ec3bdda9a0197b2ce60b",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/React_Security_Cheat_Sheet.md"
+        },
+        "Ruby_on_Rails_Cheat_Sheet": {
+          "sha256": "76c9493c2f0ff6d60529c248a6764d87cff33d1d98d012c7154363804a2cb43f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Ruby_on_Rails_Cheat_Sheet.md"
+        },
+        "SAML_Security_Cheat_Sheet": {
+          "sha256": "aea035b38b94000bf76943931e0e23b9358ad4c27c78add3bd3323c08419ab97",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/SAML_Security_Cheat_Sheet.md"
+        },
+        "SQL_Injection_Prevention_Cheat_Sheet": {
+          "sha256": "6c377eef95804d03ed29c27b8002a1d714ced833dfc651e1ee69ccf4abdadd6b",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md"
+        },
+        "Secrets_Management_Cheat_Sheet": {
+          "sha256": "201bf1c6e751123d3f256d5bc83e040394e48ba38f85c13a64f5b0c34e07bc1a",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secrets_Management_Cheat_Sheet.md"
+        },
+        "Secure_AI_Model_Ops_Cheat_Sheet": {
+          "sha256": "4d12328a5c39b315382ef22274b2d349a0cc93448497d96b08f5dbe38375fdbb",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.md"
+        },
+        "Secure_Application_Development_Cheat_Sheet": {
+          "sha256": "3cc008323a09e44682e1f36d203374a705d3aa2a33556c0e01216a27e90b0408",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secure_Application_Development_Cheat_Sheet.md"
+        },
+        "Secure_Cloud_Architecture_Cheat_Sheet": {
+          "sha256": "59e21edfcdc9f082a9641e5087cd459c0265b7fa6ff80fb71759550a788d4ed7",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.md"
+        },
+        "Secure_Code_Review_Cheat_Sheet": {
+          "sha256": "1b0aba295eccb1817747e56b2ac8433a31b9ab772cc0595ec468fa2e4e566d19",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secure_Code_Review_Cheat_Sheet.md"
+        },
+        "Secure_Coding_with_AI_Cheat_Sheet": {
+          "sha256": "574a7136df071013fcb284a07cb64e29117f819d7cba9586b642e17830190c96",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.md"
+        },
+        "Secure_Product_Design_Cheat_Sheet": {
+          "sha256": "3a00d4af863adc1badcca14ffb1243daabbd30020364fc09475940414f4e58ff",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Secure_Product_Design_Cheat_Sheet.md"
+        },
+        "Security_Terminology_Cheat_Sheet": {
+          "sha256": "d6964d8597adc4c374037bd4cf514024bdd606fd9e538122a3162fad5b023a09",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Security_Terminology_Cheat_Sheet.md"
+        },
+        "Server_Side_Document_and_Media_Rendering_Cheat_Sheet": {
+          "sha256": "e649ee33d37c07dce847b007423c5de94d14c2b1383332e38adc41bc7b31bcb8",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Server_Side_Document_and_Media_Rendering_Cheat_Sheet.md"
+        },
+        "Server_Side_Request_Forgery_Prevention_Cheat_Sheet": {
+          "sha256": "f30e5c4c62a92ad602c07a79eae291dd055303dcc5f4fd45536111201114b655",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md"
+        },
+        "Server_Side_Template_Injection_Prevention_Cheat_Sheet": {
+          "sha256": "b21ce4d14d7af3f964682707d3c49202a7bae030fd13b63a699f3502fa703fd6",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Server_Side_Template_Injection_Prevention_Cheat_Sheet.md"
+        },
+        "Serverless_FaaS_Security_Cheat_Sheet": {
+          "sha256": "a51e77364da96c9e91fbc9b11d5e19dab7621783cd33a6a66b77eb374fdb920d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Serverless_FaaS_Security_Cheat_Sheet.md"
+        },
+        "Session_Management_Cheat_Sheet": {
+          "sha256": "1018bc5674515576c302f9576da3e9e65e0cc8c22ead94853bb05b2b642a1831",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Session_Management_Cheat_Sheet.md"
+        },
+        "Software_Supply_Chain_Security_Cheat_Sheet": {
+          "sha256": "55d81a2d3a3f5396af33f8c71c6812951aeec9ae1b4a04b9223bfa41c2e0e2a5",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.md"
+        },
+        "Subdomain_Takeover_Prevention_Cheat_Sheet": {
+          "sha256": "a5de3b44e98469d7dce5002f05bdc33bc476ba086687a8efdfc4d3bee96dc32a",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Subdomain_Takeover_Prevention_Cheat_Sheet.md"
+        },
+        "Symfony_Cheat_Sheet": {
+          "sha256": "5ba4d5ea762084f3390eea23a8ee2f064e7bed1807a093e3a2f045eb5e472abd",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Symfony_Cheat_Sheet.md"
+        },
+        "TLS_Cipher_String_Cheat_Sheet": {
+          "sha256": "7c18cf1cfdb38a87a14a9fc68523b060b76df18f925084dda1ddb112734226a5",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/TLS_Cipher_String_Cheat_Sheet.md"
+        },
+        "Third_Party_Javascript_Management_Cheat_Sheet": {
+          "sha256": "c2c7d7b96e3418d734e992f21f4f182cb8a7155c6e33c0197eb1e1f3d15fc934",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.md"
+        },
+        "Third_Party_Payment_Gateway_Integration_Cheat_Sheet": {
+          "sha256": "0e5f15c43a7fe74356b8f800bc05f0eb65557fc57d3ee91a10751e652ca5eb25",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Third_Party_Payment_Gateway_Integration_Cheat_Sheet.md"
+        },
+        "Transaction_Authorization_Cheat_Sheet": {
+          "sha256": "27d1895544522c0185f2d5b91adf45b7d946f015d69b37b1e4d135254752a828",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Transaction_Authorization_Cheat_Sheet.md"
+        },
+        "Transport_Layer_Protection_Cheat_Sheet": {
+          "sha256": "86ddfbe1de52c3573d687a8fb0e5d3f72d034038c7650d46984e77d7bbff571d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Transport_Layer_Protection_Cheat_Sheet.md"
+        },
+        "Transport_Layer_Security_Cheat_Sheet": {
+          "sha256": "b5be86bcfe5c984150d7111624f77a132b7fa180412928d4712ed1d2ce76b60d",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Transport_Layer_Security_Cheat_Sheet.md"
+        },
+        "Unvalidated_Redirects_and_Forwards_Cheat_Sheet": {
+          "sha256": "e9cc4acd0ed7bb9af6f2e4385f707ba2dbdd6e9e77fef281e2bcee8536d8d4b1",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.md"
+        },
+        "User_Privacy_Protection_Cheat_Sheet": {
+          "sha256": "868dd3d8eb4b76826db1173eb3072b911e0903fc60ffc96a48a4794f1960805e",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/User_Privacy_Protection_Cheat_Sheet.md"
+        },
+        "Verifying_Third_Party_Agent_Execution_Evidence_Cheat_Sheet": {
+          "sha256": "6f55bba3cc85b9a78503aee0dea8644ffa78b264d6fe0b276573637c4a54f151",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Verifying_Third_Party_Agent_Execution_Evidence_Cheat_Sheet.md"
+        },
+        "Virtual_Patching_Cheat_Sheet": {
+          "sha256": "6f3d90952b5fa8e4c3548703bc335c1fe30201cdd87822b937c7e84ca8b88b5b",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Virtual_Patching_Cheat_Sheet.md"
+        },
+        "Vulnerability_Disclosure_Cheat_Sheet": {
+          "sha256": "7965bdb3df8b89abf1ae2e571369cdbecae40854bef81c7f01746196eb520a56",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.md"
+        },
+        "Vulnerable_Dependency_Management_Cheat_Sheet": {
+          "sha256": "ec28aee905747a07605373fc21719f58c5e52f7f9da77be924f98f41620fdada",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.md"
+        },
+        "WebSocket_Security_Cheat_Sheet": {
+          "sha256": "f4fb80c64c2e4d9de6af9a5a00b9050bfdfb0df9a18e09f8621da3c136f224f9",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/WebSocket_Security_Cheat_Sheet.md"
+        },
+        "Web_Cache_Security_Cheat_Sheet": {
+          "sha256": "12b2391f59796ba5b543495053a59e6338edd03f45bccb2ffbe0b079f8e83b39",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Web_Cache_Security_Cheat_Sheet.md"
+        },
+        "Web_Frontend_Security_Cheat_Sheet": {
+          "sha256": "ea2a622da639084ba71e8c7e125e65ad7b7e98081360dcc8ad355be1c69d9ec5",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Web_Frontend_Security_Cheat_Sheet.md"
+        },
+        "Web_Service_Security_Cheat_Sheet": {
+          "sha256": "0dff0e10cb807bcbef848c98c2c311af9a0296aafffa81d37c18bfba0867fd38",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Web_Service_Security_Cheat_Sheet.md"
+        },
+        "Webhook_Security_Cheat_Sheet": {
+          "sha256": "0e225138f4bdd9ff5adf737f01208bbfc40959714f4d9008ca05b92ae20828a9",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Webhook_Security_Cheat_Sheet.md"
+        },
+        "Workload_Identity_Federation_Cheat_Sheet": {
+          "sha256": "db5d986c1efb1b7ac8ef0f6a591afca94296ace51ed870b9f531491f5176f257",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Workload_Identity_Federation_Cheat_Sheet.md"
+        },
+        "XML_External_Entity_Prevention_Cheat_Sheet": {
+          "sha256": "9363b0048b473dba0b9c3a87bc18b12b3fc910475cf24f6fa63171d1ea9b1afb",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.md"
+        },
+        "XML_Security_Cheat_Sheet": {
+          "sha256": "106447e90f9dad45fa0167d0818954face499218768a773bad28f59ba7c42f92",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/XML_Security_Cheat_Sheet.md"
+        },
+        "XPath_Injection_Prevention_Cheat_Sheet": {
+          "sha256": "77b810cb8c5b685ea2ae74f613e1ddd4654ae10adc8ecc898e0e12cb796a72ef",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/XPath_Injection_Prevention_Cheat_Sheet.md"
+        },
+        "XSS_Filter_Evasion_Cheat_Sheet": {
+          "sha256": "68ba434f50ca11c4b09f9f64adfb24bde941148ba8b488f20c7ae6aea921c4ac",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/XSS_Filter_Evasion_Cheat_Sheet.md"
+        },
+        "XS_Leaks_Cheat_Sheet": {
+          "sha256": "6a803ca0245c1c739e765401f447b18a7be6f0e2fe9fd9dc3012faaf6d9d21ea",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/XS_Leaks_Cheat_Sheet.md"
+        },
+        "Zero_Trust_Architecture_Cheat_Sheet": {
+          "sha256": "58e5bad742de4b58425c6683da8811e73684bd5a5119d943a32d3ac5ef21999f",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/Zero_Trust_Architecture_Cheat_Sheet.md"
+        },
+        "gRPC_Security_Cheat_Sheet": {
+          "sha256": "04bb5cd0e309b576cc41ba9653ffde3306bf8b017c610a6c9c717e0947e442cd",
+          "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/1ca2a035f5dcac1faa48328b4cc7894793eb6c9a/cheatsheets/gRPC_Security_Cheat_Sheet.md"
+        }
+      },
+      "topics": 86
+    },
+    "content_sha256": "261af47b35c938b6689c83e1504daa8f0b21c2d61b8e0a9de824824a1e96d364",
+    "kind": "documents",
+    "license_ref": "CC-BY-SA-4.0",
+    "parser_version": "1",
+    "path": "raw/defense-cards.json",
+    "retrieved_at": "2026-12-10T18:36:10.446671+00:00",
+    "snapshot_id": "defense-cards-261af47b35c938b6689c83e1504daa8f0b21c2d61b8e0a9de824824a1e96d364",
+    "source_id": "defense-cards",
+    "source_url": "https://github.com/OWASP/CheatSheetSeries",
+    "source_version": "1ca2a035f5dcac1faa48328b4cc7894793eb6c9a",
+    "actual_import": {
+      "ReferenceDocument": 221,
+      "coverage_percent": 100,
+      "declared_links": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:41:37.861322+00:00",
+      "imported": 221,
+      "received": 221,
+      "snapshot_id": "defense-cards-261af47b35c938b6689c83e1504daa8f0b21c2d61b8e0a9de824824a1e96d364",
+      "source_id": "defense-cards",
+      "valid_unique": 221
+    }
+  },
+  {
+    "components": {
+      "original": {
+        "path": "raw/nist-csf-original.json",
+        "sha256": "0ac12904a4bcd877ec91be8e7ddc27278c88b0088c7db77d60ee24918e2563e2"
+      }
+    },
+    "content_sha256": "aa78eb4b850cdb59f7bd87f2cf2aee260ffef91fd1ebe7452ca557d7ab800f18",
+    "kind": "documents",
+    "license_ref": "https://www.nist.gov/open/license",
+    "parser_version": "1",
+    "path": "raw/nist-csf.json",
+    "retrieved_at": "2026-12-10T18:38:05.992907+00:00",
+    "snapshot_id": "nist-csf-aa78eb4b850cdb59f7bd87f2cf2aee260ffef91fd1ebe7452ca557d7ab800f18",
+    "source_id": "nist-csf",
+    "source_url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/CSF/v2.0/json/NIST_CSF_v2.0_catalog.json",
+    "source_version": "2.0",
+    "actual_import": {
+      "Control": 225,
+      "coverage_percent": 100,
+      "declared_links": 219,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:41:38.109321+00:00",
+      "imported": 225,
+      "received": 225,
+      "snapshot_id": "nist-csf-aa78eb4b850cdb59f7bd87f2cf2aee260ffef91fd1ebe7452ca557d7ab800f18",
+      "source_id": "nist-csf",
+      "valid_unique": 225
+    }
+  },
+  {
+    "content_sha256": "17dcf5ebedd7f02447f94e1032b184470d45986b0cebeaed864dd3eb818becab",
+    "kind": "osv",
+    "license_ref": "https://documentation.ubuntu.com/security/security-updates/osv/",
+    "parser_version": "3",
+    "path": "raw/ubuntu-17dcf5ebedd7f02447f94e1032b184470d45986b0cebeaed864dd3eb818becab.zip",
+    "resolved_url": "https://storage.googleapis.com/osv-vulnerabilities/Ubuntu/all.zip",
+    "retrieved_at": "2026-12-10T18:39:07.937792+00:00",
+    "snapshot_id": "ubuntu-17dcf5ebedd7f02447f94e1032b184470d45986b0cebeaed864dd3eb818becab-parser3",
+    "source_id": "ubuntu",
+    "source_url": "https://storage.googleapis.com/osv-vulnerabilities/Ubuntu/all.zip",
+    "source_version": "download-snapshot",
+    "actual_import": {
+      "Advisory": 80053,
+      "checkpoint_path": "prepared/3b9cce9bdb717f2d00d301e74b7bdcb432aa9afdea5bd4d07dd14f38d3e07863/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 326299,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:14.286038+00:00",
+      "imported": 80053,
+      "quarantine_path": "prepared/3b9cce9bdb717f2d00d301e74b7bdcb432aa9afdea5bd4d07dd14f38d3e07863/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 80053,
+      "resumed_records": 0,
+      "snapshot_id": "ubuntu-17dcf5ebedd7f02447f94e1032b184470d45986b0cebeaed864dd3eb818becab-parser3",
+      "source_id": "ubuntu",
+      "valid_unique": 80053
+    }
+  },
+  {
+    "components": {
+      "v3.22-main": {
+        "sha256": "f3db1204ed9ee8ba03190abc71e75628b333d594cef1109288a52ad58cd1da20",
+        "url": "https://secdb.alpinelinux.org/v3.22/main.json"
+      },
+      "v3.23-main": {
+        "sha256": "857bc85694aac4310e009e06f7a7cd702d535efb4179e5f70bd04aa4641c528a",
+        "url": "https://secdb.alpinelinux.org/v3.23/main.json"
+      },
+      "v3.24-main": {
+        "sha256": "4dd2e555c51349e64147e8a83b3643ede57fd8c68d6178490d0721bd7a393ed5",
+        "url": "https://secdb.alpinelinux.org/v3.24/main.json"
+      },
+      "v3.25-community": {
+        "sha256": "67091e8ea53e641586f1a6b99faebf91c1cc54a961e13e6b3f2d14bcac4c5be7",
+        "url": "https://secdb.alpinelinux.org/v3.25/community.json"
+      },
+      "v3.25-main": {
+        "sha256": "8a6ebb9101ced13d3f090305cc3b065d3a06f069e87da353bfca08554c1f8f16",
+        "url": "https://secdb.alpinelinux.org/v3.25/main.json"
+      }
+    },
+    "content_sha256": "cdf9fb9ba7db9bc818ba6273aa1787ef1c27762a66899554c7e5d4464b2a5c43",
+    "kind": "documents",
+    "license_ref": "https://alpinelinux.org/about.html",
+    "parser_version": "1",
+    "path": "raw/alpine-cdf9fb9ba7db9bc818ba6273aa1787ef1c27762a66899554c7e5d4464b2a5c43.json",
+    "retrieved_at": "2026-12-10T18:46:14.840646+00:00",
+    "snapshot_id": "alpine-cdf9fb9ba7db9bc818ba6273aa1787ef1c27762a66899554c7e5d4464b2a5c43",
+    "source_id": "alpine",
+    "source_url": "https://secdb.alpinelinux.org/",
+    "source_version": "supported-branches-2026-12-10",
+    "actual_import": {
+      "Advisory": 23165,
+      "coverage_percent": 100,
+      "declared_links": 23165,
+      "duplicate_input": 14,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:46:24.141818+00:00",
+      "imported": 23165,
+      "received": 23179,
+      "snapshot_id": "alpine-cdf9fb9ba7db9bc818ba6273aa1787ef1c27762a66899554c7e5d4464b2a5c43",
+      "source_id": "alpine",
+      "valid_unique": 23165
+    }
+  },
+  {
+    "components": {
+      "A01_2021-Broken_Access_Control.md": {
+        "local_path": "raw/owasp-2021/A01_2021-Broken_Access_Control.md",
+        "sha256": "52d3cef100ba7811e6b83d07737ec01965324aa1a1cb02f1df4dfcc9d960ecaa",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A01_2021-Broken_Access_Control.md"
+      },
+      "A02_2021-Cryptographic_Failures.md": {
+        "local_path": "raw/owasp-2021/A02_2021-Cryptographic_Failures.md",
+        "sha256": "d1d873df01349ea568b406275addb91b5e3b144b4f60fe3c1efb31006a8d518b",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A02_2021-Cryptographic_Failures.md"
+      },
+      "A03_2021-Injection.md": {
+        "local_path": "raw/owasp-2021/A03_2021-Injection.md",
+        "sha256": "c660dd06c1d62d634f41607b243708f5bef1d2865d883065e4601332911a0060",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A03_2021-Injection.md"
+      },
+      "A04_2021-Insecure_Design.md": {
+        "local_path": "raw/owasp-2021/A04_2021-Insecure_Design.md",
+        "sha256": "5584c7ce61acab12f4e58fdf2218793ce7bf76a0de8c9b6051bfc876df145717",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A04_2021-Insecure_Design.md"
+      },
+      "A05_2021-Security_Misconfiguration.md": {
+        "local_path": "raw/owasp-2021/A05_2021-Security_Misconfiguration.md",
+        "sha256": "298e416105dcad5b90a2441151acd3cfebb1181a2b9b2a0feb0397f73082bff4",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A05_2021-Security_Misconfiguration.md"
+      },
+      "A06_2021-Vulnerable_and_Outdated_Components.md": {
+        "local_path": "raw/owasp-2021/A06_2021-Vulnerable_and_Outdated_Components.md",
+        "sha256": "d6616b2e3020dd1c6e017584dec883eddc9dc18dddf3dabd7b5435bd25907e4a",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A06_2021-Vulnerable_and_Outdated_Components.md"
+      },
+      "A07_2021-Identification_and_Authentication_Failures.md": {
+        "local_path": "raw/owasp-2021/A07_2021-Identification_and_Authentication_Failures.md",
+        "sha256": "c4e85c1c4f325a9236959dd5521d52c89e90875b3a0a588c3eadb36a6daaf458",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A07_2021-Identification_and_Authentication_Failures.md"
+      },
+      "A08_2021-Software_and_Data_Integrity_Failures.md": {
+        "local_path": "raw/owasp-2021/A08_2021-Software_and_Data_Integrity_Failures.md",
+        "sha256": "8e7f33afe7a44dadddd55569d11f8abdc8fd835b4733d1ff217c14a35d027365",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A08_2021-Software_and_Data_Integrity_Failures.md"
+      },
+      "A09_2021-Security_Logging_and_Monitoring_Failures.md": {
+        "local_path": "raw/owasp-2021/A09_2021-Security_Logging_and_Monitoring_Failures.md",
+        "sha256": "1b986ddf78270c8f65326469ad9a1e29055edb3810b6386d33acb52aa4fbd53c",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A09_2021-Security_Logging_and_Monitoring_Failures.md"
+      },
+      "A10_2021-Server-Side_Request_Forgery_(SSRF).md": {
+        "local_path": "raw/owasp-2021/A10_2021-Server-Side_Request_Forgery_(SSRF).md",
+        "sha256": "44b7ad63c379545c0cb90cd85ca282214cadabf5b2f52bb39913b461f0d9d071",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en/A10_2021-Server-Side_Request_Forgery_(SSRF).md"
+      }
+    },
+    "content_sha256": "30f8c96fc555cb30004f32546d247a06fa53bbd625c77f7aa929178a78d60751",
+    "kind": "top10",
+    "license_ref": "CC-BY-SA-4.0",
+    "parser_version": "1",
+    "path": "raw/top10-2021-30f8c96fc555cb30004f32546d247a06fa53bbd625c77f7aa929178a78d60751.json",
+    "retrieved_at": "2026-12-10T19:48:48.837533+00:00",
+    "snapshot_id": "top10-2021-30f8c96fc555cb30004f32546d247a06fa53bbd625c77f7aa929178a78d60751",
+    "source_id": "top10-2021",
+    "source_url": "https://github.com/OWASP/Top10/tree/3a31f35346c3f4e90f350395124382fa53af2afe/2021/docs/en",
+    "source_version": "2021",
+    "actual_import": {
+      "Control": 10,
+      "coverage_percent": 100,
+      "declared_links": 197,
+      "excluded": 0,
+      "finished_at": "2026-12-10T19:46:55.102694+00:00",
+      "imported": 10,
+      "received": 10,
+      "snapshot_id": "top10-2021-30f8c96fc555cb30004f32546d247a06fa53bbd625c77f7aa929178a78d60751",
+      "source_id": "top10-2021",
+      "valid_unique": 10
+    }
+  },
+  {
+    "components": {
+      "A01_2025-Broken_Access_Control.md": {
+        "local_path": "raw/owasp-2025/A01_2025-Broken_Access_Control.md",
+        "sha256": "d6ebc4e65422ff4fa32c310dec3c20ed6e804edfd2d06c7e5b8a802645f556ec",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A01_2025-Broken_Access_Control.md"
+      },
+      "A02_2025-Security_Misconfiguration.md": {
+        "local_path": "raw/owasp-2025/A02_2025-Security_Misconfiguration.md",
+        "sha256": "0df66f6c3e23ee8234567b20de786bf579dac1561632dd532d64130bb2aa2d75",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A02_2025-Security_Misconfiguration.md"
+      },
+      "A03_2025-Software_Supply_Chain_Failures.md": {
+        "local_path": "raw/owasp-2025/A03_2025-Software_Supply_Chain_Failures.md",
+        "sha256": "d4108c04991ef2f5ab1d8ef301b51cfeef0fea35c550665c3dcfba7aa346758e",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A03_2025-Software_Supply_Chain_Failures.md"
+      },
+      "A04_2025-Cryptographic_Failures.md": {
+        "local_path": "raw/owasp-2025/A04_2025-Cryptographic_Failures.md",
+        "sha256": "43d7da6637dc9d7ad7d9f7a017afc36123beb96c13d4e35d986f89bca341eaad",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A04_2025-Cryptographic_Failures.md"
+      },
+      "A05_2025-Injection.md": {
+        "local_path": "raw/owasp-2025/A05_2025-Injection.md",
+        "sha256": "d617676bd8d03ab656a481d97a3e8abd2a6241f22ea10326ad05120ba07494ec",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A05_2025-Injection.md"
+      },
+      "A06_2025-Insecure_Design.md": {
+        "local_path": "raw/owasp-2025/A06_2025-Insecure_Design.md",
+        "sha256": "e2b2f572b43ed5a4a82d2b1207c067687c321ecc683893f6bd4c2d2d467e22e4",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A06_2025-Insecure_Design.md"
+      },
+      "A07_2025-Authentication_Failures.md": {
+        "local_path": "raw/owasp-2025/A07_2025-Authentication_Failures.md",
+        "sha256": "9f98e0c8f055b0c87b67078ae9af4799a9f8caf0736a3fdcd66b1b092b1c60da",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A07_2025-Authentication_Failures.md"
+      },
+      "A08_2025-Software_or_Data_Integrity_Failures.md": {
+        "local_path": "raw/owasp-2025/A08_2025-Software_or_Data_Integrity_Failures.md",
+        "sha256": "3739748e2cb72c3935dbab9236ac5cb5061da39a1891362369af0c27102a26ca",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A08_2025-Software_or_Data_Integrity_Failures.md"
+      },
+      "A09_2025-Security_Logging_and_Alerting_Failures.md": {
+        "local_path": "raw/owasp-2025/A09_2025-Security_Logging_and_Alerting_Failures.md",
+        "sha256": "87121126d307ea09dbf073b090609c861c9ded6dc654f73c5ea6436b9522e9c8",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A09_2025-Security_Logging_and_Alerting_Failures.md"
+      },
+      "A10_2025-Mishandling_of_Exceptional_Conditions.md": {
+        "local_path": "raw/owasp-2025/A10_2025-Mishandling_of_Exceptional_Conditions.md",
+        "sha256": "1e05837530582feb3e96d84160cd2286d5ba93348fedca2d8f8fb35eecc27ac4",
+        "url": "https://raw.githubusercontent.com/OWASP/Top10/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en/A10_2025-Mishandling_of_Exceptional_Conditions.md"
+      }
+    },
+    "content_sha256": "1467fb5f5506ce647c1545f11265300a264688aac7d38b0a88309102c5388364",
+    "kind": "top10",
+    "license_ref": "CC-BY-SA-4.0",
+    "parser_version": "1",
+    "path": "raw/top10-2025-1467fb5f5506ce647c1545f11265300a264688aac7d38b0a88309102c5388364.json",
+    "retrieved_at": "2026-12-10T19:48:48.996647+00:00",
+    "snapshot_id": "top10-2025-1467fb5f5506ce647c1545f11265300a264688aac7d38b0a88309102c5388364",
+    "source_id": "top10-2025",
+    "source_url": "https://github.com/OWASP/Top10/tree/3a31f35346c3f4e90f350395124382fa53af2afe/2025/docs/en",
+    "source_version": "2025",
+    "actual_import": {
+      "Control": 10,
+      "coverage_percent": 100,
+      "declared_links": 249,
+      "excluded": 0,
+      "finished_at": "2026-12-10T19:48:49.196046+00:00",
+      "imported": 10,
+      "received": 10,
+      "snapshot_id": "top10-2025-1467fb5f5506ce647c1545f11265300a264688aac7d38b0a88309102c5388364",
+      "source_id": "top10-2025",
+      "valid_unique": 10
+    }
+  },
+  {
+    "content_sha256": "b26039de3706266456186c8e8325a1f189d018f18afd884020ceb018a6c6c436",
+    "kind": "kev",
+    "license_ref": "https://www.cisa.gov/about/website-policies/website-privacy-policy",
+    "parser_version": "2",
+    "path": "raw/kev-b26039de3706266456186c8e8325a1f189d018f18afd884020ceb018a6c6c436json",
+    "resolved_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "retrieved_at": "2026-12-10T20:19:10.720479+00:00",
+    "snapshot_id": "kev-b26039de3706266456186c8e8325a1f189d018f18afd884020ceb018a6c6c436-parser2",
+    "source_id": "kev",
+    "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "source_version": "current",
+    "actual_import": {
+      "RiskAssessment": 1824,
+      "checkpoint_path": "prepared/22d4a12d5bb60b431c383589af2c9d64cb4ef9cf880a66b9fbc33f39c7f23415/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 0,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:17.233606+00:00",
+      "imported": 1824,
+      "quarantine_path": "prepared/22d4a12d5bb60b431c383589af2c9d64cb4ef9cf880a66b9fbc33f39c7f23415/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 1824,
+      "resumed_records": 0,
+      "snapshot_id": "kev-b26039de3706266456186c8e8325a1f189d018f18afd884020ceb018a6c6c436-parser2",
+      "source_id": "kev",
+      "valid_unique": 1824
+    }
+  },
+  {
+    "content_sha256": "e0d24d6c8cca4b7e317e637ba24d6280690897c8d73fe4879152e321d5848820",
+    "kind": "epss",
+    "license_ref": "https://www.first.org/epss/",
+    "parser_version": "1",
+    "path": "raw/epss-e0d24d6c8cca4b7e317e637ba24d6280690897c8d73fe4879152e321d5848820.csv.gz",
+    "resolved_url": "https://epss.empiricalsecurity.com/epss_scores-2026-12-10.csv.gz",
+    "retrieved_at": "2026-12-10T20:19:12.708925+00:00",
+    "snapshot_id": "epss-e0d24d6c8cca4b7e317e637ba24d6280690897c8d73fe4879152e321d5848820",
+    "source_id": "epss",
+    "source_url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
+    "source_version": "daily",
+    "actual_import": {
+      "RiskAssessment": 424895,
+      "coverage_percent": 100,
+      "declared_links": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-10T18:45:21.421337+00:00",
+      "imported": 424895,
+      "received": 424895,
+      "snapshot_id": "epss-e0d24d6c8cca4b7e317e637ba24d6280690897c8d73fe4879152e321d5848820",
+      "source_id": "epss",
+      "valid_unique": 424895
+    }
+  },
+  {
+    "content_sha256": "bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc",
+    "kind": "cwe",
+    "license_ref": "https://cwe.mitre.org/about/termsofuse.html",
+    "parser_version": "3",
+    "path": "raw/cwe-bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc.xml.zip",
+    "resolved_url": "https://cwe.mitre.org/data/xml/cwec_v5.0.xml.zip",
+    "retrieved_at": "2026-12-10T20:19:16.018344+00:00",
+    "snapshot_id": "cwe-bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc-parser3",
+    "source_id": "cwe",
+    "source_url": "https://cwe.mitre.org/data/xml/cwec_v5.0.xml.zip",
+    "source_version": "5.0",
+    "actual_import": {
+      "Weakness": 1046,
+      "checkpoint_path": "prepared/e937a95f3fbc4668676e31d3eca9189b20e3a33f794915d2be7f8edaca5ef97f/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 2435,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:19.558373+00:00",
+      "imported": 1046,
+      "quarantine_path": "prepared/e937a95f3fbc4668676e31d3eca9189b20e3a33f794915d2be7f8edaca5ef97f/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 1046,
+      "resumed_records": 0,
+      "snapshot_id": "cwe-bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc-parser3",
+      "source_id": "cwe",
+      "valid_unique": 1046
+    }
+  },
+  {
+    "content_sha256": "ecee87c33a27fd778eff1f41fbf98dee8e38c58f057dec3c69c59f4e7d34af7f",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2002-ecee87c33a27fd778eff1f41fbf98dee8e38c58f057dec3c69c59f4e7d34af7f.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2002.json.zip",
+    "retrieved_at": "2026-12-10T20:19:17.523773+00:00",
+    "snapshot_id": "nvd-2002-ecee87c33a27fd778eff1f41fbf98dee8e38c58f057dec3c69c59f4e7d34af7f-parser3",
+    "source_id": "nvd-2002",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2002.json.zip",
+    "source_version": "2002",
+    "actual_import": {
+      "Vulnerability": 6771,
+      "checkpoint_path": "prepared/6104a6aa14d85e32fab740c74af00dcc97a28c6d9a6809adfc340423b23d439a/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 557,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:27.532592+00:00",
+      "imported": 6771,
+      "quarantine_path": "prepared/6104a6aa14d85e32fab740c74af00dcc97a28c6d9a6809adfc340423b23d439a/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 6771,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2002-ecee87c33a27fd778eff1f41fbf98dee8e38c58f057dec3c69c59f4e7d34af7f-parser3",
+      "source_id": "nvd-2002",
+      "valid_unique": 6771
+    }
+  },
+  {
+    "content_sha256": "bdf6e293b886867fe786f1e80979c33e662e21bb56828bc0da8e35199e1af912",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2003-bdf6e293b886867fe786f1e80979c33e662e21bb56828bc0da8e35199e1af912.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2003.json.zip",
+    "retrieved_at": "2026-12-10T20:19:18.786896+00:00",
+    "snapshot_id": "nvd-2003-bdf6e293b886867fe786f1e80979c33e662e21bb56828bc0da8e35199e1af912-parser3",
+    "source_id": "nvd-2003",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2003.json.zip",
+    "source_version": "2003",
+    "actual_import": {
+      "Vulnerability": 1555,
+      "checkpoint_path": "prepared/a3bb4e239a1712995631aa79108e9cc6c7d06994bf9285919e666e4f785eb0de/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 330,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:29.056867+00:00",
+      "imported": 1555,
+      "quarantine_path": "prepared/a3bb4e239a1712995631aa79108e9cc6c7d06994bf9285919e666e4f785eb0de/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 1555,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2003-bdf6e293b886867fe786f1e80979c33e662e21bb56828bc0da8e35199e1af912-parser3",
+      "source_id": "nvd-2003",
+      "valid_unique": 1555
+    }
+  },
+  {
+    "content_sha256": "29eb69a7dad1e9619000f6972b47399e75d70f1a543804d83794acc594fd344e",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2004-29eb69a7dad1e9619000f6972b47399e75d70f1a543804d83794acc594fd344e.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2004.json.zip",
+    "retrieved_at": "2026-12-10T20:19:20.424252+00:00",
+    "snapshot_id": "nvd-2004-29eb69a7dad1e9619000f6972b47399e75d70f1a543804d83794acc594fd344e-parser3",
+    "source_id": "nvd-2004",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2004.json.zip",
+    "source_version": "2004",
+    "actual_import": {
+      "Vulnerability": 2707,
+      "checkpoint_path": "prepared/804d01c655f5b586a8fcec282b73dbc9d429ac4386b9f87a6c3676d44a4605e5/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 256,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:31.524781+00:00",
+      "imported": 2707,
+      "quarantine_path": "prepared/804d01c655f5b586a8fcec282b73dbc9d429ac4386b9f87a6c3676d44a4605e5/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 2707,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2004-29eb69a7dad1e9619000f6972b47399e75d70f1a543804d83794acc594fd344e-parser3",
+      "source_id": "nvd-2004",
+      "valid_unique": 2707
+    }
+  },
+  {
+    "content_sha256": "e6f9489ace485a48f36041603cac8f088bf7b011797d360a270a6dbc64551ef6",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2005-e6f9489ace485a48f36041603cac8f088bf7b011797d360a270a6dbc64551ef6.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2005.json.zip",
+    "retrieved_at": "2026-12-10T20:19:22.030595+00:00",
+    "snapshot_id": "nvd-2005-e6f9489ace485a48f36041603cac8f088bf7b011797d360a270a6dbc64551ef6-parser3",
+    "source_id": "nvd-2005",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2005.json.zip",
+    "source_version": "2005",
+    "actual_import": {
+      "Vulnerability": 4770,
+      "checkpoint_path": "prepared/679b5250ac433143112663879be6b1c35e9877b15a7afdbaadfb0667be2055b4/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 480,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:36.388298+00:00",
+      "imported": 4770,
+      "quarantine_path": "prepared/679b5250ac433143112663879be6b1c35e9877b15a7afdbaadfb0667be2055b4/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 4770,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2005-e6f9489ace485a48f36041603cac8f088bf7b011797d360a270a6dbc64551ef6-parser3",
+      "source_id": "nvd-2005",
+      "valid_unique": 4770
+    }
+  },
+  {
+    "content_sha256": "2aa4aed6e06b680f7a84bd26f0a4fc19a393504824a32b704393fdf186d81e5a",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2006-2aa4aed6e06b680f7a84bd26f0a4fc19a393504824a32b704393fdf186d81e5a.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2006.json.zip",
+    "retrieved_at": "2026-12-10T20:19:23.833057+00:00",
+    "snapshot_id": "nvd-2006-2aa4aed6e06b680f7a84bd26f0a4fc19a393504824a32b704393fdf186d81e5a-parser3",
+    "source_id": "nvd-2006",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2006.json.zip",
+    "source_version": "2006",
+    "actual_import": {
+      "Vulnerability": 7145,
+      "checkpoint_path": "prepared/ba88754153f65c90b951d5868edd138ef48b190cf078c2d48d0e5c992f4fb27b/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 1054,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:43.299932+00:00",
+      "imported": 7145,
+      "quarantine_path": "prepared/ba88754153f65c90b951d5868edd138ef48b190cf078c2d48d0e5c992f4fb27b/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 7145,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2006-2aa4aed6e06b680f7a84bd26f0a4fc19a393504824a32b704393fdf186d81e5a-parser3",
+      "source_id": "nvd-2006",
+      "valid_unique": 7145
+    }
+  },
+  {
+    "content_sha256": "df59ea85b3f3043e5dc911c8f29edbcdd23f85f4c7e7d1ed48dab9f21e5f4ab1",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2007-df59ea85b3f3043e5dc911c8f29edbcdd23f85f4c7e7d1ed48dab9f21e5f4ab1.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2007.json.zip",
+    "retrieved_at": "2026-12-10T20:19:26.133072+00:00",
+    "snapshot_id": "nvd-2007-df59ea85b3f3043e5dc911c8f29edbcdd23f85f4c7e7d1ed48dab9f21e5f4ab1-parser3",
+    "source_id": "nvd-2007",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2007.json.zip",
+    "source_version": "2007",
+    "actual_import": {
+      "Vulnerability": 6580,
+      "checkpoint_path": "prepared/67ec176d87ab1d5fc220ccbedb272c5f83fc873166108083e9878e1d7aa8b953/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 2785,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:50.634615+00:00",
+      "imported": 6580,
+      "quarantine_path": "prepared/67ec176d87ab1d5fc220ccbedb272c5f83fc873166108083e9878e1d7aa8b953/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 6580,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2007-df59ea85b3f3043e5dc911c8f29edbcdd23f85f4c7e7d1ed48dab9f21e5f4ab1-parser3",
+      "source_id": "nvd-2007",
+      "valid_unique": 6580
+    }
+  },
+  {
+    "content_sha256": "3276d8428323562a3bcceadc58da18b9046398ee5ba99127f61c7d0c8acde9a3",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2008-3276d8428323562a3bcceadc58da18b9046398ee5ba99127f61c7d0c8acde9a3.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2008.json.zip",
+    "retrieved_at": "2026-12-10T20:19:27.801148+00:00",
+    "snapshot_id": "nvd-2008-3276d8428323562a3bcceadc58da18b9046398ee5ba99127f61c7d0c8acde9a3-parser3",
+    "source_id": "nvd-2008",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2008.json.zip",
+    "source_version": "2008",
+    "actual_import": {
+      "Vulnerability": 7179,
+      "checkpoint_path": "prepared/485e50bc40db01e4201e2663aaaea023acaa43b7bef85e50d28a29336b7edd64/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 6453,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:44:58.118079+00:00",
+      "imported": 7179,
+      "quarantine_path": "prepared/485e50bc40db01e4201e2663aaaea023acaa43b7bef85e50d28a29336b7edd64/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 7179,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2008-3276d8428323562a3bcceadc58da18b9046398ee5ba99127f61c7d0c8acde9a3-parser3",
+      "source_id": "nvd-2008",
+      "valid_unique": 7179
+    }
+  },
+  {
+    "content_sha256": "c02e08a15ac207626b5b3969c813b28ff8dce6f71010d814821e913ddaf128f8",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2009-c02e08a15ac207626b5b3969c813b28ff8dce6f71010d814821e913ddaf128f8.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2009.json.zip",
+    "retrieved_at": "2026-12-10T20:19:29.630925+00:00",
+    "snapshot_id": "nvd-2009-c02e08a15ac207626b5b3969c813b28ff8dce6f71010d814821e913ddaf128f8-parser3",
+    "source_id": "nvd-2009",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2009.json.zip",
+    "source_version": "2009",
+    "actual_import": {
+      "Vulnerability": 5054,
+      "checkpoint_path": "prepared/6fdc5b6bde22851683e8e83b712afbef9025bda94f10dfdc9aea14153bbf710c/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 4242,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:03.488831+00:00",
+      "imported": 5054,
+      "quarantine_path": "prepared/6fdc5b6bde22851683e8e83b712afbef9025bda94f10dfdc9aea14153bbf710c/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 5054,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2009-c02e08a15ac207626b5b3969c813b28ff8dce6f71010d814821e913ddaf128f8-parser3",
+      "source_id": "nvd-2009",
+      "valid_unique": 5054
+    }
+  },
+  {
+    "content_sha256": "f01b36e8d043b9cdddac693f428a88c6e34fdf662ae9a1992d628d65c7aa728d",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2010-f01b36e8d043b9cdddac693f428a88c6e34fdf662ae9a1992d628d65c7aa728d.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2010.json.zip",
+    "retrieved_at": "2026-12-10T20:19:31.487750+00:00",
+    "snapshot_id": "nvd-2010-f01b36e8d043b9cdddac693f428a88c6e34fdf662ae9a1992d628d65c7aa728d-parser3",
+    "source_id": "nvd-2010",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2010.json.zip",
+    "source_version": "2010",
+    "actual_import": {
+      "Vulnerability": 5251,
+      "checkpoint_path": "prepared/6bf82d4ca5b001d8c6ddd6878d2290290fec5f368d0e99165607596d5092b98a/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 4087,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:09.836854+00:00",
+      "imported": 5251,
+      "quarantine_path": "prepared/6bf82d4ca5b001d8c6ddd6878d2290290fec5f368d0e99165607596d5092b98a/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 5251,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2010-f01b36e8d043b9cdddac693f428a88c6e34fdf662ae9a1992d628d65c7aa728d-parser3",
+      "source_id": "nvd-2010",
+      "valid_unique": 5251
+    }
+  },
+  {
+    "content_sha256": "1e02d746f9f25c27fed8d17be0ee4d2d7ed4acde92202ac8640b6456b3f29b3e",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2011-1e02d746f9f25c27fed8d17be0ee4d2d7ed4acde92202ac8640b6456b3f29b3e.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2011.json.zip",
+    "retrieved_at": "2026-12-10T20:19:33.424005+00:00",
+    "snapshot_id": "nvd-2011-1e02d746f9f25c27fed8d17be0ee4d2d7ed4acde92202ac8640b6456b3f29b3e-parser3",
+    "source_id": "nvd-2011",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2011.json.zip",
+    "source_version": "2011",
+    "actual_import": {
+      "Vulnerability": 4900,
+      "checkpoint_path": "prepared/9cc796dc95840f782975f176865075a54b8da5a3439fc2a96908a811acfcd721/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 3912,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:14.504707+00:00",
+      "imported": 4900,
+      "quarantine_path": "prepared/9cc796dc95840f782975f176865075a54b8da5a3439fc2a96908a811acfcd721/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 4900,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2011-1e02d746f9f25c27fed8d17be0ee4d2d7ed4acde92202ac8640b6456b3f29b3e-parser3",
+      "source_id": "nvd-2011",
+      "valid_unique": 4900
+    }
+  },
+  {
+    "content_sha256": "e56e97bfab1c79b198b3b9e29cabd0acd99da4d5e711a85902fc948279c2463a",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2012-e56e97bfab1c79b198b3b9e29cabd0acd99da4d5e711a85902fc948279c2463a.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2012.json.zip",
+    "retrieved_at": "2026-12-10T20:19:35.379545+00:00",
+    "snapshot_id": "nvd-2012-e56e97bfab1c79b198b3b9e29cabd0acd99da4d5e711a85902fc948279c2463a-parser3",
+    "source_id": "nvd-2012",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2012.json.zip",
+    "source_version": "2012",
+    "actual_import": {
+      "Vulnerability": 5946,
+      "checkpoint_path": "prepared/8f515704639e26dea005d344653d1f74a59509cf7753b9efa9d1fafb205f8320/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 4455,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:20.447928+00:00",
+      "imported": 5946,
+      "quarantine_path": "prepared/8f515704639e26dea005d344653d1f74a59509cf7753b9efa9d1fafb205f8320/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 5946,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2012-e56e97bfab1c79b198b3b9e29cabd0acd99da4d5e711a85902fc948279c2463a-parser3",
+      "source_id": "nvd-2012",
+      "valid_unique": 5946
+    }
+  },
+  {
+    "content_sha256": "62f9560a10d0e1878853a4cfe6eac1945232c8c6d51332e3df35eee2b96fb4be",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2013-62f9560a10d0e1878853a4cfe6eac1945232c8c6d51332e3df35eee2b96fb4be.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2013.json.zip",
+    "retrieved_at": "2026-12-10T20:19:37.697737+00:00",
+    "snapshot_id": "nvd-2013-62f9560a10d0e1878853a4cfe6eac1945232c8c6d51332e3df35eee2b96fb4be-parser3",
+    "source_id": "nvd-2013",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2013.json.zip",
+    "source_version": "2013",
+    "actual_import": {
+      "Vulnerability": 6836,
+      "checkpoint_path": "prepared/54f7595362f290f096329ab7c4207570c9418b41c2bad1195406f42d254bd5fa/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 5148,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:27.985448+00:00",
+      "imported": 6836,
+      "quarantine_path": "prepared/54f7595362f290f096329ab7c4207570c9418b41c2bad1195406f42d254bd5fa/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 6836,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2013-62f9560a10d0e1878853a4cfe6eac1945232c8c6d51332e3df35eee2b96fb4be-parser3",
+      "source_id": "nvd-2013",
+      "valid_unique": 6836
+    }
+  },
+  {
+    "content_sha256": "772f7a9aecf17637df06ef2a9a218c807c9a43befc42bf1cf8d4f65ba8ed5494",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2014-772f7a9aecf17637df06ef2a9a218c807c9a43befc42bf1cf8d4f65ba8ed5494.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2014.json.zip",
+    "retrieved_at": "2026-12-10T20:19:39.710013+00:00",
+    "snapshot_id": "nvd-2014-772f7a9aecf17637df06ef2a9a218c807c9a43befc42bf1cf8d4f65ba8ed5494-parser3",
+    "source_id": "nvd-2014",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2014.json.zip",
+    "source_version": "2014",
+    "actual_import": {
+      "Vulnerability": 9011,
+      "checkpoint_path": "prepared/32d95a6313a8387b4cca67f271fb77467947d67b857af0389412a2343fa4c1d4/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 7512,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:35.274672+00:00",
+      "imported": 9011,
+      "quarantine_path": "prepared/32d95a6313a8387b4cca67f271fb77467947d67b857af0389412a2343fa4c1d4/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 9011,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2014-772f7a9aecf17637df06ef2a9a218c807c9a43befc42bf1cf8d4f65ba8ed5494-parser3",
+      "source_id": "nvd-2014",
+      "valid_unique": 9011
+    }
+  },
+  {
+    "content_sha256": "2ee7c39c1e8257a7efb6064e2113f1b8b28b4d5f59440749ba74c58343aa5c19",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2015-2ee7c39c1e8257a7efb6064e2113f1b8b28b4d5f59440749ba74c58343aa5c19.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2015.json.zip",
+    "retrieved_at": "2026-12-10T20:19:41.515923+00:00",
+    "snapshot_id": "nvd-2015-2ee7c39c1e8257a7efb6064e2113f1b8b28b4d5f59440749ba74c58343aa5c19-parser3",
+    "source_id": "nvd-2015",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2015.json.zip",
+    "source_version": "2015",
+    "actual_import": {
+      "Vulnerability": 8788,
+      "checkpoint_path": "prepared/6b9016b4b5940e7ef2cb207b001beb3680a34b948f4373cf6f3582214a66a3d9/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 7050,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:43.641558+00:00",
+      "imported": 8788,
+      "quarantine_path": "prepared/6b9016b4b5940e7ef2cb207b001beb3680a34b948f4373cf6f3582214a66a3d9/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 8788,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2015-2ee7c39c1e8257a7efb6064e2113f1b8b28b4d5f59440749ba74c58343aa5c19-parser3",
+      "source_id": "nvd-2015",
+      "valid_unique": 8788
+    }
+  },
+  {
+    "content_sha256": "14f8c894fc9ff63e3222e290168a4523043cb1af0172201b73652793d89c6275",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2016-14f8c894fc9ff63e3222e290168a4523043cb1af0172201b73652793d89c6275.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2016.json.zip",
+    "retrieved_at": "2026-12-10T20:19:44.076865+00:00",
+    "snapshot_id": "nvd-2016-14f8c894fc9ff63e3222e290168a4523043cb1af0172201b73652793d89c6275-parser3",
+    "source_id": "nvd-2016",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2016.json.zip",
+    "source_version": "2016",
+    "actual_import": {
+      "Vulnerability": 10658,
+      "checkpoint_path": "prepared/6f03e50ceb22662725a4ac32e606718164aebb5a4738a39d752518199db73cd6/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 8864,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:45:53.599925+00:00",
+      "imported": 10658,
+      "quarantine_path": "prepared/6f03e50ceb22662725a4ac32e606718164aebb5a4738a39d752518199db73cd6/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 10658,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2016-14f8c894fc9ff63e3222e290168a4523043cb1af0172201b73652793d89c6275-parser3",
+      "source_id": "nvd-2016",
+      "valid_unique": 10658
+    }
+  },
+  {
+    "content_sha256": "dd94886eb994f6f811cb2913eae5ab7648078e047b47af82c4d49b495c6887bd",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2017-dd94886eb994f6f811cb2913eae5ab7648078e047b47af82c4d49b495c6887bd.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2017.json.zip",
+    "retrieved_at": "2026-12-10T20:19:46.491720+00:00",
+    "snapshot_id": "nvd-2017-dd94886eb994f6f811cb2913eae5ab7648078e047b47af82c4d49b495c6887bd-parser3",
+    "source_id": "nvd-2017",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2017.json.zip",
+    "source_version": "2017",
+    "actual_import": {
+      "Vulnerability": 17115,
+      "checkpoint_path": "prepared/47ad6def02f337d414c3ded08766c65dfeafead4e21c18b5f31533eede4dab6f/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 13759,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:46:10.837409+00:00",
+      "imported": 17115,
+      "quarantine_path": "prepared/47ad6def02f337d414c3ded08766c65dfeafead4e21c18b5f31533eede4dab6f/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 17115,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2017-dd94886eb994f6f811cb2913eae5ab7648078e047b47af82c4d49b495c6887bd-parser3",
+      "source_id": "nvd-2017",
+      "valid_unique": 17115
+    }
+  },
+  {
+    "content_sha256": "938c3789223ea198b06446ee9c08e750927fee4adef72a025876d3344a2d1e46",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2018-938c3789223ea198b06446ee9c08e750927fee4adef72a025876d3344a2d1e46.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2018.json.zip",
+    "retrieved_at": "2026-12-10T20:19:48.889388+00:00",
+    "snapshot_id": "nvd-2018-938c3789223ea198b06446ee9c08e750927fee4adef72a025876d3344a2d1e46-parser3",
+    "source_id": "nvd-2018",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2018.json.zip",
+    "source_version": "2018",
+    "actual_import": {
+      "Vulnerability": 17822,
+      "checkpoint_path": "prepared/3a4029c36f25f54f8be70bfd25724a3fcaaf2ac1ff9f3139b50ca6d3262f2b27/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 15363,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:46:23.932344+00:00",
+      "imported": 17822,
+      "quarantine_path": "prepared/3a4029c36f25f54f8be70bfd25724a3fcaaf2ac1ff9f3139b50ca6d3262f2b27/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 17822,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2018-938c3789223ea198b06446ee9c08e750927fee4adef72a025876d3344a2d1e46-parser3",
+      "source_id": "nvd-2018",
+      "valid_unique": 17822
+    }
+  },
+  {
+    "content_sha256": "695cefb1d86f88334b80e1cda7c8d0fa9f7c13fcae5f8ced50c422f84a35e799",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2019-695cefb1d86f88334b80e1cda7c8d0fa9f7c13fcae5f8ced50c422f84a35e799.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2019.json.zip",
+    "retrieved_at": "2026-12-10T20:19:52.596541+00:00",
+    "snapshot_id": "nvd-2019-695cefb1d86f88334b80e1cda7c8d0fa9f7c13fcae5f8ced50c422f84a35e799-parser3",
+    "source_id": "nvd-2019",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2019.json.zip",
+    "source_version": "2019",
+    "actual_import": {
+      "Vulnerability": 17689,
+      "checkpoint_path": "prepared/1b552b60e92e4e7506e5cc227109b1c91044fedc0798dbcd9c0cd46fcf555dff/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 15081,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:46:36.868428+00:00",
+      "imported": 17689,
+      "quarantine_path": "prepared/1b552b60e92e4e7506e5cc227109b1c91044fedc0798dbcd9c0cd46fcf555dff/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 17689,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2019-695cefb1d86f88334b80e1cda7c8d0fa9f7c13fcae5f8ced50c422f84a35e799-parser3",
+      "source_id": "nvd-2019",
+      "valid_unique": 17689
+    }
+  },
+  {
+    "content_sha256": "9f5b224197ffbdea916a39691edf8d080c2ffe0ce13695b942d68e9c5cd13a15",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2020-9f5b224197ffbdea916a39691edf8d080c2ffe0ce13695b942d68e9c5cd13a15.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2020.json.zip",
+    "retrieved_at": "2026-12-10T20:19:56.302553+00:00",
+    "snapshot_id": "nvd-2020-9f5b224197ffbdea916a39691edf8d080c2ffe0ce13695b942d68e9c5cd13a15-parser3",
+    "source_id": "nvd-2020",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2020.json.zip",
+    "source_version": "2020",
+    "actual_import": {
+      "Vulnerability": 21142,
+      "checkpoint_path": "prepared/e12dc3fc108225b384bbed75718ee069cd03cf1bcd91340a1ce1e540b5fc076f/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 17693,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:46:58.690037+00:00",
+      "imported": 21142,
+      "quarantine_path": "prepared/e12dc3fc108225b384bbed75718ee069cd03cf1bcd91340a1ce1e540b5fc076f/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 21142,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2020-9f5b224197ffbdea916a39691edf8d080c2ffe0ce13695b942d68e9c5cd13a15-parser3",
+      "source_id": "nvd-2020",
+      "valid_unique": 21142
+    }
+  },
+  {
+    "content_sha256": "add059c58b9af1063666bbff881243e2046715ac9c7cd2c13ccc34d219e57dd4",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2021-add059c58b9af1063666bbff881243e2046715ac9c7cd2c13ccc34d219e57dd4.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2021.json.zip",
+    "retrieved_at": "2026-12-10T20:20:00.735761+00:00",
+    "snapshot_id": "nvd-2021-add059c58b9af1063666bbff881243e2046715ac9c7cd2c13ccc34d219e57dd4-parser3",
+    "source_id": "nvd-2021",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2021.json.zip",
+    "source_version": "2021",
+    "actual_import": {
+      "Vulnerability": 23501,
+      "checkpoint_path": "prepared/46af0c601a289e58032e6de0c978840580066fbe9a4e4480249bfa57179f5185/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 21654,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:47:16.083783+00:00",
+      "imported": 23501,
+      "quarantine_path": "prepared/46af0c601a289e58032e6de0c978840580066fbe9a4e4480249bfa57179f5185/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 23501,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2021-add059c58b9af1063666bbff881243e2046715ac9c7cd2c13ccc34d219e57dd4-parser3",
+      "source_id": "nvd-2021",
+      "valid_unique": 23501
+    }
+  },
+  {
+    "content_sha256": "9fdd014a308ea267e54bdb43618731e5de5d55f42ac0625238dcca68c06a9dcd",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2022-9fdd014a308ea267e54bdb43618731e5de5d55f42ac0625238dcca68c06a9dcd.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2022.json.zip",
+    "retrieved_at": "2026-12-10T20:20:17.178501+00:00",
+    "snapshot_id": "nvd-2022-9fdd014a308ea267e54bdb43618731e5de5d55f42ac0625238dcca68c06a9dcd-parser3",
+    "source_id": "nvd-2022",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2022.json.zip",
+    "source_version": "2022",
+    "actual_import": {
+      "Vulnerability": 27644,
+      "checkpoint_path": "prepared/251ddbdb750079c239c9d63599d3f18d922b3b5ad572ede0c69368c0b7df6a29/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 25432,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:47:36.322119+00:00",
+      "imported": 27644,
+      "quarantine_path": "prepared/251ddbdb750079c239c9d63599d3f18d922b3b5ad572ede0c69368c0b7df6a29/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 27644,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2022-9fdd014a308ea267e54bdb43618731e5de5d55f42ac0625238dcca68c06a9dcd-parser3",
+      "source_id": "nvd-2022",
+      "valid_unique": 27644
+    }
+  },
+  {
+    "content_sha256": "ccbf92ffafe953d2b05f22ec6b1b854ad47829f4cd97dfcc840093739b81ddb8",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2023-ccbf92ffafe953d2b05f22ec6b1b854ad47829f4cd97dfcc840093739b81ddb8.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.zip",
+    "retrieved_at": "2026-12-10T20:20:20.844638+00:00",
+    "snapshot_id": "nvd-2023-ccbf92ffafe953d2b05f22ec6b1b854ad47829f4cd97dfcc840093739b81ddb8-parser3",
+    "source_id": "nvd-2023",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.zip",
+    "source_version": "2023",
+    "actual_import": {
+      "Vulnerability": 31520,
+      "checkpoint_path": "prepared/f41bbab2ff79cb8775cbad0ac66888919e09c91aa0b80c2ede9a88f9c0c27ab8/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 30773,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:47:59.825790+00:00",
+      "imported": 31520,
+      "quarantine_path": "prepared/f41bbab2ff79cb8775cbad0ac66888919e09c91aa0b80c2ede9a88f9c0c27ab8/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 31520,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2023-ccbf92ffafe953d2b05f22ec6b1b854ad47829f4cd97dfcc840093739b81ddb8-parser3",
+      "source_id": "nvd-2023",
+      "valid_unique": 31520
+    }
+  },
+  {
+    "content_sha256": "f28f8f39a392423fe4f2b97880d4a373ebadd1acdfbf25cb7521eedaeead4520",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2024-f28f8f39a392423fe4f2b97880d4a373ebadd1acdfbf25cb7521eedaeead4520.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.zip",
+    "retrieved_at": "2026-12-10T20:20:25.800486+00:00",
+    "snapshot_id": "nvd-2024-f28f8f39a392423fe4f2b97880d4a373ebadd1acdfbf25cb7521eedaeead4520-parser3",
+    "source_id": "nvd-2024",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.zip",
+    "source_version": "2024",
+    "actual_import": {
+      "Vulnerability": 39388,
+      "checkpoint_path": "prepared/741505f2a701b5cca7973af61cc4674cc1f2e45ba8b99d8d3591f81f00eca3de/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 40460,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:48:33.366994+00:00",
+      "imported": 39388,
+      "quarantine_path": "prepared/741505f2a701b5cca7973af61cc4674cc1f2e45ba8b99d8d3591f81f00eca3de/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 39388,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2024-f28f8f39a392423fe4f2b97880d4a373ebadd1acdfbf25cb7521eedaeead4520-parser3",
+      "source_id": "nvd-2024",
+      "valid_unique": 39388
+    }
+  },
+  {
+    "content_sha256": "0895b4063907da4692e98091f3018ca96a84eb1845d9d878c260dcfce41b5c8e",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2025-0895b4063907da4692e98091f3018ca96a84eb1845d9d878c260dcfce41b5c8e.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2025.json.zip",
+    "retrieved_at": "2026-12-10T20:20:32.293239+00:00",
+    "snapshot_id": "nvd-2025-0895b4063907da4692e98091f3018ca96a84eb1845d9d878c260dcfce41b5c8e-parser3",
+    "source_id": "nvd-2025",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2025.json.zip",
+    "source_version": "2025",
+    "actual_import": {
+      "Vulnerability": 45746,
+      "checkpoint_path": "prepared/499269737d91c935f7333bad0badba2c8b929fa8cf2e13f9c2beaa0f4f84d147/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 49877,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:49:15.808082+00:00",
+      "imported": 45746,
+      "quarantine_path": "prepared/499269737d91c935f7333bad0badba2c8b929fa8cf2e13f9c2beaa0f4f84d147/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 45746,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2025-0895b4063907da4692e98091f3018ca96a84eb1845d9d878c260dcfce41b5c8e-parser3",
+      "source_id": "nvd-2025",
+      "valid_unique": 45746
+    }
+  },
+  {
+    "content_sha256": "6f26dcc5b5b71b6f3aa6882c9e47a2b8f70433bd82fc5a0950691185dc5ea205",
+    "kind": "nvd",
+    "license_ref": "https://nvd.nist.gov/general/terms-of-use",
+    "parser_version": "3",
+    "path": "raw/nvd-2026-6f26dcc5b5b71b6f3aa6882c9e47a2b8f70433bd82fc5a0950691185dc5ea205.zip",
+    "resolved_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2026.json.zip",
+    "retrieved_at": "2026-12-10T20:20:44.617579+00:00",
+    "snapshot_id": "nvd-2026-6f26dcc5b5b71b6f3aa6882c9e47a2b8f70433bd82fc5a0950691185dc5ea205-parser3",
+    "source_id": "nvd-2026",
+    "source_url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2026.json.zip",
+    "source_version": "2026",
+    "actual_import": {
+      "Vulnerability": 109620,
+      "checkpoint_path": "prepared/8ea6baa5551d362555fb188967efb25d2ef7af419bcbbdf2d358a41802605418/checkpoint.json",
+      "coverage_percent": 100,
+      "declared_links": 116244,
+      "duplicate_input": 0,
+      "excluded": 0,
+      "finished_at": "2026-12-11T14:50:35.642526+00:00",
+      "imported": 109620,
+      "quarantine_path": "prepared/8ea6baa5551d362555fb188967efb25d2ef7af419bcbbdf2d358a41802605418/quarantine.jsonl",
+      "quarantine_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "received": 109620,
+      "resumed_records": 0,
+      "snapshot_id": "nvd-2026-6f26dcc5b5b71b6f3aa6882c9e47a2b8f70433bd82fc5a0950691185dc5ea205-parser3",
+      "source_id": "nvd-2026",
+      "valid_unique": 109620
+    }
+  }
+]

@@ -1,0 +1,5 @@
+OSV contributors and the upstream advisory publishers. OSV is an aggregation format, not a blanket license. Only IDs, dates, states, aliases and published package/fixed-version metadata are included; details and code are excluded.
+
+Publisher reference: https://google.github.io/osv.dev/data/
+Source page SHA-256: 773589634532cae0c194eda04458b5a4fe83e9fae3980597139d4138a14d98b4
+The referenced FAQ/policy page is not reproduced in this notice.

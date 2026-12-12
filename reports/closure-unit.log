@@ -1,0 +1,35 @@
+........................................................................ [ 71%]
+...............F..F..........                                            [100%]
+================================== FAILURES ===================================
+___________________ test_invalid_record_aborts_publication ____________________
+
+source = (WindowsPath('C:/Users/User/Desktop/�������/verix-memory/work/pytest-temp/test_invalid_record_aborts_pub0/data'), {'so...ss', 'source_url': 'https://www.first.org/epss/', 'source_version': 'v1', 'retrieved_at': '2026-01-01T00:00:00Z', ...})
+
+    def test_invalid_record_aborts_publication(source):
+        data,m=source
+        with gzip.open(data/'epss.gz','at') as f:f.write('CVE-2026-1235,2,0.4\n')
+        m['content_sha256']=sha(data/'epss.gz');r=FakeRepo()
+>       with pytest.raises(ValueError):importer.import_snapshot(m,r)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_importer.py:80: Failed
+---------------------------- Captured stdout call -----------------------------
+{"RiskAssessment":1,"checkpoint_path":"prepared/142e5ea2f09b569188d21f2695716c12174197a867cb9ca6a7600eba93cc1d83/checkpoint.json","coverage_percent":100,"declared_links":0,"duplicate_input":0,"excluded":1,"finished_at":"2026-12-10T20:28:48.207985+00:00","imported":1,"quarantine_path":"prepared/142e5ea2f09b569188d21f2695716c12174197a867cb9ca6a7600eba93cc1d83/quarantine.jsonl","quarantine_sha256":"1826462a5cbe3e6b8e702d5ff56ec0b7c2e70c65d3ad60793cf407fb1273bc2d","received":2,"resumed_records":0,"snapshot_id":"epss-ad75a61f5d1c16c0fe3c5a4900c5a5e0c77347a60e681c25d9ce581bcffb87c3","source_id":"epss","valid_unique":1}
+_________ test_ubuntu_upstream_adapter_cannot_republish_old_revision __________
+
+    def test_ubuntu_upstream_adapter_cannot_republish_old_revision():
+        m={'kind':'osv','source_id':'ubuntu','content_sha256':'abc','snapshot_id':'ubuntu-abc'}
+>       assert effective_manifest(m)['snapshot_id']=='ubuntu-abc-parser2'
+E       AssertionError: assert 'ubuntu-abc-parser3' == 'ubuntu-abc-parser2'
+E         
+E         - ubuntu-abc-parser2
+E         ?                  ^
+E         + ubuntu-abc-parser3
+E         ?                  ^
+
+tests\test_importer.py:97: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_importer.py::test_invalid_record_aborts_publication - Faile...
+FAILED tests/test_importer.py::test_ubuntu_upstream_adapter_cannot_republish_old_revision
+2 failed, 99 passed in 8.54s

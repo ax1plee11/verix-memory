@@ -1,0 +1,15 @@
+[master 6de3c6a] Complete reference APIs, prevention guidance and persistent weekly synchronization
+ 44 files changed, 5012 insertions(+), 2399 deletions(-)
+ create mode 100644 reports/BACKUP_LOG.txt
+ create mode 100644 reports/DAILY_BACKUP_RESULT.json
+ create mode 100644 reports/RESTORE_LOG.txt
+ create mode 100644 reports/RESTORE_REPORT.json
+ create mode 100644 reports/daily-backup.log
+ create mode 100644 reports/delivery-junit.xml
+ create mode 100644 reports/delivery-tests.log
+ create mode 100644 reports/final-link.log
+ create mode 100644 reports/top10-enrichment.log
+ create mode 100644 scripts/enrich_top10.py
+ create mode 100644 scripts/verify_top10.py
+ create mode 100644 sources/refresh_p1.py
+ create mode 100644 tests/test_schedule_state.py

@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-12-11",
+  "standard_supported_releases": ["22.04", "24.04", "26.04", "26.10"],
+  "source": "https://wiki.ubuntu.com/Releases",
+  "policy": "Retain the complete acquired Ubuntu OSV snapshot. Publish separate standard-supported, subscription-only and historical record registers; never describe historical or Ubuntu Pro coverage as standard support. Unknown ecosystems remain unclassified."
+}

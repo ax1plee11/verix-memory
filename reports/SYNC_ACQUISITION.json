@@ -1,0 +1,142 @@
+[
+  {
+    "source_id": "kev",
+    "status": "DOWNLOADED",
+    "snapshot_id": "kev-3753f7a53e2c032812b82e8ba137e4be7b97785ac9fa0c7f10cc93a9c2efd97f-parser2"
+  },
+  {
+    "source_id": "epss",
+    "status": "DOWNLOADED",
+    "snapshot_id": "epss-f393cf0928a0b635bc9548a999dab71ee67d5aa134270392b5ffffda1695df0b"
+  },
+  {
+    "source_id": "cwe",
+    "status": "DOWNLOADED",
+    "snapshot_id": "cwe-bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc-parser3"
+  },
+  {
+    "source_id": "nvd-2002",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2002-ecee87c33a27fd778eff1f41fbf98dee8e38c58f057dec3c69c59f4e7d34af7f-parser3"
+  },
+  {
+    "source_id": "nvd-2003",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2003-bdf6e293b886867fe786f1e80979c33e662e21bb56828bc0da8e35199e1af912-parser3"
+  },
+  {
+    "source_id": "nvd-2004",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2004-29eb69a7dad1e9619000f6972b47399e75d70f1a543804d83794acc594fd344e-parser3"
+  },
+  {
+    "source_id": "nvd-2005",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2005-e6f9489ace485a48f36041603cac8f088bf7b011797d360a270a6dbc64551ef6-parser3"
+  },
+  {
+    "source_id": "nvd-2006",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2006-2aa4aed6e06b680f7a84bd26f0a4fc19a393504824a32b704393fdf186d81e5a-parser3"
+  },
+  {
+    "source_id": "nvd-2007",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2007-df59ea85b3f3043e5dc911c8f29edbcdd23f85f4c7e7d1ed48dab9f21e5f4ab1-parser3"
+  },
+  {
+    "source_id": "nvd-2008",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2008-3276d8428323562a3bcceadc58da18b9046398ee5ba99127f61c7d0c8acde9a3-parser3"
+  },
+  {
+    "source_id": "nvd-2009",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2009-c02e08a15ac207626b5b3969c813b28ff8dce6f71010d814821e913ddaf128f8-parser3"
+  },
+  {
+    "source_id": "nvd-2010",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2010-f01b36e8d043b9cdddac693f428a88c6e34fdf662ae9a1992d628d65c7aa728d-parser3"
+  },
+  {
+    "source_id": "nvd-2011",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2011-1e02d746f9f25c27fed8d17be0ee4d2d7ed4acde92202ac8640b6456b3f29b3e-parser3"
+  },
+  {
+    "source_id": "nvd-2012",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2012-e56e97bfab1c79b198b3b9e29cabd0acd99da4d5e711a85902fc948279c2463a-parser3"
+  },
+  {
+    "source_id": "nvd-2013",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2013-62f9560a10d0e1878853a4cfe6eac1945232c8c6d51332e3df35eee2b96fb4be-parser3"
+  },
+  {
+    "source_id": "nvd-2014",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2014-772f7a9aecf17637df06ef2a9a218c807c9a43befc42bf1cf8d4f65ba8ed5494-parser3"
+  },
+  {
+    "source_id": "nvd-2015",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2015-2ee7c39c1e8257a7efb6064e2113f1b8b28b4d5f59440749ba74c58343aa5c19-parser3"
+  },
+  {
+    "source_id": "nvd-2016",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2016-14f8c894fc9ff63e3222e290168a4523043cb1af0172201b73652793d89c6275-parser3"
+  },
+  {
+    "source_id": "nvd-2017",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2017-dd94886eb994f6f811cb2913eae5ab7648078e047b47af82c4d49b495c6887bd-parser3"
+  },
+  {
+    "source_id": "nvd-2018",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2018-938c3789223ea198b06446ee9c08e750927fee4adef72a025876d3344a2d1e46-parser3"
+  },
+  {
+    "source_id": "nvd-2019",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2019-695cefb1d86f88334b80e1cda7c8d0fa9f7c13fcae5f8ced50c422f84a35e799-parser3"
+  },
+  {
+    "source_id": "nvd-2020",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2020-9f5b224197ffbdea916a39691edf8d080c2ffe0ce13695b942d68e9c5cd13a15-parser3"
+  },
+  {
+    "source_id": "nvd-2021",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2021-add059c58b9af1063666bbff881243e2046715ac9c7cd2c13ccc34d219e57dd4-parser3"
+  },
+  {
+    "source_id": "nvd-2022",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2022-9fdd014a308ea267e54bdb43618731e5de5d55f42ac0625238dcca68c06a9dcd-parser3"
+  },
+  {
+    "source_id": "nvd-2023",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2023-ccbf92ffafe953d2b05f22ec6b1b854ad47829f4cd97dfcc840093739b81ddb8-parser3"
+  },
+  {
+    "source_id": "nvd-2024",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2024-f28f8f39a392423fe4f2b97880d4a373ebadd1acdfbf25cb7521eedaeead4520-parser3"
+  },
+  {
+    "source_id": "nvd-2025",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2025-0895b4063907da4692e98091f3018ca96a84eb1845d9d878c260dcfce41b5c8e-parser3"
+  },
+  {
+    "source_id": "nvd-2026",
+    "status": "DOWNLOADED",
+    "snapshot_id": "nvd-2026-6f26dcc5b5b71b6f3aa6882c9e47a2b8f70433bd82fc5a0950691185dc5ea205-parser3"
+  }
+]

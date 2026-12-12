@@ -1,0 +1,5 @@
+Alpine Linux contributors, Alpine SecDB. Only factual package/release/fixed-version metadata and CVE identifiers are retained. The source index is not represented as a license grant.
+
+Publisher reference: https://secdb.alpinelinux.org/
+Source page SHA-256: fe91e1f6b1b405fedf6c0a582c1e0a28ab19688293e5083ce744a625a5cf9579
+The referenced FAQ/policy page is not reproduced in this notice.

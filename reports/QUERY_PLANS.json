@@ -1,0 +1,260 @@
+{
+  "at": "2026-12-11T15:32:57.922421+00:00",
+  "status": "PASSED",
+  "plans": [
+    {
+      "name": "identity",
+      "operators": [
+        "ProduceResults@neo4j",
+        "Projection@neo4j",
+        "NodeUniqueIndexSeek@neo4j"
+      ],
+      "indexed": true,
+      "plan": {
+        "args": {
+          "planner-impl": "IDP",
+          "Details": "`e.key`",
+          "planner-version": "2026.10.1",
+          "string-representation": "Cypher 25\n\nPlanner COST\n\nRuntime SLOTTED\n\nRuntime version 2026.10.1\n\n+----------------------+----+----------------------------------------------------+----------------+\n| Operator             | Id | Details                                            | Estimated Rows |\n+----------------------+----+----------------------------------------------------+----------------+\n| +ProduceResults      |  0 | `e.key`                                            |              1 |\n| |                    +----+----------------------------------------------------+----------------+\n| +Projection          |  1 | cache[e.key] AS `e.key`                            |              1 |\n| |                    +----+----------------------------------------------------+----------------+\n| +NodeUniqueIndexSeek |  2 | UNIQUE e:Entity(key) WHERE key = $id, cache[e.key] |              1 |\n+----------------------+----+----------------------------------------------------+----------------+\n\nTotal database accesses: ?\n",
+          "runtime-version": "2026.10.1",
+          "runtime": "SLOTTED",
+          "Id": 0,
+          "runtime-impl": "SLOTTED",
+          "EstimatedRows": 1.0,
+          "planner": "COST",
+          "version": "25"
+        },
+        "children": [
+          {
+            "args": {
+              "EstimatedRows": 1.0,
+              "Details": "cache[e.key] AS `e.key`",
+              "Id": 1
+            },
+            "children": [
+              {
+                "args": {
+                  "EstimatedRows": 1.0,
+                  "Details": "UNIQUE e:Entity(key) WHERE key = $id, cache[e.key]",
+                  "Id": 2
+                },
+                "identifiers": [
+                  "e"
+                ],
+                "operatorType": "NodeUniqueIndexSeek@neo4j"
+              }
+            ],
+            "identifiers": [
+              "e",
+              "`e.key`"
+            ],
+            "operatorType": "Projection@neo4j"
+          }
+        ],
+        "identifiers": [
+          "e",
+          "`e.key`"
+        ],
+        "operatorType": "ProduceResults@neo4j"
+      }
+    },
+    {
+      "name": "fact_lookup",
+      "operators": [
+        "ProduceResults@neo4j",
+        "Projection@neo4j",
+        "Filter@neo4j",
+        "Apply@neo4j",
+        "Filter@neo4j",
+        "Expand(All)@neo4j",
+        "NodeIndexSeek@neo4j",
+        "NodeUniqueIndexSeek@neo4j"
+      ],
+      "indexed": true,
+      "plan": {
+        "args": {
+          "planner-impl": "IDP",
+          "Details": "`f.fact_id`",
+          "planner-version": "2026.10.1",
+          "string-representation": "Cypher 25\n\nPlanner COST\n\nRuntime SLOTTED\n\nRuntime version 2026.10.1\n\n+------------------------+----+----------------------------------------------------------+----------------+\n| Operator               | Id | Details                                                  | Estimated Rows |\n+------------------------+----+----------------------------------------------------------+----------------+\n| +ProduceResults        |  0 | `f.fact_id`                                              |              0 |\n| |                      +----+----------------------------------------------------------+----------------+\n| +Projection            |  1 | f.fact_id AS `f.fact_id`                                 |              0 |\n| |                      +----+----------------------------------------------------------+----------------+\n| +Filter                |  2 | s.latest_snapshot = p.snapshot_id                        |              0 |\n| |                      +----+----------------------------------------------------------+----------------+\n| +Apply                 |  3 |                                                          |              0 |\n| |\\                     +----+----------------------------------------------------------+----------------+\n| | +NodeUniqueIndexSeek |  4 | UNIQUE s:Source(source_id) WHERE source_id = f.source_id |              0 |\n| |                      +----+----------------------------------------------------------+----------------+\n| +Filter                |  5 | p.status = $autostring_0 AND p:Snapshot                  |              0 |\n| |                      +----+----------------------------------------------------------+----------------+\n| +Expand(All)           |  6 | (f)-[anon_0:IN_SNAPSHOT]->(p)                            |              2 |\n| |                      +----+----------------------------------------------------------+----------------+\n| +NodeIndexSeek         |  7 | RANGE INDEX f:Fact(external_id) WHERE external_id = $id  |              2 |\n+------------------------+----+----------------------------------------------------------+----------------+\n\nTotal database accesses: ?\n",
+          "runtime-version": "2026.10.1",
+          "runtime": "SLOTTED",
+          "Id": 0,
+          "runtime-impl": "SLOTTED",
+          "EstimatedRows": 0.004273945699757961,
+          "planner": "COST",
+          "version": "25"
+        },
+        "children": [
+          {
+            "args": {
+              "EstimatedRows": 0.004273945699757961,
+              "Details": "f.fact_id AS `f.fact_id`",
+              "Id": 1
+            },
+            "children": [
+              {
+                "args": {
+                  "EstimatedRows": 0.004273945699757961,
+                  "Details": "s.latest_snapshot = p.snapshot_id",
+                  "Id": 2
+                },
+                "children": [
+                  {
+                    "args": {
+                      "EstimatedRows": 0.08547891399515922,
+                      "Id": 3
+                    },
+                    "children": [
+                      {
+                        "args": {
+                          "EstimatedRows": 0.08547891399515922,
+                          "Details": "p.status = $autostring_0 AND p:Snapshot",
+                          "Id": 5
+                        },
+                        "children": [
+                          {
+                            "args": {
+                              "EstimatedRows": 1.7095782799031842,
+                              "Details": "(f)-[anon_0:IN_SNAPSHOT]->(p)",
+                              "Id": 6
+                            },
+                            "children": [
+                              {
+                                "args": {
+                                  "EstimatedRows": 1.7095782799031842,
+                                  "Details": "RANGE INDEX f:Fact(external_id) WHERE external_id = $id",
+                                  "Id": 7
+                                },
+                                "identifiers": [
+                                  "f"
+                                ],
+                                "operatorType": "NodeIndexSeek@neo4j"
+                              }
+                            ],
+                            "identifiers": [
+                              "f",
+                              "anon_0",
+                              "p"
+                            ],
+                            "operatorType": "Expand(All)@neo4j"
+                          }
+                        ],
+                        "identifiers": [
+                          "f",
+                          "anon_0",
+                          "p"
+                        ],
+                        "operatorType": "Filter@neo4j"
+                      },
+                      {
+                        "args": {
+                          "EstimatedRows": 0.08547891399515922,
+                          "Details": "UNIQUE s:Source(source_id) WHERE source_id = f.source_id",
+                          "Id": 4
+                        },
+                        "identifiers": [
+                          "f",
+                          "p",
+                          "anon_0",
+                          "s"
+                        ],
+                        "operatorType": "NodeUniqueIndexSeek@neo4j"
+                      }
+                    ],
+                    "identifiers": [
+                      "f",
+                      "anon_0",
+                      "p",
+                      "s"
+                    ],
+                    "operatorType": "Apply@neo4j"
+                  }
+                ],
+                "identifiers": [
+                  "f",
+                  "anon_0",
+                  "p",
+                  "s"
+                ],
+                "operatorType": "Filter@neo4j"
+              }
+            ],
+            "identifiers": [
+              "s",
+              "f",
+              "p",
+              "anon_0",
+              "`f.fact_id`"
+            ],
+            "operatorType": "Projection@neo4j"
+          }
+        ],
+        "identifiers": [
+          "s",
+          "f",
+          "p",
+          "anon_0",
+          "`f.fact_id`"
+        ],
+        "operatorType": "ProduceResults@neo4j"
+      }
+    },
+    {
+      "name": "snapshot",
+      "operators": [
+        "ProduceResults@neo4j",
+        "Projection@neo4j",
+        "NodeUniqueIndexSeek@neo4j"
+      ],
+      "indexed": true,
+      "plan": {
+        "args": {
+          "planner-impl": "IDP",
+          "Details": "`p.snapshot_id`",
+          "planner-version": "2026.10.1",
+          "string-representation": "Cypher 25\n\nPlanner COST\n\nRuntime SLOTTED\n\nRuntime version 2026.10.1\n\n+----------------------+----+------------------------------------------------------------------------------+----------------+\n| Operator             | Id | Details                                                                      | Estimated Rows |\n+----------------------+----+------------------------------------------------------------------------------+----------------+\n| +ProduceResults      |  0 | `p.snapshot_id`                                                              |              1 |\n| |                    +----+------------------------------------------------------------------------------+----------------+\n| +Projection          |  1 | cache[p.snapshot_id] AS `p.snapshot_id`                                      |              1 |\n| |                    +----+------------------------------------------------------------------------------+----------------+\n| +NodeUniqueIndexSeek |  2 | UNIQUE p:Snapshot(snapshot_id) WHERE snapshot_id = $id, cache[p.snapshot_id] |              1 |\n+----------------------+----+------------------------------------------------------------------------------+----------------+\n\nTotal database accesses: ?\n",
+          "runtime-version": "2026.10.1",
+          "runtime": "SLOTTED",
+          "Id": 0,
+          "runtime-impl": "SLOTTED",
+          "EstimatedRows": 1.0000000000000002,
+          "planner": "COST",
+          "version": "25"
+        },
+        "children": [
+          {
+            "args": {
+              "EstimatedRows": 1.0000000000000002,
+              "Details": "cache[p.snapshot_id] AS `p.snapshot_id`",
+              "Id": 1
+            },
+            "children": [
+              {
+                "args": {
+                  "EstimatedRows": 1.0000000000000002,
+                  "Details": "UNIQUE p:Snapshot(snapshot_id) WHERE snapshot_id = $id, cache[p.snapshot_id]",
+                  "Id": 2
+                },
+                "identifiers": [
+                  "p"
+                ],
+                "operatorType": "NodeUniqueIndexSeek@neo4j"
+              }
+            ],
+            "identifiers": [
+              "p",
+              "`p.snapshot_id`"
+            ],
+            "operatorType": "Projection@neo4j"
+          }
+        ],
+        "identifiers": [
+          "p",
+          "`p.snapshot_id`"
+        ],
+        "operatorType": "ProduceResults@neo4j"
+      }
+    }
+  ]
+}

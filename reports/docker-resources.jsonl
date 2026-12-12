@@ -1,0 +1,3 @@
+{"BlockIO":"4.7GB / 141MB","CPUPerc":"1.20%","Container":"glebzhan-verix-memory-neo4j-1","ID":"e94afc15efd4","MemPerc":"88.63%","MemUsage":"2.164GiB / 2.441GiB","Name":"glebzhan-verix-memory-neo4j-1","NetIO":"527kB / 765kB","PIDs":"105"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.18%","Container":"glebzhan-verix-memory-memory-api-1","ID":"92ee3b8b514f","MemPerc":"12.57%","MemUsage":"64.34MiB / 512MiB","Name":"glebzhan-verix-memory-memory-api-1","NetIO":"8.5kB / 6.18kB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"glebzhan-verix-memory-memory-worker-1","ID":"c834570620a0","MemPerc":"6.59%","MemUsage":"50.65MiB / 768MiB","Name":"glebzhan-verix-memory-memory-worker-1","NetIO":"12kB / 9.3kB","PIDs":"2"}

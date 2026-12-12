@@ -1,0 +1,86 @@
+UNCHANGED asvs
+UNCHANGED cwe
+epss 20000
+epss 40000
+epss 60000
+epss 80000
+epss 100000
+epss 120000
+epss 140000
+epss 160000
+epss 180000
+epss 200000
+epss 220000
+epss 240000
+epss 260000
+epss 280000
+epss 300000
+epss 320000
+epss 340000
+epss 360000
+epss 380000
+epss 400000
+{"RiskAssessment":405484,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:33:00.618335+00:00","imported":405484,"received":405484,"snapshot_id":"epss-c786d3941114d010a9b63f382e6a96ff10f8b7504dd0f1a3499fee7d335370d7","source_id":"epss","valid_unique":405484}
+{"RiskAssessment":1779,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:33:01.437112+00:00","imported":1779,"received":1779,"snapshot_id":"kev-41c8091ad62d508d6f8906ad5cd26b20efe551f7d51b95ecc8a6981fa640b4ea","source_id":"kev","valid_unique":1779}
+{"Vulnerability":6771,"coverage_percent":100,"declared_links":557,"excluded":0,"finished_at":"2026-12-10T18:33:04.105392+00:00","imported":6771,"received":6771,"snapshot_id":"nvd-2002-ecee87c33a27fd778eff1f41fbf98dee8e38c58f057dec3c69c59f4e7d34af7f","source_id":"nvd-2002","valid_unique":6771}
+{"Vulnerability":1555,"coverage_percent":100,"declared_links":330,"excluded":0,"finished_at":"2026-12-10T18:33:04.738678+00:00","imported":1555,"received":1555,"snapshot_id":"nvd-2003-bdf6e293b886867fe786f1e80979c33e662e21bb56828bc0da8e35199e1af912","source_id":"nvd-2003","valid_unique":1555}
+{"Vulnerability":2707,"coverage_percent":100,"declared_links":256,"excluded":0,"finished_at":"2026-12-10T18:33:05.639219+00:00","imported":2707,"received":2707,"snapshot_id":"nvd-2004-8d5d1fda48ceef873ad1f04da7bff03b53dcb7fd7027148a61731ca08820f908","source_id":"nvd-2004","valid_unique":2707}
+{"Vulnerability":4770,"coverage_percent":100,"declared_links":480,"excluded":0,"finished_at":"2026-12-10T18:33:07.165185+00:00","imported":4770,"received":4770,"snapshot_id":"nvd-2005-e6f9489ace485a48f36041603cac8f088bf7b011797d360a270a6dbc64551ef6","source_id":"nvd-2005","valid_unique":4770}
+{"Vulnerability":7145,"coverage_percent":100,"declared_links":1054,"excluded":0,"finished_at":"2026-12-10T18:33:09.667468+00:00","imported":7145,"received":7145,"snapshot_id":"nvd-2006-be3d79e2646eae6a061c07ba2ed7c4f963107d5da03d23f320b7e731676a8f8f","source_id":"nvd-2006","valid_unique":7145}
+{"Vulnerability":6580,"coverage_percent":100,"declared_links":2785,"excluded":0,"finished_at":"2026-12-10T18:33:11.862082+00:00","imported":6580,"received":6580,"snapshot_id":"nvd-2007-df59ea85b3f3043e5dc911c8f29edbcdd23f85f4c7e7d1ed48dab9f21e5f4ab1","source_id":"nvd-2007","valid_unique":6580}
+{"Vulnerability":7179,"coverage_percent":100,"declared_links":6453,"excluded":0,"finished_at":"2026-12-10T18:33:14.457511+00:00","imported":7179,"received":7179,"snapshot_id":"nvd-2008-1e20ecc3bd93ef379f9197c94d03f2a45bfbc8aec6e5bcdbeb371f57a8f6fdcf","source_id":"nvd-2008","valid_unique":7179}
+{"Vulnerability":5054,"coverage_percent":100,"declared_links":4242,"excluded":0,"finished_at":"2026-12-10T18:33:16.365437+00:00","imported":5054,"received":5054,"snapshot_id":"nvd-2009-48f89a5fb1a30fee1b8c63f427a7c689cdcedf5d2042bd1b3b0f80ad79dec37f","source_id":"nvd-2009","valid_unique":5054}
+{"Vulnerability":5250,"coverage_percent":100,"declared_links":4086,"excluded":0,"finished_at":"2026-12-10T18:33:18.570964+00:00","imported":5250,"received":5250,"snapshot_id":"nvd-2010-2f875a37cca9ddb2608048334651cbaeb876df45e4104f515b2a49a73bb3a103","source_id":"nvd-2010","valid_unique":5250}
+{"Vulnerability":4899,"coverage_percent":100,"declared_links":3911,"excluded":0,"finished_at":"2026-12-10T18:33:20.429850+00:00","imported":4899,"received":4899,"snapshot_id":"nvd-2011-fff79a677e02da3b46d4c54fb38011461b220a1f6adc79ff9aec6527fb9634d8","source_id":"nvd-2011","valid_unique":4899}
+{"Vulnerability":5944,"coverage_percent":100,"declared_links":4453,"excluded":0,"finished_at":"2026-12-10T18:33:22.555946+00:00","imported":5944,"received":5944,"snapshot_id":"nvd-2012-83fb86a07c154cf4c462b96981752e28e268e272c95c74c766c07272353a149e","source_id":"nvd-2012","valid_unique":5944}
+{"Vulnerability":6836,"coverage_percent":100,"declared_links":5148,"excluded":0,"finished_at":"2026-12-10T18:33:24.997133+00:00","imported":6836,"received":6836,"snapshot_id":"nvd-2013-fd3037a80b7f62ca56fa5add746215902b184c74d7046bf550e892e9bcfc3af5","source_id":"nvd-2013","valid_unique":6836}
+{"Vulnerability":9011,"coverage_percent":100,"declared_links":7512,"excluded":0,"finished_at":"2026-12-10T18:33:29.154846+00:00","imported":9011,"received":9011,"snapshot_id":"nvd-2014-e37623ca2afba78d74fc2b7879cdbbbdbf4c056aa58c35c8b90186e55f17afd4","source_id":"nvd-2014","valid_unique":9011}
+{"Vulnerability":8786,"coverage_percent":100,"declared_links":7048,"excluded":0,"finished_at":"2026-12-10T18:33:33.776941+00:00","imported":8786,"received":8786,"snapshot_id":"nvd-2015-baa8f50e24d6f102de4ea5b68790d0c46124b535a77c5f59be94f12d83cbd037","source_id":"nvd-2015","valid_unique":8786}
+{"Vulnerability":10656,"coverage_percent":100,"declared_links":8862,"excluded":0,"finished_at":"2026-12-10T18:33:49.090174+00:00","imported":10656,"received":10656,"snapshot_id":"nvd-2016-c9fa70020c3b27d65fca1f51c57aff02c5c659d70e6d3fc707beb73e78f068a6","source_id":"nvd-2016","valid_unique":10656}
+{"Vulnerability":17113,"coverage_percent":100,"declared_links":13757,"excluded":0,"finished_at":"2026-12-10T18:33:56.177493+00:00","imported":17113,"received":17113,"snapshot_id":"nvd-2017-fa5989a065a700411fb54bf82acd016e01e9fd30b0400c3d306fe5d9249ae8a6","source_id":"nvd-2017","valid_unique":17113}
+{"Vulnerability":17819,"coverage_percent":100,"declared_links":15359,"excluded":0,"finished_at":"2026-12-10T18:34:04.657421+00:00","imported":17819,"received":17819,"snapshot_id":"nvd-2018-7a90e6ae4a209bf975229d3afe031b2faa88a34a7a7e566bb2b3274a44ead6b0","source_id":"nvd-2018","valid_unique":17819}
+{"Vulnerability":17684,"coverage_percent":100,"declared_links":15076,"excluded":0,"finished_at":"2026-12-10T18:34:12.433931+00:00","imported":17684,"received":17684,"snapshot_id":"nvd-2019-a66cbcf8a3f8f61cb08f1d50400bfbd7ac77a88c4a35d3e5be02e35518371530","source_id":"nvd-2019","valid_unique":17684}
+nvd-2020 20000
+{"Vulnerability":21141,"coverage_percent":100,"declared_links":17692,"excluded":0,"finished_at":"2026-12-10T18:34:22.227659+00:00","imported":21141,"received":21141,"snapshot_id":"nvd-2020-87c25e12025ec48164d137ff5ffcc36af52881a4f951e7ac9d5c756b1335f731","source_id":"nvd-2020","valid_unique":21141}
+nvd-2021 20000
+{"Vulnerability":23494,"coverage_percent":100,"declared_links":21647,"excluded":0,"finished_at":"2026-12-10T18:34:32.591358+00:00","imported":23494,"received":23494,"snapshot_id":"nvd-2021-9a6336f8a36f1c5afdf5af1ffabe92f01d4a48efc96b5a4ede5f1c4f40d305dd","source_id":"nvd-2021","valid_unique":23494}
+nvd-2022 20000
+{"Vulnerability":27632,"coverage_percent":100,"declared_links":25417,"excluded":0,"finished_at":"2026-12-10T18:34:43.074343+00:00","imported":27632,"received":27632,"snapshot_id":"nvd-2022-2f698a0533a0f5304007f98277f995f00255d4a8bac53782bc92d4f1cf9be35d","source_id":"nvd-2022","valid_unique":27632}
+nvd-2023 20000
+{"Vulnerability":31509,"coverage_percent":100,"declared_links":30762,"excluded":0,"finished_at":"2026-12-10T18:34:54.800105+00:00","imported":31509,"received":31509,"snapshot_id":"nvd-2023-cb802eb8db9b9f02d65d6282adbdcafb2a7ce8bf3be41d0ddeabd5b0b87d554a","source_id":"nvd-2023","valid_unique":31509}
+nvd-2024 20000
+{"Vulnerability":39370,"coverage_percent":100,"declared_links":40436,"excluded":0,"finished_at":"2026-12-10T18:35:12.094210+00:00","imported":39370,"received":39370,"snapshot_id":"nvd-2024-55e57f2f982e76b6ba97e53e7b45f3f2b2a49cb59db0680ce4e73d350efa6baa","source_id":"nvd-2024","valid_unique":39370}
+nvd-2025 20000
+nvd-2025 40000
+{"Vulnerability":45504,"coverage_percent":100,"declared_links":49812,"excluded":0,"finished_at":"2026-12-10T18:35:32.492520+00:00","imported":45504,"received":45504,"snapshot_id":"nvd-2025-0021ca0063d1c5a53d3d475e4f84cfe96260b02d7f9bb4b97fb0554c37ca07e4","source_id":"nvd-2025","valid_unique":45504}
+nvd-2026 20000
+nvd-2026 40000
+nvd-2026 60000
+nvd-2026 80000
+{"Vulnerability":90219,"coverage_percent":100,"declared_links":97406,"excluded":0,"finished_at":"2026-12-10T18:36:05.707603+00:00","imported":90219,"received":90219,"snapshot_id":"nvd-2026-156ded094795574788be022a9f28dab9986409c7b9bd41968015ff13ae8e0e78","source_id":"nvd-2026","valid_unique":90219}
+UNCHANGED top10-2021
+UNCHANGED top10-2025
+UNCHANGED cvss
+cvelist 20000
+cvelist 40000
+cvelist 60000
+cvelist 80000
+cvelist 100000
+cvelist 120000
+cvelist 140000
+cvelist 160000
+cvelist 180000
+cvelist 200000
+cvelist 220000
+cvelist 240000
+cvelist 260000
+cvelist 280000
+cvelist 300000
+cvelist 320000
+cvelist 340000
+cvelist 360000
+cvelist 380000
+cvelist 400000
+cvelist 420000
+cvelist 440000
+{"Vulnerability":444886,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:40:01.566207+00:00","imported":444886,"received":444886,"snapshot_id":"cvelist-ea9470ed6844b9d99a1c66c34ab636fe131890582493ac397a2564275b380881","source_id":"cvelist","valid_unique":444886}

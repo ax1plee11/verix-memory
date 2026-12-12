@@ -1,0 +1,10 @@
+.venv/
+.env
+data/
+backup/
+work/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+work-import.log

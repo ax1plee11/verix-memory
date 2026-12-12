@@ -1,0 +1,372 @@
+$ docker volume create --label verix-memory.restore-test=true glebzhan-memory-restore-49ff6671-data
+glebzhan-memory-restore-49ff6671-data
+
+$ docker run --rm --network none -v glebzhan-memory-restore-49ff6671-data:/data -v C:\Users\User\Desktop\глебжан\verix-memory\backup\20261211T220026Z:/backups:ro neo4j:2026.10.1@sha256:7dbd307cc8f35d6a061cf71659d3d8f783c3db9e8c2f5bb9d54f77921931952a neo4j-admin database load neo4j --from-path=/backups
+WARNING: Using incubator modules: jdk.incubator.vector
+2026-12-11T22:04:53.216635137Z main ERROR Could not determine local host name
+java.net.UnknownHostException: jdk.internal.util.Exceptions$NonSocketInfo@56f0cc85687b347c6909: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1800)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$2(LoggerContext.java:691)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1724)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:691)
+	at org.neo4j.logging.log4j.LogConfig.configureLoggingForStream(LogConfig.java:403)
+	at org.neo4j.logging.log4j.LogConfig$Builder.build(LogConfig.java:325)
+	at org.neo4j.logging.log4j.Log4jLogProvider.<init>(Log4jLogProvider.java:41)
+	at org.neo4j.commandline.Util.configuredLogProvider(Util.java:48)
+	at org.neo4j.commandline.dbms.LoadCommand.execute(LoadCommand.java:148)
+	at org.neo4j.cli.AbstractAdminCommand.wrappedExecute(AbstractAdminCommand.java:218)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:104)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:44)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at org.neo4j.cli.AdminTool.execute(AdminTool.java:94)
+	at org.neo4j.cli.AdminTool.main(AdminTool.java:82)
+Caused by: java.net.UnknownHostException: 687b347c6909: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:52)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1134)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1712)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1060)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1702)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1796)
+	... 23 more
+
+
+Files: 1/64, data:  0.0%
+Files: 1/64, data:  0.0%
+Files: 2/64, data:  0.0%
+Files: 3/64, data:  0.0%
+Files: 4/64, data:  0.0%
+Files: 5/64, data:  0.0%
+Files: 6/64, data:  0.0%
+Files: 7/64, data:  0.0%
+Files: 8/64, data:  0.0%
+Files: 9/64, data:  0.5%
+Files: 10/64, data:  0.5%
+Files: 11/64, data:  0.5%
+Files: 12/64, data:  0.5%
+Files: 13/64, data:  1.0%
+Files: 13/64, data:  2.0%
+Files: 13/64, data:  3.0%
+Files: 13/64, data:  4.0%
+Files: 13/64, data:  5.0%
+Files: 13/64, data:  6.0%
+Files: 13/64, data:  7.0%
+Files: 13/64, data:  8.0%
+Files: 13/64, data:  9.0%
+Files: 13/64, data: 10.0%
+Files: 13/64, data: 11.0%
+Files: 13/64, data: 12.0%
+Files: 13/64, data: 13.0%
+Files: 13/64, data: 14.0%
+Files: 13/64, data: 14.7%
+Files: 14/64, data: 14.7%
+Files: 15/64, data: 14.7%
+Files: 16/64, data: 14.7%
+Files: 17/64, data: 14.7%
+Files: 18/64, data: 14.7%
+Files: 19/64, data: 14.7%
+Files: 20/64, data: 14.7%
+Files: 21/64, data: 15.0%
+Files: 21/64, data: 16.0%
+Files: 21/64, data: 17.0%
+Files: 21/64, data: 18.0%
+Files: 21/64, data: 19.0%
+Files: 21/64, data: 20.0%
+Files: 21/64, data: 21.0%
+Files: 21/64, data: 22.0%
+Files: 21/64, data: 23.0%
+Files: 21/64, data: 24.0%
+Files: 21/64, data: 25.0%
+Files: 21/64, data: 26.0%
+Files: 21/64, data: 27.0%
+Files: 21/64, data: 28.0%
+Files: 21/64, data: 29.0%
+Files: 21/64, data: 30.0%
+Files: 21/64, data: 31.0%
+Files: 21/64, data: 32.0%
+Files: 21/64, data: 33.0%
+Files: 21/64, data: 34.0%
+Files: 21/64, data: 35.0%
+Files: 21/64, data: 36.0%
+Files: 21/64, data: 37.0%
+Files: 21/64, data: 38.0%
+Files: 21/64, data: 39.0%
+Files: 21/64, data: 40.0%
+Files: 21/64, data: 41.0%
+Files: 21/64, data: 42.0%
+Files: 21/64, data: 43.0%
+Files: 21/64, data: 44.0%
+Files: 21/64, data: 45.0%
+Files: 21/64, data: 46.0%
+Files: 21/64, data: 47.0%
+Files: 21/64, data: 48.0%
+Files: 21/64, data: 49.0%
+Files: 21/64, data: 50.0%
+Files: 21/64, data: 51.0%
+Files: 21/64, data: 52.0%
+Files: 21/64, data: 53.0%
+Files: 21/64, data: 54.0%
+Files: 21/64, data: 55.0%
+Files: 21/64, data: 56.0%
+Files: 21/64, data: 57.0%
+Files: 21/64, data: 58.0%
+Files: 21/64, data: 59.0%
+Files: 21/64, data: 60.0%
+Files: 21/64, data: 61.0%
+Files: 21/64, data: 62.0%
+Files: 21/64, data: 62.0%
+Files: 22/64, data: 62.0%
+Files: 23/64, data: 62.0%
+Files: 24/64, data: 62.0%
+Files: 25/64, data: 62.0%
+Files: 26/64, data: 63.0%
+Files: 26/64, data: 64.0%
+Files: 26/64, data: 64.1%
+Files: 27/64, data: 64.1%
+Files: 28/64, data: 64.1%
+Files: 29/64, data: 64.1%
+Files: 30/64, data: 64.1%
+Files: 31/64, data: 64.1%
+Files: 32/64, data: 64.1%
+Files: 33/64, data: 64.1%
+Files: 34/64, data: 65.0%
+Files: 34/64, data: 65.4%
+Files: 35/64, data: 66.0%
+Files: 35/64, data: 66.8%
+Files: 36/64, data: 67.0%
+Files: 36/64, data: 68.0%
+Files: 36/64, data: 68.2%
+Files: 37/64, data: 69.0%
+Files: 37/64, data: 69.5%
+Files: 38/64, data: 70.0%
+Files: 38/64, data: 70.9%
+Files: 39/64, data: 71.0%
+Files: 39/64, data: 72.0%
+Files: 39/64, data: 72.3%
+Files: 40/64, data: 73.0%
+Files: 40/64, data: 73.6%
+Files: 41/64, data: 74.0%
+Files: 41/64, data: 75.0%
+Files: 42/64, data: 75.0%
+Files: 43/64, data: 75.0%
+Files: 44/64, data: 75.0%
+Files: 45/64, data: 75.0%
+Files: 46/64, data: 75.0%
+Files: 47/64, data: 75.0%
+Files: 47/64, data: 76.0%
+Files: 47/64, data: 76.2%
+Files: 48/64, data: 76.7%
+Files: 49/64, data: 77.0%
+Files: 49/64, data: 77.5%
+Files: 50/64, data: 78.0%
+Files: 50/64, data: 79.0%
+Files: 50/64, data: 80.0%
+Files: 50/64, data: 81.0%
+Files: 50/64, data: 81.4%
+Files: 51/64, data: 82.0%
+Files: 51/64, data: 83.0%
+Files: 51/64, data: 84.0%
+Files: 51/64, data: 85.0%
+Files: 51/64, data: 85.8%
+Files: 52/64, data: 85.8%
+Files: 53/64, data: 85.8%
+Files: 54/64, data: 86.0%
+Files: 54/64, data: 87.0%
+Files: 54/64, data: 87.1%
+Files: 55/64, data: 87.1%
+Files: 56/64, data: 88.0%
+Files: 56/64, data: 89.0%
+Files: 56/64, data: 89.2%
+Files: 57/64, data: 90.0%
+Files: 57/64, data: 91.0%
+Files: 57/64, data: 92.0%
+Files: 57/64, data: 93.0%
+Files: 57/64, data: 93.5%
+Files: 58/64, data: 93.5%
+Files: 59/64, data: 94.0%
+Files: 59/64, data: 95.0%
+Files: 59/64, data: 95.6%
+Files: 60/64, data: 96.0%
+Files: 60/64, data: 97.0%
+Files: 60/64, data: 98.0%
+Files: 60/64, data: 99.0%
+Files: 60/64, data: 99.9%
+Files: 61/64, data: 99.9%
+Files: 62/64, data: 99.9%
+Files: 63/64, data: 100.0%
+Files: 64/64, data: 100.0%
+Files: 64/64, data: 100.0%
+Done: 64 files, 18.54GiB processed in 163.005 seconds.
+
+Restored HTTP API log:
+INFO:     Started server process [24720]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:57070 (Press CTRL+C to quit)
+INFO:     request_id=6bc4c333-0505-40af-bb67-17a10350b88a method=GET status=200
+INFO:     request_id=10743b1d-8541-406c-af11-1901a2f0c8c2 method=GET status=200
+INFO:     request_id=0440ac87-fcde-4599-a0c0-abdcebd5ced8 method=GET status=200
+INFO:     request_id=51ab7423-fce5-4c5b-a5d0-de1358d9e22c method=GET status=200
+INFO:     request_id=9bf326b3-a82b-4949-b2c7-9f98f99d91b6 method=GET status=200
+INFO:     request_id=376c44ea-1c30-4a6e-bf59-a24b6bb3040c method=GET status=200
+INFO:     request_id=c744ab86-fe95-474d-a4d8-f5f7699d0c76 method=GET status=200
+INFO:     request_id=34c315e1-c999-4d97-9d84-e7b001f36c59 method=GET status=200
+INFO:     request_id=3afe4585-3a9b-4482-988d-874df04bd2f8 method=GET status=200
+INFO:     request_id=68ab9779-37bd-4670-b4d8-48976311fdc2 method=GET status=200
+
+$ docker stop -t 180 glebzhan-memory-restore-49ff6671
+glebzhan-memory-restore-49ff6671
+
+$ docker run --rm --network none --memory 2g -e HEAP_SIZE=512m -v glebzhan-memory-restore-49ff6671-data:/data -v C:\Users\User\Desktop\глебжан\verix-memory\data\restore-tests\glebzhan-memory-restore-49ff6671:/reports neo4j:2026.10.1@sha256:7dbd307cc8f35d6a061cf71659d3d8f783c3db9e8c2f5bb9d54f77921931952a neo4j-admin database check neo4j --max-off-heap-memory=512m --threads=2 --report-path=/reports
+WARNING: Using incubator modules: jdk.incubator.vector
+2026-12-11T22:08:45.379513428Z main ERROR Could not determine local host name
+java.net.UnknownHostException: jdk.internal.util.Exceptions$NonSocketInfo@a8c1f445390c14f6fa4: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1800)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$2(LoggerContext.java:691)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1724)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:691)
+	at org.neo4j.logging.log4j.LogConfig.configureLoggingForStream(LogConfig.java:403)
+	at org.neo4j.logging.log4j.LogConfig$Builder.build(LogConfig.java:325)
+	at org.neo4j.logging.log4j.Log4jLogProvider.<init>(Log4jLogProvider.java:41)
+	at org.neo4j.commandline.Util.configuredLogProvider(Util.java:48)
+	at org.neo4j.consistency.CheckCommand.checkWith(CheckCommand.java:185)
+	at org.neo4j.consistency.CheckCommand.execute(CheckCommand.java:165)
+	at org.neo4j.cli.AbstractAdminCommand.wrappedExecute(AbstractAdminCommand.java:218)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:104)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:44)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at org.neo4j.cli.AdminTool.execute(AdminTool.java:94)
+	at org.neo4j.cli.AdminTool.main(AdminTool.java:82)
+Caused by: java.net.UnknownHostException: 5390c14f6fa4: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:52)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1134)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1712)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1060)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1702)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1796)
+	... 24 more
+
+Running consistency check with max off-heap:512.0MiB
+  Store size:11.88GiB
+  Allocated page cache:392.8MiB
+  Off-heap memory for caching:119.2MiB
+2026-12-11T22:08:46.153762518Z main ERROR Could not determine local host name
+java.net.UnknownHostException: jdk.internal.util.Exceptions$NonSocketInfo@474fae395390c14f6fa4: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1800)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$2(LoggerContext.java:691)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1724)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:691)
+	at org.neo4j.logging.log4j.LogConfig.configureLoggingFromFile(LogConfig.java:416)
+	at org.neo4j.logging.log4j.LogConfig$Builder.build(LogConfig.java:329)
+	at org.neo4j.logging.log4j.LogConfig.createLoggerFromXmlConfig(LogConfig.java:150)
+	at org.neo4j.logging.log4j.LogConfig.createLoggerFromXmlConfig(LogConfig.java:122)
+	at org.neo4j.consistency.ConsistencyCheckService.runFullConsistencyCheck(ConsistencyCheckService.java:247)
+	at org.neo4j.consistency.CheckCommand.checkWith(CheckCommand.java:215)
+	at org.neo4j.consistency.CheckCommand.execute(CheckCommand.java:165)
+	at org.neo4j.cli.AbstractAdminCommand.wrappedExecute(AbstractAdminCommand.java:218)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:104)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:44)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at org.neo4j.cli.AdminTool.execute(AdminTool.java:94)
+	at org.neo4j.cli.AdminTool.main(AdminTool.java:82)
+Caused by: java.net.UnknownHostException: 5390c14f6fa4: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:52)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1134)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1712)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1060)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1702)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1796)
+	... 25 more
+
+ID Generator consistency check
+....................  10%
+....................  20%
+....................  30%
+....................  40%
+....................  50%
+....................  60%
+....................  70%
+....................  80%
+....................  90%
+.................... 100%
+Index structure consistency check
+....................  10%
+....................  20%
+....................  30%
+....................  40%
+....................  50%
+....................  60%
+....................  70%
+....................  80%
+....................  90%
+.................... 100%
+Consistency check
+....................  10%
+....................  20%
+....................  30%
+....................  40%
+....................  50%
+....................  60%
+....................  70%
+....................  80%
+....................  90%
+.................... 100%
+
+WARNING: Using incubator modules: jdk.incubator.vector
+Changed password for user 'neo4j'. IMPORTANT: this change will only take effect if performed before the database is started for the first time.
+WARNING: Using incubator modules: jdk.incubator.vector
+2026-12-11 22:07:49.359+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-12-11 22:07:49.368+0000 INFO  Starting...
+2026-12-11 22:07:50.273+0000 INFO  This instance is ServerId{0af9d3fc} (0af9d3fc-27b8-43e0-9ecc-aea2ff8a092f)
+2026-12-11 22:07:51.486+0000 INFO  ======== Neo4j 2026.10.1 ========
+2026-12-11 22:07:52.033+0000 INFO  X-Forward header processing enabled with security controls
+2026-12-11 22:07:52.034+0000 WARN  SECURITY WARNING: X-Forward headers accepted from any source - configure allow_proxies
+2026-12-11 22:07:52.034+0000 WARN  SECURITY WARNING: X-Forward headers accept any hostname - configure allow_hosts
+2026-12-11 22:07:53.751+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2026-12-11 22:07:54.753+0000 INFO  This server has built-in support for online monitoring through Fleet Manager. Visit https://console.neo4j.io to get started!
+2026-12-11 22:07:55.248+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-12-11 22:07:55.260+0000 INFO  Fleet discovery broadcasts have been enabled for 1 network: 172.17.255.255
+2026-12-11 22:07:56.626+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-12-11 22:07:56.627+0000 INFO  Remote interface available at http://localhost:7474/
+2026-12-11 22:07:56.630+0000 INFO  id: 6C44C9546ED40F5831F0CDB3A24C9EC26E380DD8DD977FFAF79E32A5CC39769E
+2026-12-11 22:07:56.631+0000 INFO  name: system
+2026-12-11 22:07:56.631+0000 INFO  creationDate: 2026-12-11T22:07:52.585Z
+2026-12-11 22:07:56.632+0000 INFO  Started.
+2026-12-11 22:08:25.636+0000 INFO  Neo4j Server shutdown initiated by request
+2026-12-11 22:08:25.638+0000 INFO  Stopping...
+2026-12-11 22:08:36.701+0000 INFO  Stopped.
+
+$ docker stop -t 180 glebzhan-memory-restore-49ff6671
+glebzhan-memory-restore-49ff6671
+
+$ docker rm glebzhan-memory-restore-49ff6671
+glebzhan-memory-restore-49ff6671

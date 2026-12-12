@@ -1,0 +1,13 @@
+{
+  "legacy_license_references": {
+    "CISA_KEV_CC0": {
+      "notice": "CISA.txt",
+      "publisher_license_url": "https://raw.githubusercontent.com/cisagov/kev-data/main/LICENSE"
+    },
+    "https://www.cisa.gov/about/website-policies/website-privacy-policy": {
+      "notice": "CISA.txt",
+      "publisher_license_url": "https://raw.githubusercontent.com/cisagov/kev-data/main/LICENSE",
+      "note": "Historical passport reference, not a claim that the privacy policy grants the license."
+    }
+  }
+}

@@ -1,0 +1,77 @@
+ Image glebzhan-verix-memory:0.1.0 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 743B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 425B 0.0s done
+#2 WARN: InvalidDefaultArgInFrom: Default value for ARG ${PYTHON_IMAGE} results in empty or invalid base image name (line 2)
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13.11-slim@sha256:2b9c9803c6a287cafa0a8c917211dddd23dcd2016f049690ee5219f5d3f1636e
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13.11-slim@sha256:2b9c9803c6a287cafa0a8c917211dddd23dcd2016f049690ee5219f5d3f1636e
+#3 DONE 1.4s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 107B done
+#5 DONE 0.0s
+
+#6 [ 1/11] FROM docker.io/library/python:3.13.11-slim@sha256:2b9c9803c6a287cafa0a8c917211dddd23dcd2016f049690ee5219f5d3f1636e
+#6 resolve docker.io/library/python:3.13.11-slim@sha256:2b9c9803c6a287cafa0a8c917211dddd23dcd2016f049690ee5219f5d3f1636e 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 23.10kB 0.0s done
+#7 DONE 0.0s
+
+#8 [ 2/11] WORKDIR /service
+#8 CACHED
+
+#9 [ 3/11] COPY requirements.lock .
+#9 CACHED
+
+#10 [ 5/11] COPY app app
+#10 CACHED
+
+#11 [ 4/11] RUN pip install --no-cache-dir --require-hashes -r requirements.lock
+#11 CACHED
+
+#12 [ 6/11] COPY graph graph
+#12 CACHED
+
+#13 [ 7/11] COPY sources sources
+#13 DONE 0.0s
+
+#14 [ 8/11] COPY workers workers
+#14 DONE 0.1s
+
+#15 [ 9/11] COPY validation validation
+#15 DONE 0.1s
+
+#16 [10/11] COPY scripts scripts
+#16 DONE 0.1s
+
+#17 [11/11] RUN useradd --uid 10001 --create-home memory && mkdir -p data reports && chown -R memory:memory /service
+#17 DONE 0.6s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 0.4s done
+#18 exporting manifest sha256:945d00a29f4c99678c7d48053b93785c50a6f57108980568110d428db40b322d 0.0s done
+#18 exporting config sha256:925d0573ae220ec6aadb8957440495c097958bad500b0b677073d270e91e1e28 0.0s done
+#18 exporting attestation manifest sha256:49214ea0ad6885dd9fe5d09284532e7751f9690c3a86cb8c22dd3313190ab37f 0.0s done
+#18 exporting manifest list sha256:9c3aef6c4a89baf5cf984c227df0ddfd8fd5ad19ce6832acd6422127c5641ad5
+#18 exporting manifest list sha256:9c3aef6c4a89baf5cf984c227df0ddfd8fd5ad19ce6832acd6422127c5641ad5 0.0s done
+#18 naming to docker.io/library/glebzhan-verix-memory:0.1.0 done
+#18 unpacking to docker.io/library/glebzhan-verix-memory:0.1.0
+#18 unpacking to docker.io/library/glebzhan-verix-memory:0.1.0 0.2s done
+#18 DONE 0.7s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.0s
+ Image glebzhan-verix-memory:0.1.0 Built 

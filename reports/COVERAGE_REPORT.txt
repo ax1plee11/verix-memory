@@ -1,0 +1,2 @@
+Business modules line coverage: 86.01%
+See coverage.xml and all-tests.log. Scheduler lines are included; not executed in tests.

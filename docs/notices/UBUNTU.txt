@@ -1,0 +1,5 @@
+Canonical Ltd and Ubuntu Security contributors. Only factual advisory/package/release and fixed-version metadata are retained. Ubuntu Pro coverage is distinguished from standard support. No endorsement is implied.
+
+Publisher reference: https://canonical.com/legal/intellectual-property-policy
+Source page SHA-256: 0c0d2e61bdb5443568594667f87fdf6b2b90cc89fa67677829c119d05862faa1
+The referenced FAQ/policy page is not reproduced in this notice.

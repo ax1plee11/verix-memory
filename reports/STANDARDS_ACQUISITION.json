@@ -1,0 +1,17 @@
+[
+  {
+    "source_id": "top10-2021",
+    "status": "DOWNLOADED",
+    "snapshot_id": "top10-2021-757db5025facf6d83f86de2800762d3778f1ed0634e3263ff4313f7be0490978"
+  },
+  {
+    "source_id": "top10-2025",
+    "status": "DOWNLOADED",
+    "snapshot_id": "top10-2025-5c50a4493d95cb1c591ea763ac7c8af9a2a2cb1937185face1238c04101223bf"
+  },
+  {
+    "source_id": "cvss",
+    "status": "DOWNLOADED",
+    "snapshot_id": "cvss-7ae14b33774836f2214de4fa0289c14422f71fee4aa22e43305773a5f882ca79"
+  }
+]

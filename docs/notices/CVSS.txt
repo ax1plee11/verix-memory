@@ -1,0 +1,5 @@
+FIRST Common Vulnerability Scoring System. Only versioned document references and published score metadata are included. No endorsement is implied.
+
+Publisher reference: https://www.first.org/cvss/faq
+Source page SHA-256: 59fc36ebc0941dad62598bcd5f9fe4d38f93319e96ba409d5c7301c7341504e3
+The referenced FAQ/policy page is not reproduced in this notice.

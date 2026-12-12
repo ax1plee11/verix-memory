@@ -1,0 +1,4 @@
+time="2026-12-11T18:04:07+03:00" level=warning msg="volume \"glebzhan-verix-memory-graph\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container glebzhan-verix-memory-tools-run-df1a63c6e33d Creating 
+ Container glebzhan-verix-memory-tools-run-df1a63c6e33d Created 
+{"at":"2026-12-11T15:05:08.729179+00:00","checks":{"dangling_assessments":0,"duplicate_entity_keys":0,"duplicate_fact_ids":0,"invalid_published_states":0,"missing_entities":0,"missing_provenance":0,"missing_source_nodes":0,"orphan_facts":0,"proposal_fact_leaks":0,"unverified_published_facts":0},"note":"Dangling risk subjects are tracked separately and do not establish canonical CVE identity.","uniqueness_method":"Verified enforced Neo4j UNIQUE constraints; duplicate keys cannot be committed"}

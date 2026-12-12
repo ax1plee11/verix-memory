@@ -1,0 +1,72 @@
+
+Check the consistency of a database.
+
+USAGE
+
+neo4j-admin database check [-h] [--expand-commands] [--force] [--verbose] [--check-counts[=true|false]] [--check-graph
+                           [=true|false]] [--check-indexes[=true|false]] [--check-property-owners[=true|false]]
+                           [--additional-config=<file>] [--max-off-heap-memory=<size>] [--report-path=<path>]
+                           [--threads=<number of threads>] [[--from-path-data=<path> --from-path-txn=<path>] |
+                           [--from-path=<path> [--temp-path=<path>]]] <database>
+
+DESCRIPTION
+
+This command allows for checking the consistency of a database, or a dump or backup thereof.
+It cannot be used with a database which is currently in use.
+
+Some checks can be quite expensive, so it may be useful to turn some of them off
+for very large databases. Increasing the heap size can also be a good idea.
+See 'neo4j-admin help' for details.
+
+PARAMETERS
+
+      <database>             Name of the database to check.
+
+OPTIONS
+
+      --verbose              Enable verbose output.
+  -h, --help                 Show this help message and exit.
+      --expand-commands      Allow command expansion in config value evaluation.
+      --additional-config=<file>
+                             Configuration file with additional configuration.
+      --force                Force a consistency check to be run, despite resources, and may run a more thorough check.
+      --check-indexes[=true|false]
+                             Perform consistency checks on indexes.
+                               Default: true
+      --check-graph[=true|false]
+                             Perform consistency checks between nodes, relationships, properties, types, and tokens.
+                               Default: true
+      --check-counts[=true|false]
+                             Perform consistency checks on the counts. Requires <check-graph>, and may implicitly
+                               enable <check-graph> if it were not explicitly disabled.
+                               Default: <check-graph>
+      --check-property-owners[=true|false]
+                             Perform consistency checks on the ownership of properties. Requires <check-graph>, and may
+                               implicitly enable <check-graph> if it were not explicitly disabled.
+                               Default: false
+      --report-path=<path>   Path to where a consistency report will be written. Interpreted as a directory, unless it
+                               has an extension of '.report'.
+                               Default: .
+      --max-off-heap-memory=<size>
+                             Maximum off-heap memory that the command can use for page cache and various caching data
+                               structures to improve performance. Use this option to tune the command memory usage; the
+                               command does not use the server.memory.pagecache.size configuration setting for this
+                               purpose. Values can be plain numbers, such as 10000000, or, for example, 20G for 20
+                               gigabytes, or 70%, which will amount to 70% of currently free memory on the machine.
+                               Default: 90%
+      --threads=<number of threads>
+                             Number of threads used to check the consistency. Default: The number of CPUs on the
+                               machine.
+      --from-path-data=<path>
+                             Path to the databases directory, containing the database directory to source from.
+                               Default: <config: server.directories.data>/databases
+      --from-path-txn=<path> Path to the transactions directory, containing the transaction directory for the database
+                               to source from.
+                               Default: <config: server.directories.transaction.logs.root>
+      --from-path=<path>     Path to a backup file or a directory containing dump/backup artifacts.
+                               If the path is to a single file, that artifact is selected and checked for consistency.
+                               If a directory is provided, the tool selects the most recent backup chain
+                               (based on transaction IDs) within it and checks that chain for consistency.
+
+      --temp-path=<path>     Path to directory to be used as a staging area to extract dump/backup artifacts, if needed.
+                               Default:  <from-path>

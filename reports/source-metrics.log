@@ -1,0 +1,4 @@
+time="2026-12-11T19:04:39+03:00" level=warning msg="volume \"glebzhan-verix-memory-graph\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container glebzhan-verix-memory-tools-run-3a62b0aaba80 Creating 
+ Container glebzhan-verix-memory-tools-run-3a62b0aaba80 Created 
+SOURCE_METRICS 45

@@ -1,0 +1,21 @@
+time="2026-12-11T19:13:27+03:00" level=warning msg="volume \"glebzhan-verix-memory-graph\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container glebzhan-verix-memory-tools-run-1a374e19e5d3 Creating 
+ Container glebzhan-verix-memory-tools-run-1a374e19e5d3 Created 
+........................................................................ [ 34%]
+........................................................................ [ 69%]
+................................................................         [100%]
+=============================== warnings summary ===============================
+../usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /usr/local/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.11-final-0 _______________
+
+Coverage XML written to file reports/coverage.xml
+208 passed, 2 warnings in 13.89s

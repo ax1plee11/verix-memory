@@ -1,0 +1,53 @@
+LINKING
+{"classification_links":892038,"risk_links":833982,"unmatched_classifications":16263,"unmatched_subjects":0}
+AUDITING
+{"at":"2026-12-10T19:08:55.510080+00:00","checks":{"dangling_assessments":0,"duplicate_entity_keys":0,"duplicate_fact_ids":0,"invalid_published_states":0,"missing_entities":0,"missing_provenance":0,"missing_source_nodes":0,"orphan_facts":0,"proposal_fact_leaks":0,"unverified_published_facts":0},"note":"Dangling risk subjects are tracked separately and do not establish canonical CVE identity."}
+VERIFYING
+asvs 50 0
+cwe 50 0
+nvd-2002 50 0
+nvd-2003 50 0
+nvd-2004 50 0
+nvd-2005 50 0
+nvd-2006 50 0
+nvd-2007 50 0
+nvd-2008 50 0
+nvd-2009 50 0
+nvd-2010 50 0
+nvd-2011 50 0
+nvd-2012 50 0
+nvd-2013 50 0
+nvd-2014 50 0
+nvd-2015 50 0
+nvd-2016 50 0
+nvd-2017 50 0
+nvd-2018 50 0
+nvd-2019 50 0
+nvd-2020 50 0
+nvd-2021 50 0
+nvd-2022 50 0
+nvd-2023 50 0
+nvd-2024 50 0
+nvd-2025 50 0
+nvd-2026 50 0
+top10-2021 10 0
+top10-2025 10 0
+cvss 3 0
+cvelist 50 0
+osv-pypi 50 0
+osv-npm 50 0
+osv-go 50 0
+osv-maven 50 0
+osv-crates.io 50 0
+osv-nuget 50 0
+osv-packagist 50 0
+debian 50 0
+defense-cards 50 0
+nist-csf 50 0
+epss 50 0
+kev 50 0
+ubuntu 50 0
+alpine 50 0
+MEASURING
+{"at": "2026-12-10T19:12:30.501697+00:00", "requests": 1000, "concurrency": 5, "cold_ms": 45.63770000822842, "p50_ms": 43.85030000412371, "p95_ms": 57.89090000325814, "p99_ms": 76.40919998812024, "throughput_per_second": 110.81082485684266, "errors": 0, "batch_50_p95_ms": 256.5465000079712, "batch_errors": 0, "full_required_graph": true}
+FINAL CHECKS FINISHED

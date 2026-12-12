@@ -1,0 +1,14 @@
+time="2026-12-11T19:00:14+03:00" level=warning msg="volume \"glebzhan-verix-memory-graph\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container glebzhan-verix-memory-neo4j-1 Running 
+ Container glebzhan-verix-memory-memory-api-1 Recreate 
+ Container glebzhan-verix-memory-memory-worker-1 Recreate 
+ Container glebzhan-verix-memory-memory-api-1 Recreated 
+ Container glebzhan-verix-memory-memory-worker-1 Recreated 
+ Container glebzhan-verix-memory-neo4j-1 Waiting 
+ Container glebzhan-verix-memory-neo4j-1 Waiting 
+ Container glebzhan-verix-memory-neo4j-1 Healthy 
+ Container glebzhan-verix-memory-neo4j-1 Healthy 
+ Container glebzhan-verix-memory-memory-worker-1 Starting 
+ Container glebzhan-verix-memory-memory-api-1 Starting 
+ Container glebzhan-verix-memory-memory-worker-1 Started 
+ Container glebzhan-verix-memory-memory-api-1 Started 

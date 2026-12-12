@@ -1,0 +1,19 @@
+[master 3f4aa94] Record final delivery checks and reproducible performance sample
+ 32 files changed, 10454 insertions(+), 3926 deletions(-)
+ create mode 100644 reports/API_CONTRACT.yaml
+ create mode 100644 reports/APP_IMAGE_MANIFEST.json
+ create mode 100644 reports/COVERAGE_REPORT.txt
+ create mode 100644 reports/DATA_QUALITY_REPORT.md
+ create mode 100644 reports/LICENSES_AND_SOURCES.md
+ create mode 100644 reports/LIVE_API_E2E.json
+ create mode 100644 reports/P1_SOURCE_MANIFEST.json
+ create mode 100644 reports/PERFORMANCE_REPORT.md
+ create mode 100644 reports/PERFORMANCE_REQUEST_IDS.json
+ create mode 100644 reports/RESTORE_REPORT.md
+ create mode 100644 reports/SOURCE_MANIFEST.json
+ create mode 100644 reports/TEST_REPORT.md
+ create mode 100644 reports/VERIX_MEMORY_FINAL_REPORT.md
+ create mode 100644 reports/container-junit.xml
+ create mode 100644 reports/container-tests.log
+ create mode 100644 reports/live-api.log
+ create mode 100644 scripts/live_check.py

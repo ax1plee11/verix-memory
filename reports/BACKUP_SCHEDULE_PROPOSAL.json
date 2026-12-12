@@ -1,0 +1,13 @@
+{
+  "task_name": "Glebzhan-VERIX-MEMORY-Offline-Backup",
+  "at_local_time": "01:00",
+  "timezone": "Belarus Standard Time",
+  "executable": "C:\\Users\\User\\Desktop\\глебжан\\verix-memory\\.venv\\Scripts\\python.exe",
+  "arguments": "-m scripts.daily_backup",
+  "working_directory": "C:\\Users\\User\\Desktop\\глебжан\\verix-memory",
+  "effect": "Stop this project during offline dump; then restore API and check dump in a separate database",
+  "missed_run": "Not automatically run outside the selected window",
+  "retention": "Keep 7 daily and 4 weekly verified backups; delete only recognized older backup files",
+  "registered": true,
+  "actual_task_state": "Ready"
+}

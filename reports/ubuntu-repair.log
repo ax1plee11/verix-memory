@@ -1,0 +1,5 @@
+ubuntu 20000
+ubuntu 40000
+ubuntu 60000
+ubuntu 80000
+{"Advisory":80053,"coverage_percent":100,"declared_links":326299,"excluded":0,"finished_at":"2026-12-10T18:52:27.406011+00:00","imported":80053,"received":80053,"snapshot_id":"ubuntu-17dcf5ebedd7f02447f94e1032b184470d45986b0cebeaed864dd3eb818becab-parser2","source_id":"ubuntu","valid_unique":80053}

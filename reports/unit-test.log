@@ -1,0 +1,15 @@
+...................................................................      [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.1-final-0 _______________
+
+Name                     Stmts   Miss  Cover
+--------------------------------------------
+sources\__init__.py          0      0   100%
+sources\acquire.py          61     61     0%
+sources\parsers.py          99     11    89%
+validation\__init__.py       0      0   100%
+validation\models.py        68      1    99%
+--------------------------------------------
+TOTAL                      228     73    68%
+Coverage XML written to file reports/coverage.xml
+67 passed in 1.35s

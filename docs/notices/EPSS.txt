@@ -1,0 +1,5 @@
+FIRST EPSS / Empirical Security. Scores retain their source date and model version. See EPSS at https://www.first.org/epss/. No endorsement is implied.
+
+Publisher reference: https://www.first.org/epss/faq.html
+Source page SHA-256: 4261116838ef954d25b3a1409d52dda32232ee755b0a9053ff9ee592c9b25235
+The referenced FAQ/policy page is not reproduced in this notice.

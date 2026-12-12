@@ -1,0 +1,228 @@
+$ docker compose stop -t 180 memory-worker memory-api neo4j
+ Container glebzhan-verix-memory-memory-api-1 Stopping 
+ Container glebzhan-verix-memory-memory-worker-1 Stopping 
+ Container glebzhan-verix-memory-memory-worker-1 Stopped 
+ Container glebzhan-verix-memory-memory-api-1 Stopped 
+ Container glebzhan-verix-memory-neo4j-1 Stopping 
+ Container glebzhan-verix-memory-neo4j-1 Stopped 
+
+$ docker run --rm --network none --user neo4j -v glebzhan-verix-memory-graph:/data -v C:\Users\User\Desktop\глебжан\verix-memory\backup\20261211T220026Z:/backups neo4j:2026.10.1@sha256:7dbd307cc8f35d6a061cf71659d3d8f783c3db9e8c2f5bb9d54f77921931952a neo4j-admin database dump neo4j --to-path=/backups
+WARNING: Using incubator modules: jdk.incubator.vector
+2026-12-11T22:00:41.861883482Z main ERROR Could not determine local host name
+java.net.UnknownHostException: jdk.internal.util.Exceptions$NonSocketInfo@63dd899340cf5401797: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1800)
+	at org.apache.logging.log4j.core.util.NetUtils.getHostname(NetUtils.java:71)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:56)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$2(LoggerContext.java:691)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1724)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:691)
+	at org.neo4j.logging.log4j.LogConfig.configureLoggingForStream(LogConfig.java:403)
+	at org.neo4j.logging.log4j.LogConfig$Builder.build(LogConfig.java:325)
+	at org.neo4j.logging.log4j.Log4jLogProvider.<init>(Log4jLogProvider.java:41)
+	at org.neo4j.commandline.Util.configuredLogProvider(Util.java:48)
+	at org.neo4j.commandline.dbms.DumpCommand.execute(DumpCommand.java:152)
+	at org.neo4j.cli.AbstractAdminCommand.wrappedExecute(AbstractAdminCommand.java:218)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:104)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:44)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at org.neo4j.cli.AdminTool.execute(AdminTool.java:94)
+	at org.neo4j.cli.AdminTool.main(AdminTool.java:82)
+Caused by: java.net.UnknownHostException: 340cf5401797: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:52)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1134)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1712)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1060)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1702)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1796)
+	... 23 more
+
+2026-12-11 22:00:42.340+0000 INFO  [o.n.c.d.DumpCommand] Starting dump of database 'neo4j'
+
+Files: 1/64, data:  0.0%
+Files: 1/64, data:  0.0%
+Files: 2/64, data:  0.0%
+Files: 3/64, data:  0.0%
+Files: 4/64, data:  0.0%
+Files: 5/64, data:  0.0%
+Files: 6/64, data:  0.0%
+Files: 7/64, data:  0.0%
+Files: 8/64, data:  0.0%
+Files: 9/64, data:  0.5%
+Files: 10/64, data:  0.5%
+Files: 11/64, data:  0.5%
+Files: 12/64, data:  0.5%
+Files: 13/64, data:  1.0%
+Files: 13/64, data:  2.0%
+Files: 13/64, data:  3.0%
+Files: 13/64, data:  4.0%
+Files: 13/64, data:  5.0%
+Files: 13/64, data:  6.0%
+Files: 13/64, data:  7.0%
+Files: 13/64, data:  8.0%
+Files: 13/64, data:  9.0%
+Files: 13/64, data: 10.0%
+Files: 13/64, data: 11.0%
+Files: 13/64, data: 12.0%
+Files: 13/64, data: 13.0%
+Files: 13/64, data: 14.0%
+Files: 13/64, data: 14.7%
+Files: 14/64, data: 14.7%
+Files: 15/64, data: 14.7%
+Files: 16/64, data: 14.7%
+Files: 17/64, data: 14.7%
+Files: 18/64, data: 14.7%
+Files: 19/64, data: 14.7%
+Files: 20/64, data: 14.7%
+Files: 21/64, data: 15.0%
+Files: 21/64, data: 16.0%
+Files: 21/64, data: 17.0%
+Files: 21/64, data: 18.0%
+Files: 21/64, data: 19.0%
+Files: 21/64, data: 20.0%
+Files: 21/64, data: 21.0%
+Files: 21/64, data: 22.0%
+Files: 21/64, data: 23.0%
+Files: 21/64, data: 24.0%
+Files: 21/64, data: 25.0%
+Files: 21/64, data: 26.0%
+Files: 21/64, data: 27.0%
+Files: 21/64, data: 28.0%
+Files: 21/64, data: 29.0%
+Files: 21/64, data: 30.0%
+Files: 21/64, data: 31.0%
+Files: 21/64, data: 32.0%
+Files: 21/64, data: 33.0%
+Files: 21/64, data: 34.0%
+Files: 21/64, data: 35.0%
+Files: 21/64, data: 36.0%
+Files: 21/64, data: 37.0%
+Files: 21/64, data: 38.0%
+Files: 21/64, data: 39.0%
+Files: 21/64, data: 40.0%
+Files: 21/64, data: 41.0%
+Files: 21/64, data: 42.0%
+Files: 21/64, data: 43.0%
+Files: 21/64, data: 44.0%
+Files: 21/64, data: 45.0%
+Files: 21/64, data: 46.0%
+Files: 21/64, data: 47.0%
+Files: 21/64, data: 48.0%
+Files: 21/64, data: 49.0%
+Files: 21/64, data: 50.0%
+Files: 21/64, data: 51.0%
+Files: 21/64, data: 52.0%
+Files: 21/64, data: 53.0%
+Files: 21/64, data: 54.0%
+Files: 21/64, data: 55.0%
+Files: 21/64, data: 56.0%
+Files: 21/64, data: 57.0%
+Files: 21/64, data: 58.0%
+Files: 21/64, data: 59.0%
+Files: 21/64, data: 60.0%
+Files: 21/64, data: 61.0%
+Files: 21/64, data: 62.0%
+Files: 21/64, data: 62.0%
+Files: 22/64, data: 62.0%
+Files: 23/64, data: 62.0%
+Files: 24/64, data: 62.0%
+Files: 25/64, data: 62.0%
+Files: 26/64, data: 63.0%
+Files: 26/64, data: 64.0%
+Files: 26/64, data: 64.1%
+Files: 27/64, data: 64.1%
+Files: 28/64, data: 64.1%
+Files: 29/64, data: 64.1%
+Files: 30/64, data: 64.1%
+Files: 31/64, data: 64.1%
+Files: 32/64, data: 64.1%
+Files: 33/64, data: 64.1%
+Files: 34/64, data: 65.0%
+Files: 34/64, data: 65.4%
+Files: 35/64, data: 66.0%
+Files: 35/64, data: 66.8%
+Files: 36/64, data: 67.0%
+Files: 36/64, data: 68.0%
+Files: 36/64, data: 68.2%
+Files: 37/64, data: 69.0%
+Files: 37/64, data: 69.5%
+Files: 38/64, data: 70.0%
+Files: 38/64, data: 70.9%
+Files: 39/64, data: 71.0%
+Files: 39/64, data: 72.0%
+Files: 39/64, data: 72.3%
+Files: 40/64, data: 73.0%
+Files: 40/64, data: 73.6%
+Files: 41/64, data: 74.0%
+Files: 41/64, data: 75.0%
+Files: 42/64, data: 75.0%
+Files: 43/64, data: 75.0%
+Files: 44/64, data: 75.0%
+Files: 45/64, data: 75.0%
+Files: 46/64, data: 75.0%
+Files: 47/64, data: 75.0%
+Files: 47/64, data: 76.0%
+Files: 47/64, data: 76.2%
+Files: 48/64, data: 76.7%
+Files: 49/64, data: 77.0%
+Files: 49/64, data: 77.5%
+Files: 50/64, data: 78.0%
+Files: 50/64, data: 79.0%
+Files: 50/64, data: 80.0%
+Files: 50/64, data: 81.0%
+Files: 50/64, data: 81.4%
+Files: 51/64, data: 82.0%
+Files: 51/64, data: 83.0%
+Files: 51/64, data: 84.0%
+Files: 51/64, data: 85.0%
+Files: 51/64, data: 85.8%
+Files: 52/64, data: 85.8%
+Files: 53/64, data: 85.8%
+Files: 54/64, data: 86.0%
+Files: 54/64, data: 87.0%
+Files: 54/64, data: 87.1%
+Files: 55/64, data: 87.1%
+Files: 56/64, data: 88.0%
+Files: 56/64, data: 89.0%
+Files: 56/64, data: 89.2%
+Files: 57/64, data: 90.0%
+Files: 57/64, data: 91.0%
+Files: 57/64, data: 92.0%
+Files: 57/64, data: 93.0%
+Files: 57/64, data: 93.5%
+Files: 58/64, data: 93.5%
+Files: 59/64, data: 94.0%
+Files: 59/64, data: 95.0%
+Files: 59/64, data: 95.6%
+Files: 60/64, data: 96.0%
+Files: 60/64, data: 97.0%
+Files: 60/64, data: 98.0%
+Files: 60/64, data: 99.0%
+Files: 60/64, data: 99.9%
+Files: 61/64, data: 99.9%
+Files: 62/64, data: 99.9%
+Files: 63/64, data: 100.0%
+Files: 64/64, data: 100.0%
+Files: 64/64, data: 100.0%
+Done: 64 files, 18.54GiB processed in 209.870 seconds.
+2026-12-11 22:04:12.960+0000 INFO  [o.n.c.d.DumpCommand] Dump completed successfully
+
+$ docker compose -f docker-compose.yml up -d neo4j memory-api memory-worker
+time="2026-12-12T01:04:14+03:00" level=warning msg="volume \"glebzhan-verix-memory-graph\" already exists but was not created by Docker Compose. Use `external: true` to use an existing volume"
+ Container glebzhan-verix-memory-neo4j-1 Starting 
+ Container glebzhan-verix-memory-neo4j-1 Started 
+ Container glebzhan-verix-memory-neo4j-1 Waiting 
+ Container glebzhan-verix-memory-neo4j-1 Waiting 
+ Container glebzhan-verix-memory-neo4j-1 Healthy 
+ Container glebzhan-verix-memory-memory-worker-1 Starting 
+ Container glebzhan-verix-memory-neo4j-1 Healthy 
+ Container glebzhan-verix-memory-memory-api-1 Starting 
+ Container glebzhan-verix-memory-memory-api-1 Started 
+ Container glebzhan-verix-memory-memory-worker-1 Started 

@@ -1,0 +1,37 @@
+[
+  {
+    "source_id": "osv-pypi",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-pypi-20e88afd12e0eb8e8432600303a9423277a19020916c17a201b61fedcac5bb5b"
+  },
+  {
+    "source_id": "osv-npm",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-npm-5a26ac5037a947ba65c61e92307a7b56729939f622b1380c4adfaddc20969c26"
+  },
+  {
+    "source_id": "osv-go",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-go-301b2289781658e019eaf7025ca85e219fcd77a662fc2d6eaf076fafda0cbb65"
+  },
+  {
+    "source_id": "osv-maven",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-maven-2bdcd7757b5b50aedf99a023f92391f60a4fe0c886b45c2af26c1659943aa5df"
+  },
+  {
+    "source_id": "osv-crates.io",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-crates.io-5c79dd5f41a8f8b95a47db477998112bdbca964404428a82ac6f7e221cf6f4d9"
+  },
+  {
+    "source_id": "osv-nuget",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-nuget-e677545adab961b2c3fda4a79f262611ff906b9988b7fdf47c3244a3a942e1f3"
+  },
+  {
+    "source_id": "osv-packagist",
+    "status": "DOWNLOADED",
+    "snapshot_id": "osv-packagist-e108e1d4cc7aa26ca3551dbe4b97311fe80dd333014c32d1f873d7c3488e2c06"
+  }
+]

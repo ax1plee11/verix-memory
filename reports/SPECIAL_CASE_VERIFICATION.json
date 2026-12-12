@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-11T16:17:39.602448+00:00",
+  "status": "PASSED",
+  "disagreements": [],
+  "disagreement_selection": "First ten current cross-publisher status disagreements found by the recorded graph query; each checked directly against both original archives. Empty means no cases found, not synthetic data.",
+  "expiry_case": {
+    "id": "CWE-79",
+    "original_source_checked": true,
+    "http_status": 200,
+    "response_status": "STALE",
+    "method": "Controlled zero TTL in a separate test-client process against real published data; production TTL and source data unchanged."
+  }
+}

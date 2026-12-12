@@ -1,0 +1,64 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\User\Desktop\�������\verix-memory\scripts\daily_backup.py", line 53, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\User\Desktop\�������\verix-memory\scripts\daily_backup.py", line 47, in main
+    folder=backup();restore_test(folder)
+  File "C:\Users\User\Desktop\�������\verix-memory\scripts\backup_restore.py", line 30, in backup
+    command(['docker','run','--rm','--network','none','--user','neo4j','-v','glebzhan-verix-memory-graph:/data',
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      '-v',str(folder)+':/backups',image,'neo4j-admin','database','dump','neo4j','--to-path=/backups'],logs)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\�������\verix-memory\scripts\backup_restore.py", line 18, in command
+    if result.returncode:raise RuntimeError('Command failed: '+' '.join(args[:5])+'\n'+result.stdout[-3000:])
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Command failed: docker run --rm --network none
+ache.logging.log4j.core.LoggerContext.lambda$setConfiguration$2(LoggerContext.java:691)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1724)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:691)
+	at org.neo4j.logging.log4j.LogConfig.configureLoggingForStream(LogConfig.java:403)
+	at org.neo4j.logging.log4j.LogConfig$Builder.build(LogConfig.java:325)
+	at org.neo4j.logging.log4j.Log4jLogProvider.<init>(Log4jLogProvider.java:41)
+	at org.neo4j.commandline.Util.configuredLogProvider(Util.java:48)
+	at org.neo4j.commandline.dbms.DumpCommand.execute(DumpCommand.java:152)
+	at org.neo4j.cli.AbstractAdminCommand.wrappedExecute(AbstractAdminCommand.java:218)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:104)
+	at org.neo4j.cli.AbstractCommand.call(AbstractCommand.java:44)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at org.neo4j.cli.AdminTool.execute(AdminTool.java:94)
+	at org.neo4j.cli.AdminTool.main(AdminTool.java:82)
+Caused by: java.net.UnknownHostException: d02f764d8b04: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:52)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1134)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1712)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1060)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1702)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1796)
+	... 23 more
+
+2026-12-11 15:00:11.483+0000 INFO  [o.n.c.d.DumpCommand] Starting dump of database 'neo4j'
+2026-12-11 15:00:12.127+0000 ERROR [o.n.c.d.DumpCommand] Failed to dump database 'neo4j': Active logical log detected, this might be a source of inconsistencies.
+Please recover database before running the dump.
+To perform recovery please start database and perform clean shutdown.
+
+2026-12-11 15:00:12.128+0000 ERROR [o.n.c.d.DumpCommand] Dump failed for databases: 'neo4j'
+-----------------------------------------------------
+Command Failed
+Dump failed for databases: 'neo4j'
+
+Active logical log detected, this might be a source of inconsistencies.
+Please recover database before running the dump.
+To perform recovery please start database and perform clean shutdown.
+
+-----------------------------------------------------
+

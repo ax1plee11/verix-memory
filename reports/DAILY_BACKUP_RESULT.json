@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-11T22:11:13.301915+00:00",
+  "backup_directory": "C:\\Users\\User\\Desktop\\глебжан\\verix-memory\\backup\\20261211T220026Z",
+  "restore": "PASSED",
+  "restore_volume_removed": true,
+  "retention": {
+    "kept": [
+      "20261210T191331Z",
+      "20261210T195012Z",
+      "20261211T151242Z",
+      "20261211T154555Z",
+      "20261211T220026Z"
+    ],
+    "removed": [],
+    "dry_run": false
+  }
+}

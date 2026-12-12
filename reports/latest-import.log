@@ -1,0 +1,59 @@
+UNCHANGED asvs
+UNCHANGED cwe
+UNCHANGED top10-2021
+UNCHANGED top10-2025
+UNCHANGED cvss
+osv-pypi 20000
+{"Advisory":27244,"coverage_percent":100,"declared_links":14361,"excluded":0,"finished_at":"2026-12-10T18:39:31.790500+00:00","imported":27244,"received":27244,"snapshot_id":"osv-pypi-20e88afd12e0eb8e8432600303a9423277a19020916c17a201b61fedcac5bb5b","source_id":"osv-pypi","valid_unique":27244}
+osv-npm 20000
+osv-npm 40000
+osv-npm 60000
+osv-npm 80000
+osv-npm 100000
+osv-npm 120000
+osv-npm 140000
+osv-npm 160000
+osv-npm 180000
+osv-npm 200000
+osv-npm 220000
+{"Advisory":234297,"coverage_percent":100,"declared_links":6941,"excluded":0,"finished_at":"2026-12-10T18:40:51.634348+00:00","imported":234297,"received":234297,"snapshot_id":"osv-npm-5a26ac5037a947ba65c61e92307a7b56729939f622b1380c4adfaddc20969c26","source_id":"osv-npm","valid_unique":234297}
+{"Advisory":10144,"coverage_percent":100,"declared_links":9424,"excluded":0,"finished_at":"2026-12-10T18:40:55.999063+00:00","imported":10144,"received":10144,"snapshot_id":"osv-go-301b2289781658e019eaf7025ca85e219fcd77a662fc2d6eaf076fafda0cbb65","source_id":"osv-go","valid_unique":10144}
+{"Advisory":7318,"coverage_percent":100,"declared_links":7151,"excluded":0,"finished_at":"2026-12-10T18:40:58.840237+00:00","imported":7318,"received":7318,"snapshot_id":"osv-maven-2bdcd7757b5b50aedf99a023f92391f60a4fe0c886b45c2af26c1659943aa5df","source_id":"osv-maven","valid_unique":7318}
+{"Advisory":3304,"coverage_percent":100,"declared_links":2227,"excluded":0,"finished_at":"2026-12-10T18:41:00.267955+00:00","imported":3304,"received":3304,"snapshot_id":"osv-crates.io-5c79dd5f41a8f8b95a47db477998112bdbca964404428a82ac6f7e221cf6f4d9","source_id":"osv-crates.io","valid_unique":3304}
+{"Advisory":2056,"coverage_percent":100,"declared_links":1153,"excluded":0,"finished_at":"2026-12-10T18:41:01.073394+00:00","imported":2056,"received":2056,"snapshot_id":"osv-nuget-e677545adab961b2c3fda4a79f262611ff906b9988b7fdf47c3244a3a942e1f3","source_id":"osv-nuget","valid_unique":2056}
+{"Advisory":7633,"coverage_percent":100,"declared_links":6683,"excluded":0,"finished_at":"2026-12-10T18:41:03.670667+00:00","imported":7633,"received":7633,"snapshot_id":"osv-packagist-e108e1d4cc7aa26ca3551dbe4b97311fe80dd333014c32d1f873d7c3488e2c06","source_id":"osv-packagist","valid_unique":7633}
+debian 20000
+debian 40000
+debian 60000
+{"Advisory":79797,"coverage_percent":100,"declared_links":79797,"excluded":0,"finished_at":"2026-12-10T18:41:26.638263+00:00","imported":79797,"received":79797,"snapshot_id":"debian-f617038be6c5a26721d2d967c0f0b9f645b753552234c2a28d8cd598163c8a86","source_id":"debian","valid_unique":79797}
+{"Advisory":44272,"coverage_percent":100,"declared_links":44272,"duplicate_input":31,"excluded":0,"finished_at":"2026-12-10T18:41:37.475206+00:00","imported":44272,"received":44303,"snapshot_id":"alpine-60e4af19df3712998a6beaf910cccd8722d8553015df0179f97fe8951e97676b","source_id":"alpine","valid_unique":44272}
+{"ReferenceDocument":221,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:41:37.861322+00:00","imported":221,"received":221,"snapshot_id":"defense-cards-261af47b35c938b6689c83e1504daa8f0b21c2d61b8e0a9de824824a1e96d364","source_id":"defense-cards","valid_unique":221}
+{"Control":225,"coverage_percent":100,"declared_links":219,"excluded":0,"finished_at":"2026-12-10T18:41:38.109321+00:00","imported":225,"received":225,"snapshot_id":"nist-csf-aa78eb4b850cdb59f7bd87f2cf2aee260ffef91fd1ebe7452ca557d7ab800f18","source_id":"nist-csf","valid_unique":225}
+epss 20000
+epss 40000
+epss 60000
+epss 80000
+epss 100000
+epss 120000
+epss 140000
+epss 160000
+epss 180000
+epss 200000
+epss 220000
+epss 240000
+epss 260000
+epss 280000
+epss 300000
+epss 320000
+epss 340000
+epss 360000
+epss 380000
+epss 400000
+epss 420000
+{"RiskAssessment":424895,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:45:21.421337+00:00","imported":424895,"received":424895,"snapshot_id":"epss-e0d24d6c8cca4b7e317e637ba24d6280690897c8d73fe4879152e321d5848820","source_id":"epss","valid_unique":424895}
+{"RiskAssessment":1824,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:45:22.505416+00:00","imported":1824,"received":1824,"snapshot_id":"kev-1c5dcc36cfef3a68e1c3d90e84d3301f81c44cc281d2b77ba04082e96fb2793e","source_id":"kev","valid_unique":1824}
+ubuntu 20000
+ubuntu 40000
+ubuntu 60000
+ubuntu 80000
+{"Advisory":80053,"coverage_percent":100,"declared_links":0,"excluded":0,"finished_at":"2026-12-10T18:48:24.269941+00:00","imported":80053,"received":80053,"snapshot_id":"ubuntu-17dcf5ebedd7f02447f94e1032b184470d45986b0cebeaed864dd3eb818becab","source_id":"ubuntu","valid_unique":80053}

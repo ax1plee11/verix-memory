@@ -1,0 +1,22 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "file": "verix-memory-source.zip",
+      "sha256_matches": true
+    },
+    {
+      "file": "backup/neo4j.dump",
+      "sha256_matches": true
+    },
+    {
+      "file": "backup/backup_manifest.json",
+      "sha256_matches": true
+    }
+  ],
+  "zip_members": 301,
+  "zip_crc": "PASSED",
+  "publisher_notice_hashes": "PASSED",
+  "restored_dump": "PASSED",
+  "restore_code_version": "9245de4272e86b4ba2e4910f14ac58145dd800c8"
+}
